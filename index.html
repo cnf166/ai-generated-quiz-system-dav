@@ -5,7 +5,7 @@
   <meta name="theme-color" content="#07111b"><title>QTTCDN — Ôn tập & Thi thử</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <div class="app-shell">
@@ -17,7 +17,7 @@
         <button class="nav-link" data-view="tearsheet">Tear sheet</button>
         <button class="nav-link" data-view="quiz">Trắc nghiệm</button>
         <button class="nav-link" data-view="essay">Tự luận</button>
-        <button class="nav-link" data-view="exam">Thi thử 90'</button>
+        <button class="nav-link" data-view="exam">Thi thử</button>
       </nav>
       <div class="top-actions"><span class="live-dot"></span><span class="top-status">Đang lưu trên thiết bị</span><button class="icon-btn" id="themeBtn" title="Đổi giao diện" aria-label="Đổi giao diện">◐</button></div>
       <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
@@ -36,7 +36,7 @@
         </div>
         <div class="dashboard-grid">
           <article class="panel chapter-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR SYLLABUS</p><h2>Lộ trình 5 chương</h2></div><span class="muted-label">NỘI DUNG HỌC</span></div><div id="chapterProgress" class="chapter-list"></div></article>
-          <article class="panel focus-panel"><p class="eyebrow">QUICK PRACTICE</p><h2>Bắt đầu một phiên học</h2><p class="muted">Chọn cách ôn tập phù hợp với mục tiêu hiện tại.</p><button class="quick-action" data-go="quiz"><span class="quick-icon">▤</span><span><b>Luyện trắc nghiệm</b><small>Làm từng câu, xem giải thích ngay</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="tearsheet"><span class="quick-icon">ƒx</span><span><b>Ôn công thức</b><small>Tra cứu nhanh các công thức trọng tâm</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="exam"><span class="quick-icon">◷</span><span><b>Thi thử 90 phút</b><small>Mô phỏng bài thi có giới hạn thời gian</small></span><span class="arrow">↗</span></button></article>
+          <article class="panel focus-panel"><p class="eyebrow">QUICK PRACTICE</p><h2>Bắt đầu một phiên học</h2><p class="muted">Chọn cách ôn tập phù hợp với mục tiêu hiện tại.</p><button class="quick-action" data-go="quiz"><span class="quick-icon">▤</span><span><b>Luyện trắc nghiệm</b><small>Làm từng câu, xem giải thích ngay</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="tearsheet"><span class="quick-icon">ƒx</span><span><b>Ôn công thức</b><small>Tra cứu nhanh các công thức trọng tâm</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="exam"><span class="quick-icon">◷</span><span><b>Thi thử tùy chỉnh</b><small>Tự chọn thời gian, số câu, mức độ và chương</small></span><span class="arrow">↗</span></button></article>
         </div>
         <div class="notice"><span>i</span><p><b>Lưu ý về dữ liệu:</b> Bộ câu hỏi hiện tại là dữ liệu mẫu được biên soạn dựa trên 5 chương tài liệu và file đề mẫu bạn cung cấp. Hãy kiểm tra lại đáp án/giải thích trước khi dùng làm ngân hàng câu hỏi chính thức.</p></div>
       </section>
@@ -53,10 +53,84 @@
 
       <section class="view" id="view-essay"><div class="page-heading"><p class="eyebrow">LONG-FORM PRACTICE</p><h1>Luyện tập tự luận</h1><p class="subhead">Dàn ý và các bước triển khai cho dạng câu hỏi tự luận. Đây là khung ôn tập, không phải đáp án mẫu hoàn chỉnh.</p></div><div class="essay-list" id="essayList"></div></section>
 
-      <section class="view" id="view-exam"><div class="page-heading"><p class="eyebrow">EXAM SIMULATOR</p><h1>Thi thử 90 phút</h1><p class="subhead">Bài thi mô phỏng gồm 30 câu trắc nghiệm và 2 câu tự luận theo cấu trúc tham khảo.</p></div><div id="examIntro" class="exam-intro panel"><div class="exam-intro-copy"><span class="exam-symbol">◷</span><p class="eyebrow">MOCK EXAM · 90 MINUTES</p><h2>Sẵn sàng kiểm tra<br>mức độ nắm bài?</h2><p class="muted">Bài thi mẫu sử dụng 20 câu hỏi hiện có. Hệ thống sẽ chọn ngẫu nhiên tối đa 20 câu; phần tự luận được hiển thị riêng để bạn tự làm.</p><div class="exam-facts"><span><b>20</b><small>CÂU MẪU</small></span><span><b>90'</b><small>THỜI GIAN</small></span><span><b>4</b><small>ĐÁP ÁN / CÂU</small></span></div><button class="primary-btn" id="startExam">Bắt đầu thi thử <span>→</span></button></div><div class="exam-side-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center">90<small>MIN</small></div><span class="art-tag tag-a">FOCUS</span><span class="art-tag tag-b">QTTCDN</span></div></div><div id="examWorkspace" class="hidden"></div><div id="examResult" class="hidden"></div></section>
+      <section class="view" id="view-exam">
+        <div class="page-heading"><p class="eyebrow">EXAM SIMULATOR</p><h1>Thi thử tùy chỉnh</h1><p class="subhead">Tự chọn thời gian, số câu, mức độ, dạng câu hỏi và phạm vi ôn tập (tổng hợp hoặc lọc theo từng chương).</p></div>
+        <div id="examIntro" class="exam-intro panel">
+          <div class="exam-intro-copy">
+            <div class="exam-head-line"><span class="exam-symbol">◷</span><div><p class="eyebrow" id="examEyebrow">MOCK EXAM · TÙY CHỈNH</p><h2>Thiết lập đề thi thử</h2></div></div>
+            <div class="exam-config">
+              <div class="cfg-block">
+                <span class="cfg-label">Phạm vi kiến thức</span>
+                <div class="cfg-chips" id="examScopeGroup">
+                  <button type="button" class="cfg-chip active" data-scope="all">Tổng hợp (Tất cả chương)</button>
+                  <button type="button" class="cfg-chip" data-scope="custom">Chọn chương cụ thể</button>
+                </div>
+                <div class="cfg-chapters hidden" id="examChapterPicker"></div>
+              </div>
+              <div class="cfg-two-col">
+                <div class="cfg-block">
+                  <span class="cfg-label">Mức độ câu hỏi</span>
+                  <div class="cfg-chips" id="examDiffGroup">
+                    <button type="button" class="cfg-chip active" data-diff="all">Tổng hợp</button>
+                    <button type="button" class="cfg-chip" data-diff="Dễ">Dễ</button>
+                    <button type="button" class="cfg-chip" data-diff="Trung bình">Trung bình</button>
+                    <button type="button" class="cfg-chip" data-diff="Khó">Khó</button>
+                  </div>
+                </div>
+                <div class="cfg-block">
+                  <span class="cfg-label">Dạng câu hỏi</span>
+                  <div class="cfg-chips" id="examTypeGroup">
+                    <button type="button" class="cfg-chip active" data-type="all">Tất cả</button>
+                    <button type="button" class="cfg-chip" data-type="core">Kiến thức</button>
+                    <button type="button" class="cfg-chip" data-type="calculation">Tính toán</button>
+                  </div>
+                </div>
+              </div>
+              <div class="cfg-two-col">
+                <div class="cfg-block">
+                  <label class="cfg-label" for="examCountInput">Số câu hỏi</label>
+                  <div class="cfg-input-row">
+                    <input type="number" id="examCountInput" class="cfg-num" min="1" max="500" value="30">
+                    <div class="cfg-presets" id="examCountPresets">
+                      <button type="button" class="cfg-preset" data-count="10">10</button>
+                      <button type="button" class="cfg-preset" data-count="20">20</button>
+                      <button type="button" class="cfg-preset active" data-count="30">30</button>
+                      <button type="button" class="cfg-preset" data-count="50">50</button>
+                      <button type="button" class="cfg-preset" data-count="100">100</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="cfg-block">
+                  <label class="cfg-label" for="examTimeInput">Thời gian (phút)</label>
+                  <div class="cfg-input-row">
+                    <input type="number" id="examTimeInput" class="cfg-num" min="1" max="240" value="90">
+                    <div class="cfg-presets" id="examTimePresets">
+                      <button type="button" class="cfg-preset" data-time="15">15'</button>
+                      <button type="button" class="cfg-preset" data-time="30">30'</button>
+                      <button type="button" class="cfg-preset" data-time="45">45'</button>
+                      <button type="button" class="cfg-preset" data-time="60">60'</button>
+                      <button type="button" class="cfg-preset active" data-time="90">90'</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="cfg-pool-hint" id="examPoolHint">Đang tải ngân hàng câu hỏi...</div>
+            <div class="exam-facts">
+              <span><b id="examFactCount">30</b><small>CÂU THI</small></span>
+              <span><b id="examFactTime">90'</b><small>THỜI GIAN</small></span>
+              <span><b id="examFactPool">500</b><small>CÂU PHÙ HỢP</small></span>
+            </div>
+            <button class="primary-btn" id="startExam">Bắt đầu thi thử <span>→</span></button>
+          </div>
+          <div class="exam-side-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center"><span id="examArtMin">90</span><small>MIN</small></div><span class="art-tag tag-a" id="examArtScope">TỔNG HỢP</span><span class="art-tag tag-b" id="examArtCount">30 CÂU</span></div>
+        </div>
+        <div id="examWorkspace" class="hidden"></div>
+        <div id="examResult" class="hidden"></div>
+      </section>
     </main>
     <footer><span>QTTCDN <b>·</b> STUDY SPACE</span><span>Frontend demo · Dữ liệu lưu trong trình duyệt</span></footer>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body></html>
