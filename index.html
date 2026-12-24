@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111b"><title>QTTCDN — Ôn tập & Thi thử</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#dashboard" aria-label="QTTCDN trang chủ"><span class="brand-mark">Q</span><span>QTTCDN<small>STUDY SPACE</small></span></a>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button class="nav-link active" data-view="dashboard">Tổng quan</button>
+        <button class="nav-link" data-view="overview">Kiến thức</button>
+        <button class="nav-link" data-view="tearsheet">Tear sheet</button>
+        <button class="nav-link" data-view="quiz">Trắc nghiệm</button>
+        <button class="nav-link" data-view="essay">Tự luận</button>
+        <button class="nav-link" data-view="exam">Thi thử 90'</button>
+      </nav>
+      <div class="top-actions"><span class="live-dot"></span><span class="top-status">Đang lưu trên thiết bị</span><button class="icon-btn" id="themeBtn" title="Đổi giao diện" aria-label="Đổi giao diện">◐</button></div>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
+    </header>
+
+    <section class="exam-strip"><div><span class="pulse"></span> KHÔNG GIAN ÔN TẬP <span class="strip-sep">/</span> QUẢN TRỊ TÀI CHÍNH DOANH NGHIỆP</div><div class="strip-meta"><span>30 câu trắc nghiệm</span><i></i><span>2 câu tự luận</span><i></i><span>90 phút</span></div></section>
+
+    <main>
+      <section class="view active" id="view-dashboard">
+        <div class="welcome-row"><div><p class="eyebrow">LEARNING OVERVIEW <span>01 / 06</span></p><h1>Ôn tập có chiến lược.<br><em>Nắm chắc từng chương.</em></h1><p class="subhead">Theo dõi tiến độ, củng cố công thức và luyện tập theo cấu trúc đề thi.</p></div><div class="date-chip"><span class="date-icon">◷</span><div><b id="todayLabel">HÔM NAY</b><small>Study session</small></div></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>ĐÃ HOÀN THÀNH</span><span class="stat-icon">✓</span></div><strong id="statDone">0<span> / 20</span></strong><div class="mini-progress"><span id="doneBar"></span></div><small>Câu hỏi đã trả lời</small></article>
+          <article class="stat-card"><div class="stat-top"><span>ĐỘ CHÍNH XÁC</span><span class="stat-icon">◎</span></div><strong id="statAccuracy">—</strong><div class="stat-note">Tính trên câu đã chấm</div><small>Tỷ lệ trả lời đúng</small></article>
+          <article class="stat-card"><div class="stat-top"><span>CÔNG THỨC</span><span class="stat-icon">ƒx</span></div><strong>24<span> mục</span></strong><div class="stat-note">5 chương kiến thức</div><small>Tra cứu nhanh trong Tear sheet</small></article>
+          <article class="stat-card"><div class="stat-top"><span>ĐỀ THI THỬ</span><span class="stat-icon">⌁</span></div><strong id="statExams">0<span> lần</span></strong><div class="stat-note">Lần thi đã hoàn thành</div><small>Lịch sử được lưu cục bộ</small></article>
+        </div>
+        <div class="dashboard-grid">
+          <article class="panel chapter-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR SYLLABUS</p><h2>Lộ trình 5 chương</h2></div><span class="muted-label">NỘI DUNG HỌC</span></div><div id="chapterProgress" class="chapter-list"></div></article>
+          <article class="panel focus-panel"><p class="eyebrow">QUICK PRACTICE</p><h2>Bắt đầu một phiên học</h2><p class="muted">Chọn cách ôn tập phù hợp với mục tiêu hiện tại.</p><button class="quick-action" data-go="quiz"><span class="quick-icon">▤</span><span><b>Luyện trắc nghiệm</b><small>Làm từng câu, xem giải thích ngay</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="tearsheet"><span class="quick-icon">ƒx</span><span><b>Ôn công thức</b><small>Tra cứu nhanh các công thức trọng tâm</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="exam"><span class="quick-icon">◷</span><span><b>Thi thử 90 phút</b><small>Mô phỏng bài thi có giới hạn thời gian</small></span><span class="arrow">↗</span></button></article>
+        </div>
+        <div class="notice"><span>i</span><p><b>Lưu ý về dữ liệu:</b> Bộ câu hỏi hiện tại là dữ liệu mẫu được biên soạn dựa trên 5 chương tài liệu và file đề mẫu bạn cung cấp. Hãy kiểm tra lại đáp án/giải thích trước khi dùng làm ngân hàng câu hỏi chính thức.</p></div>
+      </section>
+
+      <section class="view" id="view-overview"><div class="page-heading"><p class="eyebrow">COURSE CONTENT</p><h1>Kiến thức trọng tâm</h1><p class="subhead">Cấu trúc nội dung theo 5 chương trong bộ tài liệu Quản trị tài chính doanh nghiệp.</p></div><div class="content-chapters" id="contentChapters"></div></section>
+
+      <section class="view" id="view-tearsheet"><div class="page-heading"><p class="eyebrow">FORMULA REFERENCE</p><h1>Tear sheet</h1><p class="subhead">Bảng tra cứu công thức nhanh. Tìm kiếm theo tên, ký hiệu hoặc chủ đề.</p></div><div class="filter-row"><label class="searchbox">⌕ <input id="formulaSearch" placeholder="Tìm công thức, ví dụ: ROE, NPV, EAR..."></label><select id="formulaChapter"><option value="all">Tất cả chương</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></div><div class="formula-grid" id="formulaGrid"></div></section>
+
+      <section class="view" id="view-quiz"><div class="page-heading compact-heading"><div><p class="eyebrow">PRACTICE MODE <span>04 / 06</span></p><h1>Luyện trắc nghiệm</h1><p class="subhead">Chọn đáp án và xác nhận để xem kết quả cùng lời giải.</p></div><div class="quiz-summary"><b id="quizAnswered">0 / 20</b><small>ĐÃ TRẢ LỜI</small></div></div>
+        <div class="quiz-toolbar"><div class="filter-group"><label>Bộ câu hỏi<select id="setFilter"><option value="all">Tất cả câu hỏi</option><option value="core">Kiến thức trọng tâm</option><option value="calculation">Bài tập tính toán</option></select></label><label>Chương<select id="chapterFilter"><option value="all">Tất cả chương</option><option value="1">Chương 1</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></label><label>Mức độ<select id="difficultyFilter"><option value="all">Tất cả</option><option value="Dễ">Dễ</option><option value="Trung bình">Trung bình</option><option value="Khó">Khó</option></select></label><label>Trạng thái<select id="statusFilter"><option value="all">Tất cả</option><option value="unanswered">Chưa làm</option><option value="correct">Đã trả lời đúng</option><option value="wrong">Cần ôn lại</option></select></label></div><button class="text-btn" id="resetFilters">Đặt lại bộ lọc ↺</button></div>
+        <div class="quiz-progress-line"><div><span id="quizProgressText">Tiến độ 0%</span><span id="quizScoreText">Đúng 0 · Sai 0</span></div><div class="progress-track"><span id="quizProgressBar"></span></div></div>
+        <div id="questionList" class="question-list"></div><div id="emptyQuestions" class="empty-state hidden">Không có câu hỏi phù hợp với bộ lọc hiện tại.</div>
+      </section>
+
+      <section class="view" id="view-essay"><div class="page-heading"><p class="eyebrow">LONG-FORM PRACTICE</p><h1>Luyện tập tự luận</h1><p class="subhead">Dàn ý và các bước triển khai cho dạng câu hỏi tự luận. Đây là khung ôn tập, không phải đáp án mẫu hoàn chỉnh.</p></div><div class="essay-list" id="essayList"></div></section>
+
+      <section class="view" id="view-exam"><div class="page-heading"><p class="eyebrow">EXAM SIMULATOR</p><h1>Thi thử 90 phút</h1><p class="subhead">Bài thi mô phỏng gồm 30 câu trắc nghiệm và 2 câu tự luận theo cấu trúc tham khảo.</p></div><div id="examIntro" class="exam-intro panel"><div class="exam-intro-copy"><span class="exam-symbol">◷</span><p class="eyebrow">MOCK EXAM · 90 MINUTES</p><h2>Sẵn sàng kiểm tra<br>mức độ nắm bài?</h2><p class="muted">Bài thi mẫu sử dụng 20 câu hỏi hiện có. Hệ thống sẽ chọn ngẫu nhiên tối đa 20 câu; phần tự luận được hiển thị riêng để bạn tự làm.</p><div class="exam-facts"><span><b>20</b><small>CÂU MẪU</small></span><span><b>90'</b><small>THỜI GIAN</small></span><span><b>4</b><small>ĐÁP ÁN / CÂU</small></span></div><button class="primary-btn" id="startExam">Bắt đầu thi thử <span>→</span></button></div><div class="exam-side-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center">90<small>MIN</small></div><span class="art-tag tag-a">FOCUS</span><span class="art-tag tag-b">QTTCDN</span></div></div><div id="examWorkspace" class="hidden"></div><div id="examResult" class="hidden"></div></section>
+    </main>
+    <footer><span>QTTCDN <b>·</b> STUDY SPACE</span><span>Frontend demo · Dữ liệu lưu trong trình duyệt</span></footer>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
