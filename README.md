@@ -1,6 +1,6 @@
-# Web ôn tập và thi thử trắc nghiệm
+# DAV Quiz — Web ôn tập và thi thử trắc nghiệm tự host
 
-Web chạy thẳng trên máy tính, không cần mạng hay tài khoản. Dữ liệu có sẵn là 500 câu môn Quản trị tài chính doanh nghiệp, chia thành 5 file theo 5 chương. Bạn có thể thay sang môn khác bằng cách nhờ ChatGPT, Gemini hoặc Claude tạo câu hỏi từ slide rồi dán vào từng file chương.
+Web chạy trực tiếp trên máy tính, không cần mạng hay tài khoản. Trong máy có sẵn 500 câu môn Quản trị tài chính doanh nghiệp (`data/qttcdn/`). Bạn có thể tạo thêm nhiều môn học khác; mỗi môn nằm trong một thư mục riêng và có tiến độ, lịch sử học độc lập.
 
 ## Cài Python (chỉ cần làm một lần)
 
@@ -15,90 +15,42 @@ Web cần Python để chạy `start.bat` hoặc `start.sh`. Nếu máy bạn đ
 ## Cách mở
 
 - Windows: bấm đúp `start.bat`, trình duyệt sẽ tự mở.
-- macOS hoặc Linux: mở Terminal, bạn gõ `cd `  này rồi gõ `./start.sh`.
+- macOS hoặc Linux: mở Terminal tại thư mục này rồi gõ `./start.sh`.
 
+Nên mở bằng `start.bat` hoặc `start.sh` để web đọc và ghi trực tiếp vào thư mục `data/`.
 
-Khi đã sửa câu hỏi trong thư mục `data/`, hãy mở web bằng `start.bat` hoặc `start.sh` để web đọc trực tiếp các file bạn vừa thay.
+## Cấu trúc thư mục dữ liệu
 
-## Các file câu hỏi nằm ở đâu
-
-Trong thư mục `data/` có hai loại file bạn cần quan tâm:
-
-- `data/chapters.json`: danh sách số chương và tên từng chương.
-- `data/questions_chapter_1.json` đến `data/questions_chapter_5.json`: câu hỏi của từng chương, mỗi chương một file riêng.
-
-Khi mở qua `start.bat` hoặc `start.sh`, web tự đọc lần lượt từng file `questions_chapter_*.json` theo danh sách trong `chapters.json`. Bạn không cần gộp chung các chương lại.
-
-## Cách thay câu hỏi sang môn học khác
-
-### 1. Tạo câu hỏi từng chương bằng AI
-
-Tải slide hoặc PDF của một chương lên ChatGPT, Gemini hoặc Claude rồi dán đoạn mẫu dưới đây (thay phần trong ngoặc vuông). Nên tạo mỗi lần 50 đến 75 câu. Đòi mấy trăm câu một lượt thì AI hay cắt dở hoặc lặp ý.
+Mỗi môn học nằm trong một thư mục con bên trong `data/`:
 
 ```text
-Dựa vào tài liệu Chương [SỐ CHƯƠNG]: [TÊN CHƯƠNG] tôi gửi kèm, hãy tạo [số câu bạn tự nhập] câu hỏi trắc nghiệm bằng tiếng Việt.
-
-Yêu cầu:
-- Độ khó chia đều: khoảng 35% EASY, 45% MEDIUM, 20% HARD.
-- Dạng câu hỏi: dùng "CONCEPT" cho câu lý thuyết và "CALCULATION" cho câu tính toán (môn không có bài tập tính thì để hết "CONCEPT").
-- Đáp án đúng chia đều A, B, C, D.
-- Câu tính toán cần tính từng bước trước rồi mới đặt kết quả đúng vào một trong 4 đáp án.
-- Chỉ trả về đúng mảng JSON, không viết thêm lời giải thích bên ngoài.
-
-Mẫu mỗi câu:
-[
-  {
-    "id": "CH01_Q001",
-    "chapter": 1,
-    "topic": "Tên mục kiến thức",
-    "difficulty": "EASY",
-    "type": "CONCEPT",
-    "question": "Nội dung câu hỏi?",
-    "options": [
-      { "id": "A", "text": "Đáp án A" },
-      { "id": "B", "text": "Đáp án B" },
-      { "id": "C", "text": "Đáp án C" },
-      { "id": "D", "text": "Đáp án D" }
-    ],
-    "correctAnswer": "B",
-    "explanation": {
-      "concept": "Ý chính",
-      "formula": "",
-      "solution": ["Giải thích ngắn vì sao đáp án B đúng."],
-      "conclusion": "Đáp án đúng: B."
-    },
-    "source": {
-      "chapter": 1,
-      "pages": [3]
-    }
-  }
-]
+data/
+├── subjects.json                  # Danh sách các môn học
+└── qttcdn/
+    ├── subject.json               # Tên môn, công thức và dàn ý tự luận
+    ├── chapters.json              # Danh sách chương
+    ├── questions_chapter_1.json   # Câu hỏi từng chương
+    └── ...
 ```
 
-Nếu một chương bạn chia làm 2 hoặc 3 lần tạo, nhớ nhắn AI ghép các lần trong cùng chương đó thành một đoạn `[ ... ]` chung rồi mới chép sang máy.
+## Cách thêm môn học mới (làm ngay trên web)
 
-### 2. Dán vào đúng file của từng chương
+Bạn không cần mở Notepad hay sửa tay file JSON. Mở web bằng `start.bat` hoặc `start.sh`, bấm vào mục **Quản lý môn** trên thanh menu rồi làm 3 bước:
 
-- Mở thư mục `data/`, bấm chuột phải vào `questions_chapter_1.json` rồi mở bằng Notepad (Windows) hoặc TextEdit (Mac).
-- Xóa hết nội dung cũ, dán đoạn câu hỏi Chương 1 vừa tạo vào rồi bấm lưu (`Ctrl+S` hoặc `Cmd+S`).
-- Làm giống vậy cho `questions_chapter_2.json`, `questions_chapter_3.json`...
-- Nếu web đang mở sẵn, bấm `F5` để xem câu hỏi mới.
+1. **Tạo môn mới:** ở cột bên phải, nhập tên môn (ví dụ *Luật quốc tế*) rồi bấm **+ Tạo môn mới**. Web sẽ tự tạo thư mục `data/luat-quoc-te/`.
+2. **Lấy prompt gửi cho AI:** chọn môn vừa tạo, nhập số chương, tên chương và số câu (nên tạo 50 đến 75 câu mỗi lần), rồi bấm **Sao chép prompt**. Tải slide hoặc PDF chương đó lên ChatGPT, Gemini hoặc Claude và dán prompt vào.
+3. **Kiểm tra và lưu thẳng vào máy:** dán đoạn JSON AI trả về vào ô Bước 2, bấm **Kiểm tra JSON** rồi bấm **Lưu vào `data/<ma-mon>/questions_chapter_X.json`**. File sẽ được lưu ngay trong thư mục môn đó để bạn học liền hoặc nén lại gửi cho bạn cùng lớp.
 
-### 3. Sửa tên chương hoặc thêm, bớt số chương
+Nếu một chương dài và phải tạo 2 hoặc 3 đợt, bạn chọn chế độ **Tạo đợt tiếp** ở Bước 1 để AI viết nối tiếp mà không bị lặp câu.
 
-Mở file `data/chapters.json` bằng Notepad hoặc TextEdit. File này chỉ có mấy dòng ghi số thứ tự (`id`) và tên chương (`title`).
+## Chuyển môn và quản lý tiến độ
 
-- Đổi tên chương: sửa thẳng chữ trong phần `"title"`.
-- Môn mới ít hơn 5 chương (ví dụ 4 chương): xóa mục `"id": 5` trong `chapters.json`.
-- Môn mới nhiều hơn 5 chương (ví dụ 6 chương): thêm một mục `"id": 6` vào `chapters.json`, rồi tạo thêm file `data/questions_chapter_6.json` cùng định dạng.
+- Đổi môn học bất cứ lúc nào bằng ô chọn môn ở góc trái thanh menu.
+- Lịch sử làm bài, câu đúng sai và câu đánh dấu của từng môn được lưu riêng, không bị lẫn nhau.
+- Trong mục **Ngân hàng**, bạn lọc được theo chương, chủ đề, độ khó, dạng câu hỏi và có nút xóa đáp án cũ khi muốn ôn lại từ đầu.
+- Trong mục **Thi thử**, bạn tự chỉnh được số câu, số phút, độ khó và chọn thi gộp hay theo từng chương.
 
-### 4. Đổi tên môn, bảng công thức và câu tự luận (không bắt buộc)
-
-Tên môn, bảng công thức và dàn ý tự luận nằm trong `app.js` và `index.html`. Nếu không quen sửa file code, bạn gửi hai file đó cùng đề cương môn mới cho AI, nhờ sửa tên môn, mảng `formulas` và `essays` rồi chép đè lại.
-
-## Vài lưu ý khi dùng
+## Vài lưu ý nhỏ
 
 - Câu tính toán nên bấm máy soát lại. AI hay nhầm ở bước cuối.
-- Nếu web báo lỗi cú pháp ở một file chương sau khi dán, copy lại nội dung file đó gửi AI bảo sửa giúp dấu ngoặc hoặc dấu phẩy.
-- Mục **Trắc nghiệm** có nút làm lại từng câu hoặc xóa đáp án cũ để ôn lại.
-- Mục **Thi thử** cho tự chỉnh số câu, số phút, mức độ và chọn chương.
+- Nếu web báo lỗi cú pháp JSON khi kiểm tra, copy lại đoạn đó gửi AI nhờ sửa dấu ngoặc hoặc dấu phẩy rồi dán lại.

@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "title": "Tổng quan quản trị tài chính doanh nghiệp",
+    "desc": "Vai trò, nguyên lý và mục tiêu của quản trị tài chính.",
+    "topics": [
+      "Tài chính doanh nghiệp và quản trị tài chính doanh nghiệp",
+      "Ba quyết định tài chính: đầu tư, tài trợ và quản lý vốn lưu động",
+      "Các loại hình doanh nghiệp",
+      "Tầm quan trọng của dòng tiền",
+      "Mục tiêu quản trị tài chính và vấn đề đại diện"
+    ],
+    "count": 100
+  },
+  {
+    "id": 2,
+    "title": "Báo cáo tài chính",
+    "desc": "Đọc, hiểu và phân tích các báo cáo tài chính cơ bản.",
+    "topics": [
+      "Bảng cân đối kế toán: tài sản, nợ phải trả và vốn chủ sở hữu",
+      "Báo cáo thu nhập và các chỉ tiêu lợi nhuận",
+      "Thuế: thuế suất biên và thuế suất trung bình",
+      "Vốn luân chuyển ròng (NWC)",
+      "Dòng tiền dưới góc độ tài chính: OCF, NCS, change in NWC, CFFA"
+    ],
+    "count": 100
+  },
+  {
+    "id": 3,
+    "title": "Phân tích báo cáo tài chính",
+    "desc": "Chuẩn hóa báo cáo, phân tích tỷ số và mô hình tăng trưởng.",
+    "topics": [
+      "Báo cáo tài chính theo tỷ trọng (common-size statements)",
+      "Nhóm tỷ số thanh khoản, hoạt động, đòn bẩy và sinh lợi",
+      "Đồng nhất thức Dupont",
+      "Các mô hình tài chính và EFN",
+      "Tài trợ từ bên ngoài, IGR và SGR"
+    ],
+    "count": 100
+  },
+  {
+    "id": 4,
+    "title": "Phương pháp định giá dòng tiền chiết khấu (DCF)",
+    "desc": "Giá trị thời gian của tiền và định giá các dòng tiền.",
+    "topics": [
+      "Giá trị hiện tại (PV) và giá trị tương lai (FV)",
+      "Lãi đơn, lãi kép và các kỳ ghép lãi",
+      "Niên kim thông thường và niên kim đầu kỳ",
+      "Dòng tiền vĩnh cửu và dòng tiền tăng trưởng",
+      "Lãi suất công bố, EAR và ghép lãi liên tục"
+    ],
+    "count": 100
+  },
+  {
+    "id": 5,
+    "title": "NPV và các quy tắc đầu tư khác",
+    "desc": "Đánh giá dự án và lựa chọn giữa các phương án đầu tư.",
+    "topics": [
+      "Giá trị hiện tại thuần (NPV) và nguyên tắc quyết định",
+      "Thời gian thu hồi vốn và thu hồi vốn có chiết khấu",
+      "Tỷ suất sinh lợi nội tại (IRR) và các vấn đề của IRR",
+      "Chỉ số khả năng sinh lợi (PI)",
+      "So sánh dự án loại trừ lẫn nhau và phân tích dòng tiền tăng thêm"
+    ],
+    "count": 100
+  }
+]

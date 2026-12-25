@@ -4,27 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#212529">
-  <title>QTTCDN — Ôn tập & Thi thử</title>
+  <title>DAV Quiz — Ôn tập & Thi thử</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
   <header class="navbar">
     <div class="container navbar-inner">
-      <a class="brand" href="#dashboard" aria-label="QTTCDN trang chủ">
-        <span class="brand-name">QTTCDN</span>
-        <span class="brand-sub">Ôn tập tài chính doanh nghiệp</span>
-      </a>
+      <div class="brand-group">
+        <a class="brand" href="#dashboard" aria-label="DAV Quiz trang chủ">
+          <span class="brand-name">DAV Quiz</span>
+        </a>
+        <select id="subjectSwitcher" class="nav-subject-select" aria-label="Chọn môn học"></select>
+      </div>
       <button type="button" class="nav-toggle" id="mobileMenu" aria-label="Mở menu điều hướng" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="Điều hướng chính">
         <button type="button" class="nav-link active" data-view="dashboard">Tổng quan</button>
         <button type="button" class="nav-link" data-view="practice">Luyện tập</button>
-        <button type="button" class="nav-link" data-view="bank">Ngân hàng câu hỏi</button>
+        <button type="button" class="nav-link" data-view="bank">Ngân hàng</button>
         <button type="button" class="nav-link" data-view="exam">Thi thử</button>
         <button type="button" class="nav-link" data-view="tearsheet">Công thức</button>
         <button type="button" class="nav-link" data-view="essay">Tự luận</button>
+        <button type="button" class="nav-link" data-view="migrate">Quản lý môn</button>
       </nav>
     </div>
   </header>
@@ -34,11 +37,13 @@
     <section class="view active" id="view-dashboard">
       <div class="top-banner">
         <div class="top-banner-text">
-          <strong>QTTCDN:</strong> Ôn tập trắc nghiệm Quản trị tài chính doanh nghiệp theo 5 chương, lưu tiến độ ngay trên trình duyệt.
+          <strong id="activeSubjectLabel">Quản trị tài chính doanh nghiệp (QTTCDN):</strong>
+          <span id="activeSubjectDesc">Ôn tập trắc nghiệm theo chương, lưu tiến độ ngay trên trình duyệt.</span>
         </div>
         <div class="top-banner-actions">
           <button type="button" class="btn btn-primary btn-sm" id="quickRandomPractice">Luyện ngẫu nhiên 20 câu</button>
           <button type="button" class="btn btn-outline btn-sm" data-go="exam">Thi thử tùy chỉnh</button>
+          <button type="button" class="btn btn-outline btn-sm" data-go="migrate">Đổi sang môn khác</button>
         </div>
       </div>
 
@@ -126,6 +131,10 @@
               <button type="button" class="quick-row" data-go="tearsheet">
                 <span>Tra cứu công thức</span>
                 <span class="muted" id="sideFormulaCount">29</span>
+              </button>
+              <button type="button" class="quick-row" data-go="migrate">
+                <span>Đổi sang môn khác (Prompt AI)</span>
+                <span class="muted">→</span>
               </button>
             </div>
           </div>
@@ -408,21 +417,153 @@
       <div class="section-header">
         <div>
           <h1>Gợi ý tự luận</h1>
-          <p class="muted">Khung dàn ý và các bước triển khai theo 5 chương kiến thức.</p>
+          <p class="muted">Khung dàn ý và các bước triển khai theo các chương kiến thức.</p>
         </div>
       </div>
       <div class="essay-list" id="essayList"></div>
+    </section>
+
+    <!-- MIGRATE / SUBJECT LIBRARY & PROMPT IMPORTER -->
+    <section class="view" id="view-migrate">
+      <div class="section-header">
+        <div>
+          <h1>Quản lý môn học & Nạp câu hỏi</h1>
+          <p class="muted">Quản lý nhiều môn học độc lập trong <code>data/&lt;ma-mon&gt;/</code>. Mỗi môn có tiến độ, lịch sử và bộ câu hỏi riêng.</p>
+        </div>
+        <span class="badge badge-info" id="migServerBadge">Đang kiểm tra kết nối...</span>
+      </div>
+
+      <div class="two-col">
+        <div class="col-main migrate-stack">
+          <!-- Step 1: Prompt Builder -->
+          <div class="card">
+            <div class="card-header">
+              <h2>1. Tạo prompt mẫu theo chương</h2>
+              <div class="cfg-chips" id="promptModeGroup">
+                <button type="button" class="cfg-chip active" data-pmode="chapter">Tạo câu hỏi</button>
+                <button type="button" class="cfg-chip" data-pmode="continue">Tạo đợt tiếp</button>
+                <button type="button" class="cfg-chip" data-pmode="meta">Công thức & tự luận</button>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="migrate-form-grid" id="promptFields">
+                <label class="field">
+                  <span>Môn đích để nạp</span>
+                  <select id="migTargetSubject"></select>
+                </label>
+                <label class="field">
+                  <span>Tên chương</span>
+                  <input type="text" id="migChapterTitle" placeholder="Ví dụ: Tổng quan thương mại quốc tế">
+                </label>
+                <label class="field">
+                  <span>Số chương</span>
+                  <input type="number" id="migChapterNum" min="1" max="99" value="1">
+                </label>
+                <label class="field">
+                  <span>Số câu (nên 50–75 câu/lần)</span>
+                  <input type="number" id="migCount" min="5" max="150" value="50">
+                </label>
+                <label class="field">
+                  <span>Bắt đầu từ câu số</span>
+                  <input type="number" id="migStartIdx" min="1" max="500" value="1">
+                </label>
+                <label class="field">
+                  <span>Dạng câu hỏi</span>
+                  <select id="migTypeMode">
+                    <option value="concept">Chỉ lý thuyết (CONCEPT)</option>
+                    <option value="mixed">Cả lý thuyết & tính toán (CONCEPT + CALCULATION)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="prompt-box-wrap">
+                <div class="prompt-box-head">
+                  <span class="muted small">Sao chép đoạn này rồi gửi kèm slide/PDF chương đó cho AI:</span>
+                  <button type="button" class="btn btn-primary btn-sm" id="copyPromptBtn">Sao chép prompt</button>
+                </div>
+                <textarea id="generatedPrompt" class="code-textarea" rows="13" readonly></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Validate & Save JSON -->
+          <div class="card">
+            <div class="card-header">
+              <h2>2. Kiểm tra & lưu câu hỏi JSON vào thư mục môn</h2>
+              <label class="btn btn-outline btn-sm file-upload-btn">
+                Chọn file .json
+                <input type="file" id="migFileInput" accept=".json,application/json" hidden>
+              </label>
+            </div>
+            <div class="card-body">
+              <p class="muted small mb-12" id="migImportIntro">Dán nguyên đoạn AI trả về vào ô dưới đây (web tự bỏ khung <code>```json</code> nếu có), bấm kiểm tra rồi lưu trực tiếp vào thư mục môn đã chọn.</p>
+
+              <textarea id="migJsonInput" class="code-textarea" rows="8" placeholder='Dán mảng JSON [ { "id": "CH01_Q001", ... } ] vào đây...'></textarea>
+
+              <div id="migCheckStatus" class="cfg-pool-hint hidden mt-12"></div>
+
+              <div class="migrate-actions mt-12">
+                <button type="button" class="btn btn-outline btn-sm" id="migValidateBtn">Kiểm tra JSON</button>
+                <button type="button" class="btn btn-primary btn-sm" id="migImportChapterBtn" disabled>Lưu chương vào thư mục môn</button>
+                <button type="button" class="btn btn-outline btn-sm" id="migDownloadChapterBtn" disabled>Tải file questions_chapter_X.json</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="col-side">
+          <div class="card side-card">
+            <div class="card-header card-header-blue">
+              <h2>Thư viện môn học</h2>
+            </div>
+            <div class="subject-lib-list" id="subjectLibraryList"></div>
+            <div class="card-body border-top-subtle">
+              <div class="create-subject-form">
+                <strong class="small">Tạo môn học mới</strong>
+                <label class="field">
+                  <span>Tên môn học</span>
+                  <input type="text" id="newSubjectName" placeholder="Ví dụ: Kinh tế quốc tế">
+                </label>
+                <label class="field">
+                  <span>Mã thư mục trong data/</span>
+                  <input type="text" id="newSubjectSlug" placeholder="Ví dụ: kinh-te-quoc-te">
+                </label>
+                <button type="button" class="btn btn-primary btn-sm btn-block" id="createSubjectBtn">+ Tạo môn mới</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card side-card">
+            <div class="card-header">
+              <h2>Hướng dẫn nhanh 3 bước</h2>
+            </div>
+            <div class="card-body">
+              <ol class="guide-steps">
+                <li><strong>Tạo môn mới:</strong> Nhập tên môn ở khung trên (ví dụ <em>Luật quốc tế</em>), web sẽ tạo thư mục <code>data/luat-quoc-te/</code>.</li>
+                <li><strong>Tạo prompt & hỏi AI:</strong> Chọn môn đích, số chương, số câu (50–75 câu/lần) rồi gửi kèm slide lên ChatGPT, Gemini hoặc Claude.</li>
+                <li><strong>Kiểm tra & lưu:</strong> Dán kết quả JSON vào Bước 2 rồi bấm lưu. Khi chạy qua <code>start.bat</code> / <code>start.sh</code>, file được ghi thẳng vào <code>data/&lt;ma-mon&gt;/</code> và sẵn sàng học ngay.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="card side-card">
+            <div class="card-body small-note">
+              <strong>Lịch sử tách riêng:</strong> Tiến độ, điểm và câu đánh dấu của mỗi môn được lưu độc lập. Bạn có thể chuyển qua lại các môn bằng ô chọn trên thanh menu bất cứ lúc nào.
+            </div>
+          </div>
+        </aside>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span><strong>QTTCDN</strong> · Hệ thống ôn tập Quản trị tài chính doanh nghiệp</span>
-      <span class="muted">Chạy cục bộ · Dữ liệu lưu trong trình duyệt</span>
+      <span><strong>DAV Quiz</strong> · Hệ thống ôn tập trắc nghiệm tự host cho sinh viên DAV</span>
+      <span class="muted">Chạy cục bộ · Hỗ trợ nhiều môn học độc lập</span>
     </div>
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

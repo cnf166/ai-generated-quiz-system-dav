@@ -65,7 +65,7 @@ let chapters = [
 
 let questions = [];
 
-const formulas = [
+let formulas = [
   {
     ch: 2,
     name: 'Phương trình kế toán',
@@ -242,7 +242,7 @@ const formulas = [
   },
 ];
 
-const essays = [
+let essays = [
   {
     ch: 1,
     title: 'Trình bày ba quyết định cơ bản của quản trị tài chính doanh nghiệp.',
@@ -312,13 +312,31 @@ const esc = (str) =>
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;');
 
-const STORE = 'qttcdn-study-v2';
-const EXAM_CFG_STORE = 'qttcdn-exam-cfg-v1';
+const LEGACY_STORE = 'qttcdn-study-v2';
+const ACTIVE_SUBJECT_KEY = 'dav-quiz-active-subject';
+const BROWSER_SUBJECTS_KEY = 'dav-quiz-browser-subjects-v1';
 const BANK_PAGE_SIZE = 25;
 
-let state = loadState();
-let examConfig = loadExamConfig();
+const DEFAULT_SUBJECT_META = {
+  id: 'qttcdn',
+  name: 'Quản trị tài chính doanh nghiệp (QTTCDN)',
+  shortName: 'QTTCDN',
+  desc: 'Ôn tập trắc nghiệm Quản trị tài chính doanh nghiệp theo 5 chương.',
+};
+const DEFAULT_CHAPTERS = chapters.map((c) => ({ ...c, topics: [...c.topics] }));
+const DEFAULT_FORMULAS = formulas.map((f) => ({ ...f }));
+const DEFAULT_ESSAYS = essays.map((e) => ({ ...e, outline: [...e.outline] }));
+
+let subjects = [{ ...DEFAULT_SUBJECT_META }];
+let activeSubjectId = loadActiveSubjectId();
+let serverWritable = false;
+
+let state = loadState(activeSubjectId);
+let examConfig = loadExamConfig(activeSubjectId);
 let activeView = 'dashboard';
+
+let promptMode = 'chapter';
+let validatedImport = null;
 
 let bankPage = 1;
 let pendingChoices = {};
@@ -339,10 +357,76 @@ let examSet = [];
 let examAnswers = {};
 let activeExamMeta = null;
 
-function loadState() {
+function stateKeyFor(subjectId) {
+  return `dav-quiz-state:${subjectId || 'qttcdn'}`;
+}
+
+function examCfgKeyFor(subjectId) {
+  return `dav-quiz-exam-cfg:${subjectId || 'qttcdn'}`;
+}
+
+function loadActiveSubjectId() {
+  try {
+    return localStorage.getItem(ACTIVE_SUBJECT_KEY) || 'qttcdn';
+  } catch {
+    return 'qttcdn';
+  }
+}
+
+function saveActiveSubjectId(id) {
+  activeSubjectId = id || 'qttcdn';
+  try {
+    localStorage.setItem(ACTIVE_SUBJECT_KEY, activeSubjectId);
+  } catch {}
+}
+
+function slugifyVi(str) {
+  return String(str || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/đ/g, 'd')
+    .replace(/Đ/g, 'd')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 48);
+}
+
+function loadBrowserSubjects() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(BROWSER_SUBJECTS_KEY));
+    return raw && typeof raw === 'object' ? raw : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveBrowserSubjects(map) {
+  try {
+    localStorage.setItem(BROWSER_SUBJECTS_KEY, JSON.stringify(map));
+    return true;
+  } catch {
+    toast('Không đủ bộ nhớ trình duyệt. Hãy tải file JSON về chép vào thư mục data/.');
+    return false;
+  }
+}
+
+function getActiveSubjectMeta() {
+  return subjects.find((s) => s.id === activeSubjectId) || subjects[0] || DEFAULT_SUBJECT_META;
+}
+
+function loadState(subjectId = activeSubjectId) {
   const fallback = { answers: {}, saved: [], examCount: 0, history: [] };
   try {
-    const parsed = JSON.parse(localStorage.getItem(STORE));
+    let raw = localStorage.getItem(stateKeyFor(subjectId));
+    if (!raw && subjectId === 'qttcdn') {
+      const legacy = localStorage.getItem(LEGACY_STORE);
+      if (legacy) {
+        localStorage.setItem(stateKeyFor('qttcdn'), legacy);
+        raw = legacy;
+      }
+    }
+    const parsed = JSON.parse(raw);
     if (!parsed || typeof parsed !== 'object') return fallback;
     return {
       answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
@@ -357,24 +441,24 @@ function loadState() {
 
 function saveState() {
   try {
-    localStorage.setItem(STORE, JSON.stringify(state));
+    localStorage.setItem(stateKeyFor(activeSubjectId), JSON.stringify(state));
   } catch {}
   renderDashboard();
   renderQuizStats();
 }
 
-function loadExamConfig() {
+function loadExamConfig(subjectId = activeSubjectId) {
   const defaults = {
     count: 30,
     minutes: 90,
     scope: 'all',
-    chapters: [1],
+    chapters: chapters.length ? [chapters[0].id] : [1],
     difficulties: [],
     type: 'all',
   };
 
   try {
-    const raw = JSON.parse(localStorage.getItem(EXAM_CFG_STORE));
+    const raw = JSON.parse(localStorage.getItem(examCfgKeyFor(subjectId)));
     if (!raw || typeof raw !== 'object') return defaults;
 
     return {
@@ -383,7 +467,7 @@ function loadExamConfig() {
       scope: raw.scope === 'custom' ? 'custom' : 'all',
       chapters: Array.isArray(raw.chapters)
         ? raw.chapters.map(Number).filter((n) => chapters.some((c) => c.id === n))
-        : [1],
+        : defaults.chapters,
       difficulties: Array.isArray(raw.difficulties)
         ? raw.difficulties.filter((d) => ['Dễ', 'Trung bình', 'Khó'].includes(d))
         : [],
@@ -396,8 +480,98 @@ function loadExamConfig() {
 
 function saveExamConfig() {
   try {
-    localStorage.setItem(EXAM_CFG_STORE, JSON.stringify(examConfig));
+    localStorage.setItem(examCfgKeyFor(activeSubjectId), JSON.stringify(examConfig));
   } catch {}
+}
+
+function renderSubjectHeader() {
+  const meta = getActiveSubjectMeta();
+  const labelEl = $('#activeSubjectLabel');
+  if (labelEl) labelEl.textContent = `${meta.name}:`;
+
+  const descEl = $('#activeSubjectDesc');
+  if (descEl) {
+    descEl.textContent =
+      meta.desc || 'Ôn tập trắc nghiệm theo chương, tiến độ được lưu riêng cho từng môn.';
+  }
+
+  document.title = `DAV Quiz — ${meta.shortName || meta.name}`;
+
+  const navSelect = $('#subjectSwitcher');
+  if (navSelect) {
+    navSelect.innerHTML =
+      subjects
+        .map((s) => `<option value="${esc(s.id)}">${esc(s.shortName || s.name)}</option>`)
+        .join('') + '<option value="__manage__">+ Quản lý / Thêm môn...</option>';
+    navSelect.value = subjects.some((s) => s.id === activeSubjectId) ? activeSubjectId : subjects[0]?.id || 'qttcdn';
+  }
+
+  const targetSelect = $('#migTargetSubject');
+  if (targetSelect) {
+    const prev = targetSelect.value;
+    targetSelect.innerHTML = subjects
+      .map((s) => `<option value="${esc(s.id)}">${esc(s.name)} (data/${esc(s.id)}/)</option>`)
+      .join('');
+    targetSelect.value = subjects.some((s) => s.id === prev) ? prev : activeSubjectId;
+  }
+
+  const badge = $('#migServerBadge');
+  if (badge) {
+    if (serverWritable) {
+      badge.className = 'badge badge-success';
+      badge.textContent = 'Kết nối data/ (ghi file trực tiếp)';
+    } else {
+      badge.className = 'badge badge-info';
+      badge.textContent = 'Chế độ tĩnh (lưu trình duyệt)';
+    }
+  }
+
+  const intro = $('#migImportIntro');
+  if (intro) {
+    intro.innerHTML = serverWritable
+      ? 'Dán nguyên đoạn AI trả về vào ô dưới đây (web tự bỏ khung <code>```json</code> nếu có), bấm kiểm tra rồi bấm lưu để ghi thẳng thành file vào thư mục <code>data/&lt;ma-mon&gt;/</code>.'
+      : 'Bạn đang mở ở chế độ tĩnh (không qua <code>serve.py</code>). Web vẫn kiểm tra JSON, nạp lưu tạm theo từng môn trên trình duyệt và cho tải file <code>.json</code> về chép vào <code>data/</code>.';
+  }
+
+  renderSubjectLibrary();
+}
+
+function renderSubjectLibrary() {
+  const listEl = $('#subjectLibraryList');
+  if (!listEl) return;
+
+  listEl.innerHTML = subjects
+    .map((s) => {
+      const isActive = s.id === activeSubjectId;
+      const countText =
+        typeof s.questionCount === 'number'
+          ? `${s.questionCount} câu`
+          : isActive
+            ? `${questions.length} câu`
+            : '';
+
+      return `
+        <div class="subject-lib-item ${isActive ? 'is-active' : ''}">
+          <div class="subject-lib-info">
+            <strong title="${esc(s.name)}">${esc(s.name)}</strong>
+            <small>data/${esc(s.id)}/${countText ? ` · ${countText}` : ''}</small>
+          </div>
+          <div class="subject-lib-actions">
+            ${
+              isActive
+                ? '<span class="tag tag-calc">Đang mở</span>'
+                : `<button type="button" class="btn btn-outline btn-sm" data-open-subject="${esc(s.id)}">Mở</button>`
+            }
+            ${
+              subjects.length > 1
+                ? `<button type="button" class="btn btn-danger-outline btn-sm" data-delete-subject="${esc(s.id)}" title="Xóa môn này">✕</button>`
+                : ''
+            }
+          </div>
+        </div>
+      `;
+    })
+    .join('');
 }
 
 let toastTimer = null;
@@ -470,6 +644,10 @@ function go(view) {
   if (view === 'exam') renderExamConfig();
   if (view === 'tearsheet') renderFormulas();
   if (view === 'essay') renderEssays();
+  if (view === 'migrate') {
+    renderPromptPreview();
+    renderSubjectHeader();
+  }
 
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -491,6 +669,16 @@ $('#mobileMenu').addEventListener('click', () => {
   const nav = $('.main-nav');
   const open = nav.classList.toggle('open');
   $('#mobileMenu').setAttribute('aria-expanded', String(open));
+});
+
+$('#subjectSwitcher').addEventListener('change', async (e) => {
+  const val = e.target.value;
+  if (val === '__manage__') {
+    e.target.value = activeSubjectId;
+    go('migrate');
+    return;
+  }
+  await switchSubject(val);
 });
 
 // --- Dashboard ---
@@ -517,6 +705,13 @@ function renderDashboard() {
   $('#sideUnansweredCount').textContent = Math.max(0, total - done);
   $('#sideWrongCount').textContent = wrong;
   $('#sideFormulaCount').textContent = formulas.length;
+
+  if (!chapters.length) {
+    $('#chapterProgress').innerHTML =
+      '<div class="empty-state">Môn này chưa có chương nào. Mở mục <strong>Quản lý môn</strong> để tạo prompt và nạp câu hỏi JSON vào thư mục môn.</div>';
+    renderRecentSessions();
+    return;
+  }
 
   $('#chapterProgress').innerHTML = chapters
     .map((c) => {
@@ -1482,6 +1677,12 @@ $('#formulaSearch').addEventListener('input', renderFormulas);
 $('#formulaChapter').addEventListener('change', renderFormulas);
 
 function renderEssays() {
+  if (!essays.length) {
+    $('#essayList').innerHTML =
+      '<div class="card empty-state">Môn này chưa có dàn ý tự luận. Bạn có thể dùng mục Quản lý môn để tạo gợi ý tự luận bằng AI.</div>';
+    return;
+  }
+
   $('#essayList').innerHTML = essays
     .map(
       (e) => `
@@ -1955,7 +2156,523 @@ $('#examResult').addEventListener('click', (e) => {
   if (e.target.id === 'reconfigExam') showExamIntro();
 });
 
-// --- Data Loading ---
+// --- Migrate / Prompt Builder & Multi-Subject Disk Importer ---
+
+function padNum(n, width) {
+  return String(Math.max(1, Number(n) || 1)).padStart(width, '0');
+}
+
+function getSelectedTargetSubject() {
+  const targetId = $('#migTargetSubject')?.value || activeSubjectId;
+  return subjects.find((s) => s.id === targetId) || getActiveSubjectMeta();
+}
+
+function buildPromptText() {
+  const targetMeta = getSelectedTargetSubject();
+  const subj = targetMeta?.name || '[TÊN MÔN HỌC]';
+  const chNum = Math.max(1, Number($('#migChapterNum')?.value) || 1);
+  const chTitle = ($('#migChapterTitle')?.value || '').trim() || '[TÊN CHƯƠNG]';
+  const count = Math.max(5, Math.min(150, Number($('#migCount')?.value) || 50));
+  const startIdx = Math.max(1, Number($('#migStartIdx')?.value) || 1);
+  const endIdx = startIdx + count - 1;
+  const typeMode = $('#migTypeMode')?.value || 'concept';
+
+  const chCode = padNum(chNum, 2);
+  const startId = `CH${chCode}_Q${padNum(startIdx, 3)}`;
+  const endId = `CH${chCode}_Q${padNum(endIdx, 3)}`;
+
+  if (promptMode === 'meta') {
+    return `Dựa trên đề cương và tài liệu môn ${subj} tôi gửi kèm, hãy trả về đúng một đối tượng JSON chứa formulas và essays để cập nhật vào data/${targetMeta.id}/subject.json:
+
+{
+  "formulas": [
+    { "ch": 1, "name": "Tên công thức hoặc khái niệm", "f": "Biểu thức / tóm tắt ngắn", "desc": "Giải thích ngắn" }
+  ],
+  "essays": [
+    { "ch": 1, "title": "Đề bài tự luận", "level": "Lý thuyết", "outline": ["Ý 1", "Ý 2", "Ý 3", "Ý 4"] }
+  ]
+}`;
+  }
+
+  const typeRule =
+    typeMode === 'mixed'
+      ? '- Dạng câu hỏi: dùng "CONCEPT" cho câu lý thuyết và "CALCULATION" cho câu tính toán.\n- Câu tính toán cần tính từng bước trước rồi mới đặt kết quả đúng vào một trong 4 đáp án.'
+      : '- Dạng câu hỏi: để toàn bộ là "CONCEPT".';
+
+  if (promptMode === 'continue') {
+    return `Tiếp tục tạo thêm ${count} câu hỏi trắc nghiệm cho Chương ${chNum}: ${chTitle} (môn ${subj}), đánh mã từ ${startId} đến ${endId}.
+
+Yêu cầu:
+- Không lặp lại câu hỏi hoặc tình huống đã tạo ở đợt trước; khai thác các ý còn lại trong slide.
+- Độ khó chia đều: khoảng 35% EASY, 45% MEDIUM, 20% HARD.
+${typeRule}
+- Đáp án đúng chia đều A, B, C, D.
+- Chỉ trả về đúng mảng JSON [ ... ] theo đúng mẫu đợt trước, không viết thêm lời giải thích bên ngoài.`;
+  }
+
+  return `Dựa vào tài liệu Chương ${chNum}: ${chTitle} (môn ${subj}) tôi gửi kèm, hãy tạo ${count} câu hỏi trắc nghiệm bằng tiếng Việt, đánh mã từ ${startId} đến ${endId}.
+
+Yêu cầu:
+- Độ khó chia đều: khoảng 35% EASY, 45% MEDIUM, 20% HARD.
+${typeRule}
+- Đáp án đúng chia đều A, B, C, D.
+- Chỉ trả về đúng mảng JSON, không viết thêm lời giải thích bên ngoài.
+
+Mẫu mỗi câu:
+[
+  {
+    "id": "${startId}",
+    "chapter": ${chNum},
+    "topic": "Tên mục kiến thức",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Nội dung câu hỏi?",
+    "options": [
+      { "id": "A", "text": "Đáp án A" },
+      { "id": "B", "text": "Đáp án B" },
+      { "id": "C", "text": "Đáp án C" },
+      { "id": "D", "text": "Đáp án D" }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ý chính",
+      "formula": "",
+      "solution": ["Giải thích ngắn vì sao đáp án B đúng."],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": ${chNum},
+      "pages": [3]
+    }
+  }
+]`;
+}
+
+function renderPromptPreview() {
+  const out = $('#generatedPrompt');
+  if (!out) return;
+  out.value = buildPromptText();
+
+  $$('#promptModeGroup [data-pmode]').forEach((btn) => {
+    btn.classList.toggle('active', btn.dataset.pmode === promptMode);
+  });
+
+  const chNum = Math.max(1, Number($('#migChapterNum')?.value) || 1);
+  const dlBtn = $('#migDownloadChapterBtn');
+  if (dlBtn) {
+    dlBtn.textContent = `Tải file questions_chapter_${chNum}.json`;
+  }
+}
+
+function stripCodeFences(raw) {
+  let text = String(raw || '').trim();
+  if (text.startsWith('```')) {
+    text = text.replace(/^```[a-zA-Z]*\s*/, '').replace(/\s*```$/, '').trim();
+  }
+  return text;
+}
+
+function validateImportedJson(rawText) {
+  const cleaned = stripCodeFences(rawText);
+  if (!cleaned) {
+    return { ok: false, errors: ['Bạn chưa dán nội dung JSON vào ô kiểm tra.'] };
+  }
+
+  let parsed;
+  try {
+    parsed = JSON.parse(cleaned);
+  } catch (err) {
+    return {
+      ok: false,
+      errors: [
+        `Lỗi cú pháp JSON: ${err.message}. Hãy copy đoạn này gửi AI nhờ sửa dấu ngoặc hoặc dấu phẩy thừa.`,
+      ],
+    };
+  }
+
+  if (!Array.isArray(parsed) || !parsed.length) {
+    return { ok: false, errors: ['Dữ liệu phải là một mảng JSON [ ... ] chứa ít nhất 1 câu hỏi.'] };
+  }
+
+  const defaultCh = Math.max(1, Number($('#migChapterNum')?.value) || 1);
+  const errors = [];
+  const normalizedRaw = [];
+  let easy = 0;
+  let medium = 0;
+  let hard = 0;
+  let calc = 0;
+  let concept = 0;
+  const chaptersFound = new Set();
+
+  parsed.forEach((item, idx) => {
+    if (!item || typeof item !== 'object') {
+      errors.push(`Câu #${idx + 1}: không phải đối tượng JSON hợp lệ.`);
+      return;
+    }
+
+    const qText = (item.question || item.q || '').trim();
+    if (!qText) errors.push(`Câu #${idx + 1}: thiếu nội dung câu hỏi (question).`);
+
+    const opts = Array.isArray(item.options) ? item.options : Array.isArray(item.o) ? item.o : null;
+    if (!opts || opts.length !== 4) {
+      errors.push(`Câu #${idx + 1}: phải có đúng 4 đáp án (options).`);
+    }
+
+    const ansIdx =
+      typeof item.correctAnswer === 'string'
+        ? 'ABCD'.indexOf(item.correctAnswer.trim().toUpperCase())
+        : Number.isInteger(item.a)
+          ? item.a
+          : -1;
+    if (ansIdx < 0 || ansIdx > 3) {
+      errors.push(`Câu #${idx + 1}: đáp án đúng (correctAnswer) phải là A, B, C hoặc D.`);
+    }
+
+    const ch = Number(item.chapter ?? item.ch ?? item.source?.chapter ?? defaultCh) || defaultCh;
+    chaptersFound.add(ch);
+
+    const diff = String(item.difficulty || 'MEDIUM').toUpperCase();
+    if (diff === 'EASY') easy++;
+    else if (diff === 'HARD') hard++;
+    else medium++;
+
+    const isCalc = String(item.type || '').toLowerCase() === 'calculation';
+    if (isCalc) calc++;
+    else concept++;
+
+    const formattedOpts = (opts || []).map((o, i) =>
+      typeof o === 'string' ? { id: 'ABCD'[i], text: o } : { id: o.id || 'ABCD'[i], text: String(o.text ?? '') }
+    );
+
+    normalizedRaw.push({
+      id: item.id || `CH${padNum(ch, 2)}_Q${padNum(idx + 1, 3)}`,
+      chapter: ch,
+      topic: String(item.topic || '').trim(),
+      difficulty: ['EASY', 'MEDIUM', 'HARD'].includes(diff) ? diff : 'MEDIUM',
+      type: isCalc ? 'CALCULATION' : 'CONCEPT',
+      question: qText,
+      options: formattedOpts,
+      correctAnswer: ansIdx >= 0 ? 'ABCD'[ansIdx] : 'A',
+      explanation: {
+        concept: item.explanation?.concept || item.topic || '',
+        formula: item.explanation?.formula || '',
+        solution: Array.isArray(item.explanation?.solution)
+          ? item.explanation.solution
+          : [item.why || ''],
+        conclusion: item.explanation?.conclusion || (ansIdx >= 0 ? `Đáp án đúng: ${'ABCD'[ansIdx]}.` : ''),
+      },
+      source: item.source || { chapter: ch, pages: [] },
+    });
+  });
+
+  if (errors.length) {
+    return { ok: false, errors };
+  }
+
+  return {
+    ok: true,
+    items: normalizedRaw,
+    stats: {
+      total: normalizedRaw.length,
+      chapters: [...chaptersFound].sort((a, b) => a - b),
+      targetCh: chaptersFound.size === 1 ? [...chaptersFound][0] : defaultCh,
+      easy,
+      medium,
+      hard,
+      calc,
+      concept,
+    },
+  };
+}
+
+function runImportValidation() {
+  const statusEl = $('#migCheckStatus');
+  const importChBtn = $('#migImportChapterBtn');
+  const dlBtn = $('#migDownloadChapterBtn');
+  const targetMeta = getSelectedTargetSubject();
+
+  const res = validateImportedJson($('#migJsonInput').value);
+  statusEl.classList.remove('hidden');
+
+  if (!res.ok) {
+    validatedImport = null;
+    importChBtn.disabled = true;
+    dlBtn.disabled = true;
+    statusEl.className = 'cfg-pool-hint error mt-12';
+    statusEl.textContent = res.errors.slice(0, 4).join(' ');
+    return;
+  }
+
+  validatedImport = res;
+  const s = res.stats;
+  importChBtn.disabled = false;
+  dlBtn.disabled = false;
+  importChBtn.textContent = serverWritable
+    ? `Lưu vào data/${targetMeta.id}/questions_chapter_${s.targetCh}.json`
+    : `Nạp Chương ${s.targetCh} vào trình duyệt (${s.total} câu)`;
+  dlBtn.textContent = `Tải file questions_chapter_${s.targetCh}.json`;
+
+  statusEl.className = 'cfg-pool-hint mt-12';
+  statusEl.textContent = `Hợp lệ: ${s.total} câu (Chương ${s.chapters.join(', ')}) · ${s.easy} Dễ / ${s.medium} Trung bình / ${s.hard} Khó · ${s.concept} CONCEPT / ${s.calc} CALCULATION.`;
+}
+
+function downloadJsonFile(filename, dataObj) {
+  const blob = new Blob([`${JSON.stringify(dataObj, null, 2)}\n`], { type: 'application/json;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = filename;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+$('#promptModeGroup').addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-pmode]');
+  if (!btn) return;
+  promptMode = btn.dataset.pmode;
+  renderPromptPreview();
+});
+
+['migTargetSubject', 'migChapterTitle', 'migChapterNum', 'migCount', 'migStartIdx', 'migTypeMode'].forEach((id) => {
+  const el = $(`#${id}`);
+  if (el) {
+    el.addEventListener('input', () => {
+      renderPromptPreview();
+      if (validatedImport?.ok) runImportValidation();
+    });
+    el.addEventListener('change', () => {
+      renderPromptPreview();
+      if (validatedImport?.ok) runImportValidation();
+    });
+  }
+});
+
+$('#newSubjectName').addEventListener('input', (e) => {
+  const slugEl = $('#newSubjectSlug');
+  if (slugEl && !slugEl.dataset.manual) {
+    slugEl.value = slugifyVi(e.target.value);
+  }
+});
+
+$('#newSubjectSlug').addEventListener('input', (e) => {
+  e.target.dataset.manual = e.target.value.trim() ? '1' : '';
+});
+
+$('#createSubjectBtn').addEventListener('click', async () => {
+  const name = ($('#newSubjectName').value || '').trim();
+  const slug = slugifyVi($('#newSubjectSlug').value || name);
+  if (!name) {
+    toast('Hãy nhập tên môn học mới.');
+    return;
+  }
+  if (!slug) {
+    toast('Mã thư mục không hợp lệ (dùng chữ không dấu, số và dấu gạch ngang).');
+    return;
+  }
+
+  if (serverWritable) {
+    try {
+      const res = await fetch('/api/subjects', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: slug, name, shortName: name }),
+      });
+      const payload = await res.json();
+      if (!res.ok || !payload.ok) {
+        toast(payload.error || 'Không tạo được thư mục môn học.');
+        return;
+      }
+      subjects = payload.subjects || subjects;
+    } catch {
+      toast('Lỗi kết nối tới serve.py khi tạo môn mới.');
+      return;
+    }
+  } else {
+    const map = loadBrowserSubjects();
+    if (!map[slug]) {
+      map[slug] = {
+        id: slug,
+        name,
+        shortName: name,
+        desc: `Ôn tập trắc nghiệm môn ${name}.`,
+        formulas: [],
+        essays: [],
+        chapters: [],
+        chaptersData: {},
+      };
+    }
+    if (!saveBrowserSubjects(map)) return;
+    if (!subjects.some((s) => s.id === slug)) {
+      subjects.push({ id: slug, name, shortName: name, desc: map[slug].desc, questionCount: 0 });
+    }
+  }
+
+  $('#newSubjectName').value = '';
+  $('#newSubjectSlug').value = '';
+  $('#newSubjectSlug').dataset.manual = '';
+
+  await switchSubject(slug);
+  const targetSel = $('#migTargetSubject');
+  if (targetSel) targetSel.value = slug;
+  renderPromptPreview();
+  toast(serverWritable ? `Đã tạo thư mục data/${slug}/ và chuyển sang môn mới.` : `Đã tạo môn ${name} trên trình duyệt.`);
+});
+
+$('#subjectLibraryList').addEventListener('click', async (e) => {
+  const openBtn = e.target.closest('[data-open-subject]');
+  if (openBtn) {
+    await switchSubject(openBtn.dataset.openSubject);
+    toast(`Đã chuyển sang môn: ${getActiveSubjectMeta().name}`);
+    return;
+  }
+
+  const delBtn = e.target.closest('[data-delete-subject]');
+  if (delBtn) {
+    const slug = delBtn.dataset.deleteSubject;
+    const meta = subjects.find((s) => s.id === slug);
+    const msg = serverWritable
+      ? `Xóa hẳn thư mục data/${slug}/ (${meta?.name || slug}) khỏi máy?`
+      : `Xóa môn ${meta?.name || slug} khỏi trình duyệt?`;
+    if (!confirm(msg)) return;
+
+    if (serverWritable) {
+      try {
+        const res = await fetch(`/api/subjects/${encodeURIComponent(slug)}`, { method: 'DELETE' });
+        const payload = await res.json();
+        if (!res.ok || !payload.ok) {
+          toast(payload.error || 'Không xóa được môn học.');
+          return;
+        }
+        subjects = payload.subjects || subjects.filter((s) => s.id !== slug);
+      } catch {
+        toast('Lỗi kết nối tới serve.py khi xóa môn.');
+        return;
+      }
+    } else {
+      const map = loadBrowserSubjects();
+      delete map[slug];
+      saveBrowserSubjects(map);
+      subjects = subjects.filter((s) => s.id !== slug);
+    }
+
+    if (activeSubjectId === slug) {
+      const nextId = subjects[0]?.id || 'qttcdn';
+      await switchSubject(nextId);
+    } else {
+      renderSubjectHeader();
+    }
+    toast(`Đã xóa môn ${meta?.name || slug}.`);
+  }
+});
+
+$('#copyPromptBtn').addEventListener('click', async () => {
+  const text = $('#generatedPrompt').value;
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      $('#generatedPrompt').select();
+      document.execCommand('copy');
+    }
+    toast('Đã sao chép prompt mẫu.');
+  } catch {
+    $('#generatedPrompt').select();
+    document.execCommand('copy');
+    toast('Đã sao chép prompt mẫu.');
+  }
+});
+
+$('#migFileInput').addEventListener('change', (e) => {
+  const file = e.target.files?.[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    $('#migJsonInput').value = String(reader.result || '');
+    runImportValidation();
+  };
+  reader.readAsText(file, 'utf-8');
+  e.target.value = '';
+});
+
+$('#migJsonInput').addEventListener('input', () => {
+  validatedImport = null;
+  $('#migImportChapterBtn').disabled = true;
+  $('#migDownloadChapterBtn').disabled = true;
+});
+
+$('#migValidateBtn').addEventListener('click', runImportValidation);
+
+$('#migImportChapterBtn').addEventListener('click', async () => {
+  if (!validatedImport?.ok) return;
+  const targetMeta = getSelectedTargetSubject();
+  const slug = targetMeta.id;
+  const targetCh = validatedImport.stats.targetCh;
+  const chTitle = ($('#migChapterTitle')?.value || '').trim() || `Chương ${targetCh}`;
+  const incoming = validatedImport.items.map((q) => ({ ...q, chapter: targetCh }));
+
+  if (serverWritable) {
+    try {
+      const res = await fetch(`/api/subjects/${encodeURIComponent(slug)}/chapters/${targetCh}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: chTitle,
+          subjectName: targetMeta.name,
+          questions: incoming,
+        }),
+      });
+      const payload = await res.json();
+      if (!res.ok || !payload.ok) {
+        toast(payload.error || 'Không ghi được file JSON.');
+        return;
+      }
+      if (Array.isArray(payload.subjects)) subjects = payload.subjects;
+      await switchSubject(slug);
+      toast(`Đã lưu ${incoming.length} câu vào ${payload.file}`);
+    } catch {
+      toast('Lỗi kết nối tới serve.py khi lưu file chương.');
+    }
+  } else {
+    const map = loadBrowserSubjects();
+    if (!map[slug]) {
+      map[slug] = {
+        id: slug,
+        name: targetMeta.name,
+        shortName: targetMeta.shortName || targetMeta.name,
+        desc: targetMeta.desc || '',
+        formulas: slug === activeSubjectId ? formulas : [],
+        essays: slug === activeSubjectId ? essays : [],
+        chapters: slug === activeSubjectId ? chapters : [],
+        chaptersData: {},
+      };
+    }
+    map[slug].chaptersData[String(targetCh)] = incoming;
+    const chList = Array.isArray(map[slug].chapters) ? [...map[slug].chapters] : [];
+    const idx = chList.findIndex((c) => Number(c.id) === targetCh);
+    if (idx >= 0) {
+      chList[idx] = { ...chList[idx], title: chTitle, count: incoming.length };
+    } else {
+      chList.push({ id: targetCh, title: chTitle, desc: '', topics: [], count: incoming.length });
+      chList.sort((a, b) => Number(a.id) - Number(b.id));
+    }
+    map[slug].chapters = chList;
+    if (!saveBrowserSubjects(map)) return;
+
+    await switchSubject(slug);
+    toast(`Đã nạp ${incoming.length} câu vào Chương ${targetCh} (${targetMeta.name}) trên trình duyệt.`);
+  }
+});
+
+$('#migDownloadChapterBtn').addEventListener('click', () => {
+  if (!validatedImport?.ok) return;
+  const targetCh = validatedImport.stats.targetCh;
+  downloadJsonFile(`questions_chapter_${targetCh}.json`, validatedImport.items);
+  toast(`Đã tải xuống questions_chapter_${targetCh}.json.`);
+});
+
+// --- Data Loading (Multi-subject with Disk API + Static + file:// fallback) ---
 
 function loadFallbackScript(src) {
   return new Promise((resolve, reject) => {
@@ -1974,15 +2691,26 @@ function loadFallbackScript(src) {
 
 function syncChapterFilters() {
   const select = $('#chapterFilter');
-  if (!select) return;
+  if (select) {
+    const current = select.value;
+    select.innerHTML =
+      '<option value="all">Tất cả chương</option>' +
+      chapters.map((c) => `<option value="${c.id}">Chương ${c.id}: ${esc(c.title)}</option>`).join('');
+    if ([...select.options].some((o) => o.value === current)) {
+      select.value = current;
+    }
+  }
 
-  const current = select.value;
-  select.innerHTML =
-    '<option value="all">Tất cả chương</option>' +
-    chapters.map((c) => `<option value="${c.id}">Chương ${c.id}: ${esc(c.title)}</option>`).join('');
-
-  if ([...select.options].some((o) => o.value === current)) {
-    select.value = current;
+  const fSelect = $('#formulaChapter');
+  if (fSelect) {
+    const curF = fSelect.value;
+    const fChs = [...new Set(formulas.map((f) => Number(f.ch)).filter(Boolean))].sort((a, b) => a - b);
+    fSelect.innerHTML =
+      '<option value="all">Tất cả chương</option>' +
+      fChs.map((id) => `<option value="${id}">Chương ${id}</option>`).join('');
+    if ([...fSelect.options].some((o) => o.value === curF)) {
+      fSelect.value = curF;
+    }
   }
 }
 
@@ -2006,122 +2734,285 @@ function normalizeBank(bank) {
   }));
 }
 
-async function fetchChapterBank() {
-  let chIds = chapters.map((c) => c.id);
+async function detectServerAndSubjects() {
+  const browserMap = loadBrowserSubjects();
+  let diskSubjects = null;
 
-  try {
-    const chRes = await fetch('./data/chapters.json', { cache: 'no-store' });
-    if (chRes.ok) {
-      const chMeta = await chRes.json();
-      if (Array.isArray(chMeta) && chMeta.length) {
-        const prevMap = new Map(chapters.map((c) => [c.id, c]));
-        chapters = chMeta.map((c) => {
-          const id = Number(c.id);
-          const prev = prevMap.get(id);
-          return {
-            id,
-            title: c.title || prev?.title || `Chương ${id}`,
-            desc: c.desc ?? prev?.desc ?? '',
-            topics: Array.isArray(c.topics) ? c.topics : prev?.topics || [],
-          };
-        });
-
-        chIds = chapters.map((c) => c.id);
-        examConfig.chapters = examConfig.chapters.filter((id) => chIds.includes(id));
-        if (examConfig.scope === 'custom' && !examConfig.chapters.length && chIds.length) {
-          examConfig.chapters = [chIds[0]];
-        }
-        syncChapterFilters();
+  if (location.protocol !== 'file:') {
+    try {
+      const hRes = await fetch('/api/health', { cache: 'no-store' });
+      if (hRes.ok) {
+        const hData = await hRes.json();
+        serverWritable = Boolean(hData?.ok && hData?.writable);
       }
+    } catch {
+      serverWritable = false;
     }
-  } catch {}
 
-  const results = await Promise.all(
-    chIds.map(async (id) => {
-      const path = `./data/questions_chapter_${id}.json`;
-      const res = await fetch(path, { cache: 'no-store' });
-      if (!res.ok) return { id, missing: true, items: [] };
+    if (serverWritable) {
+      // Auto-sync any subjects/chapters that were saved in browser storage while server was offline/old
+      const pendingBrowserEntries = Object.values(browserMap);
+      if (pendingBrowserEntries.length) {
+        let syncedCount = 0;
+        const remainingMap = { ...browserMap };
+        for (const b of pendingBrowserEntries) {
+          try {
+            const createRes = await fetch('/api/subjects', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                id: b.id,
+                name: b.name || b.id,
+                shortName: b.shortName || b.name || b.id,
+                desc: b.desc || '',
+              }),
+            });
+            if (!createRes.ok) continue;
+
+            const chList = Array.isArray(b.chapters) ? b.chapters : [];
+            let allChOk = true;
+            for (const [chKey, items] of Object.entries(b.chaptersData || {})) {
+              if (!Array.isArray(items) || !items.length) continue;
+              const chMeta = chList.find((c) => Number(c.id) === Number(chKey));
+              const chRes = await fetch(`/api/subjects/${encodeURIComponent(b.id)}/chapters/${Number(chKey)}`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                  title: chMeta?.title || `Chương ${chKey}`,
+                  subjectName: b.name || b.id,
+                  questions: items,
+                }),
+              });
+              if (!chRes.ok) allChOk = false;
+            }
+
+            if (allChOk) {
+              delete remainingMap[b.id];
+              syncedCount++;
+            }
+          } catch {}
+        }
+
+        if (syncedCount > 0) {
+          saveBrowserSubjects(remainingMap);
+          toast(`Đã đồng bộ ${syncedCount} môn lưu tạm trên trình duyệt vào thư mục data/.`);
+        }
+      }
 
       try {
-        const items = await res.json();
-        if (!Array.isArray(items)) {
-          return {
-            id,
-            error: `File data/questions_chapter_${id}.json không đúng dạng danh sách [ ... ].`,
-            items: [],
-          };
+        const sRes = await fetch('/api/subjects', { cache: 'no-store' });
+        if (sRes.ok) {
+          const sData = await sRes.json();
+          if (Array.isArray(sData?.subjects) && sData.subjects.length) {
+            diskSubjects = sData.subjects;
+          }
         }
-        return {
-          id,
-          items: items.map((q) => ({ ...q, chapter: q.chapter ?? q.ch ?? id })),
-        };
-      } catch {
-        return {
-          id,
-          error: `Lỗi cú pháp JSON ở file data/questions_chapter_${id}.json.`,
-          items: [],
-        };
+      } catch {}
+    }
+
+    if (!diskSubjects) {
+      try {
+        const idxRes = await fetch('./data/subjects.json', { cache: 'no-store' });
+        if (idxRes.ok) {
+          const idxData = await idxRes.json();
+          if (Array.isArray(idxData) && idxData.length) {
+            diskSubjects = idxData;
+          }
+        }
+      } catch {}
+    }
+  }
+
+  const merged = diskSubjects ? [...diskSubjects] : [{ ...DEFAULT_SUBJECT_META }];
+
+  if (!serverWritable) {
+    Object.values(browserMap).forEach((b) => {
+      if (!merged.some((s) => s.id === b.id)) {
+        const qCnt = Object.values(b.chaptersData || {}).reduce(
+          (sum, arr) => sum + (Array.isArray(arr) ? arr.length : 0),
+          0
+        );
+        merged.push({
+          id: b.id,
+          name: b.name || b.id,
+          shortName: b.shortName || b.name || b.id,
+          desc: b.desc || '',
+          questionCount: qCnt,
+        });
       }
-    })
-  );
+    });
+  }
 
-  const parseErr = results.find((r) => r.error);
-  const loaded = results.flatMap((r) => r.items);
-
-  if (parseErr) toast(parseErr.error);
-  if (loaded.length) return loaded;
-  if (parseErr) throw new Error(parseErr.error);
-  return null;
+  subjects = merged;
+  if (!subjects.some((s) => s.id === activeSubjectId)) {
+    saveActiveSubjectId(subjects[0]?.id || 'qttcdn');
+  }
 }
 
-async function loadQuestionBank() {
+async function fetchSubjectContent(slug) {
+  const basePath = `./data/${slug}`;
+  let subjChapters = [];
+  let subjFormulas = [];
+  let subjEssays = [];
+  let rawBank = [];
+
+  if (location.protocol !== 'file:') {
+    try {
+      const mRes = await fetch(`${basePath}/subject.json`, { cache: 'no-store' });
+      if (mRes.ok) {
+        const meta = await mRes.json();
+        subjFormulas = Array.isArray(meta.formulas) ? meta.formulas : [];
+        subjEssays = Array.isArray(meta.essays) ? meta.essays : [];
+      }
+    } catch {}
+
+    try {
+      const cRes = await fetch(`${basePath}/chapters.json`, { cache: 'no-store' });
+      if (cRes.ok) {
+        const chMeta = await cRes.json();
+        if (Array.isArray(chMeta)) {
+          subjChapters = chMeta.map((c) => ({
+            id: Number(c.id),
+            title: c.title || `Chương ${c.id}`,
+            desc: c.desc || '',
+            topics: Array.isArray(c.topics) ? c.topics : [],
+          }));
+        }
+      }
+    } catch {}
+
+    if (subjChapters.length) {
+      const results = await Promise.all(
+        subjChapters.map(async (c) => {
+          const path = `${basePath}/questions_chapter_${c.id}.json`;
+          const res = await fetch(path, { cache: 'no-store' });
+          if (!res.ok) return { id: c.id, items: [] };
+          try {
+            const items = await res.json();
+            if (!Array.isArray(items)) {
+              return { id: c.id, error: `File data/${slug}/questions_chapter_${c.id}.json không đúng dạng mảng.`, items: [] };
+            }
+            return {
+              id: c.id,
+              items: items.map((q) => ({ ...q, chapter: q.chapter ?? q.ch ?? c.id })),
+            };
+          } catch {
+            return { id: c.id, error: `Lỗi cú pháp JSON ở file data/${slug}/questions_chapter_${c.id}.json.`, items: [] };
+          }
+        })
+      );
+
+      const parseErr = results.find((r) => r.error);
+      if (parseErr) toast(parseErr.error);
+      rawBank = results.flatMap((r) => r.items);
+    }
+  } else if (slug === 'qttcdn') {
+    subjChapters = DEFAULT_CHAPTERS.map((c) => ({ ...c, topics: [...c.topics] }));
+    subjFormulas = DEFAULT_FORMULAS.map((f) => ({ ...f }));
+    subjEssays = DEFAULT_ESSAYS.map((e) => ({ ...e, outline: [...e.outline] }));
+    rawBank = await loadFallbackScript('./data/questions.js');
+  }
+
+  if (!serverWritable) {
+    const browserEntry = loadBrowserSubjects()[slug];
+    if (browserEntry) {
+      if (Array.isArray(browserEntry.chapters) && browserEntry.chapters.length) {
+        const chMap = new Map(subjChapters.map((c) => [c.id, c]));
+        browserEntry.chapters.forEach((c) => {
+          chMap.set(Number(c.id), {
+            id: Number(c.id),
+            title: c.title || `Chương ${c.id}`,
+            desc: c.desc || '',
+            topics: Array.isArray(c.topics) ? c.topics : [],
+          });
+        });
+        subjChapters = [...chMap.values()].sort((a, b) => a.id - b.id);
+      }
+
+      const overChapters = browserEntry.chaptersData || {};
+      const overriddenIds = new Set(Object.keys(overChapters).map(Number));
+      if (overriddenIds.size) {
+        rawBank = rawBank.filter((q) => !overriddenIds.has(Number(q.chapter ?? q.ch)));
+        Object.entries(overChapters).forEach(([chKey, items]) => {
+          if (Array.isArray(items)) {
+            rawBank.push(...items.map((q) => ({ ...q, chapter: Number(chKey) })));
+          }
+        });
+        rawBank.sort((a, b) => Number(a.chapter ?? a.ch) - Number(b.chapter ?? b.ch));
+      }
+    }
+  }
+
+  return { subjChapters, subjFormulas, subjEssays, rawBank };
+}
+
+async function switchSubject(slug) {
+  clearInterval(examTimer);
+  examSet = [];
+  examAnswers = {};
+  pendingChoices = {};
+  bankPage = 1;
+  practice = { title: '', items: [], index: 0, results: {}, pending: {}, finished: false, savedHistory: false };
+
+  saveActiveSubjectId(slug);
+
+  try {
+    const { subjChapters, subjFormulas, subjEssays, rawBank } = await fetchSubjectContent(slug);
+    chapters = subjChapters;
+    formulas = subjFormulas;
+    essays = subjEssays;
+    questions = normalizeBank(rawBank);
+  } catch (err) {
+    console.error(err);
+    chapters = [];
+    formulas = [];
+    essays = [];
+    questions = [];
+    toast('Không tải được dữ liệu môn học.');
+  }
+
+  state = loadState(activeSubjectId);
+  examConfig = loadExamConfig(activeSubjectId);
+
+  $('#examWorkspace')?.classList.add('hidden');
+  $('#examResult')?.classList.add('hidden');
+  $('#examIntro')?.classList.remove('hidden');
+
+  syncChapterFilters();
+  if ($('#chapterFilter')) $('#chapterFilter').value = 'all';
+  syncTopicFilter();
+  if ($('#topicFilter')) $('#topicFilter').value = 'all';
+  if ($('#difficultyFilter')) $('#difficultyFilter').value = 'all';
+  if ($('#setFilter')) $('#setFilter').value = 'all';
+  if ($('#statusFilter')) $('#statusFilter').value = 'all';
+  if ($('#bankSearch')) $('#bankSearch').value = '';
+
+  renderSubjectHeader();
+  renderPromptPreview();
   renderDashboard();
   renderFormulas();
+  renderQuestions();
   renderEssays();
   renderQuizStats();
   renderExamConfig();
 
-  try {
-    let bank = null;
-
-    if (location.protocol === 'file:') {
-      bank = await loadFallbackScript('./data/questions.js');
+  if (activeView === 'practice') {
+    if (questions.length) {
+      startRandomPractice(20);
     } else {
-      try {
-        bank = await fetchChapterBank();
-      } catch (chErr) {
-        console.error(chErr);
-      }
-
-      if (!bank) {
-        try {
-          const response = await fetch('./data/questions.json', { cache: 'no-store' });
-          if (!response.ok) throw new Error('Không đọc được data/questions.json');
-          bank = await response.json();
-        } catch {
-          bank = await loadFallbackScript('./data/questions.js');
-        }
-      }
+      renderPractice();
     }
-
-    questions = normalizeBank(bank);
-    syncChapterFilters();
-    syncTopicFilter();
-    renderDashboard();
-    renderFormulas();
-    renderQuestions();
-    renderEssays();
-    renderQuizStats();
-    renderExamConfig();
-
-    const hashView = location.hash.replace('#', '');
-    if (['practice', 'bank', 'exam', 'tearsheet', 'essay'].includes(hashView)) {
-      go(hashView);
-    }
-  } catch (err) {
-    console.error(err);
-    toast('Không tải được ngân hàng câu hỏi. Hãy chạy website bằng start.bat hoặc start.sh.');
   }
 }
 
-loadQuestionBank();
+async function initApp() {
+  await detectServerAndSubjects();
+  await switchSubject(activeSubjectId);
+
+  const hashView = location.hash.replace('#', '');
+  if (['practice', 'bank', 'exam', 'tearsheet', 'essay', 'migrate'].includes(hashView)) {
+    go(hashView);
+  }
+}
+
+initApp();
