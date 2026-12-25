@@ -1,64 +1,285 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07111b"><title>QTTCDN — Ôn tập & Thi thử</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212529">
+  <title>QTTCDN — Ôn tập & Thi thử</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <a class="brand" href="#dashboard" aria-label="QTTCDN trang chủ"><span class="brand-mark">Q</span><span>QTTCDN<small>STUDY SPACE</small></span></a>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="brand" href="#dashboard" aria-label="QTTCDN trang chủ">
+        <span class="brand-name">QTTCDN</span>
+        <span class="brand-sub">Ôn tập tài chính doanh nghiệp</span>
+      </a>
+      <button type="button" class="nav-toggle" id="mobileMenu" aria-label="Mở menu điều hướng" aria-expanded="false">☰</button>
       <nav class="main-nav" aria-label="Điều hướng chính">
-        <button class="nav-link active" data-view="dashboard">Tổng quan</button>
-        <button class="nav-link" data-view="overview">Kiến thức</button>
-        <button class="nav-link" data-view="tearsheet">Tear sheet</button>
-        <button class="nav-link" data-view="quiz">Trắc nghiệm</button>
-        <button class="nav-link" data-view="essay">Tự luận</button>
-        <button class="nav-link" data-view="exam">Thi thử</button>
+        <button type="button" class="nav-link active" data-view="dashboard">Tổng quan</button>
+        <button type="button" class="nav-link" data-view="practice">Luyện tập</button>
+        <button type="button" class="nav-link" data-view="bank">Ngân hàng câu hỏi</button>
+        <button type="button" class="nav-link" data-view="exam">Thi thử</button>
+        <button type="button" class="nav-link" data-view="tearsheet">Công thức</button>
+        <button type="button" class="nav-link" data-view="essay">Tự luận</button>
       </nav>
-      <div class="top-actions"><span class="live-dot"></span><span class="top-status">Đang lưu trên thiết bị</span><button class="icon-btn" id="themeBtn" title="Đổi giao diện" aria-label="Đổi giao diện">◐</button></div>
-      <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
-    </header>
+    </div>
+  </header>
 
-    <section class="exam-strip"><div><span class="pulse"></span> KHÔNG GIAN ÔN TẬP <span class="strip-sep">/</span> QUẢN TRỊ TÀI CHÍNH DOANH NGHIỆP</div><div class="strip-meta"><span>30 câu trắc nghiệm</span><i></i><span>2 câu tự luận</span><i></i><span>90 phút</span></div></section>
-
-    <main>
-      <section class="view active" id="view-dashboard">
-        <div class="welcome-row"><div><p class="eyebrow">LEARNING OVERVIEW <span>01 / 06</span></p><h1>Ôn tập có chiến lược.<br><em>Nắm chắc từng chương.</em></h1><p class="subhead">Theo dõi tiến độ, củng cố công thức và luyện tập theo cấu trúc đề thi.</p></div><div class="date-chip"><span class="date-icon">◷</span><div><b id="todayLabel">HÔM NAY</b><small>Study session</small></div></div></div>
-        <div class="stats-grid">
-          <article class="stat-card"><div class="stat-top"><span>ĐÃ HOÀN THÀNH</span><span class="stat-icon">✓</span></div><strong id="statDone">0<span> / 20</span></strong><div class="mini-progress"><span id="doneBar"></span></div><small>Câu hỏi đã trả lời</small></article>
-          <article class="stat-card"><div class="stat-top"><span>ĐỘ CHÍNH XÁC</span><span class="stat-icon">◎</span></div><strong id="statAccuracy">—</strong><div class="stat-note">Tính trên câu đã chấm</div><small>Tỷ lệ trả lời đúng</small></article>
-          <article class="stat-card"><div class="stat-top"><span>CÔNG THỨC</span><span class="stat-icon">ƒx</span></div><strong>24<span> mục</span></strong><div class="stat-note">5 chương kiến thức</div><small>Tra cứu nhanh trong Tear sheet</small></article>
-          <article class="stat-card"><div class="stat-top"><span>ĐỀ THI THỬ</span><span class="stat-icon">⌁</span></div><strong id="statExams">0<span> lần</span></strong><div class="stat-note">Lần thi đã hoàn thành</div><small>Lịch sử được lưu cục bộ</small></article>
+  <main class="container page-main">
+    <!-- DASHBOARD -->
+    <section class="view active" id="view-dashboard">
+      <div class="top-banner">
+        <div class="top-banner-text">
+          <strong>QTTCDN:</strong> Ôn tập trắc nghiệm Quản trị tài chính doanh nghiệp theo 5 chương, lưu tiến độ ngay trên trình duyệt.
         </div>
-        <div class="dashboard-grid">
-          <article class="panel chapter-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR SYLLABUS</p><h2>Lộ trình 5 chương</h2></div><span class="muted-label">NỘI DUNG HỌC</span></div><div id="chapterProgress" class="chapter-list"></div></article>
-          <article class="panel focus-panel"><p class="eyebrow">QUICK PRACTICE</p><h2>Bắt đầu một phiên học</h2><p class="muted">Chọn cách ôn tập phù hợp với mục tiêu hiện tại.</p><button class="quick-action" data-go="quiz"><span class="quick-icon">▤</span><span><b>Luyện trắc nghiệm</b><small>Làm từng câu, xem giải thích ngay</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="tearsheet"><span class="quick-icon">ƒx</span><span><b>Ôn công thức</b><small>Tra cứu nhanh các công thức trọng tâm</small></span><span class="arrow">↗</span></button><button class="quick-action" data-go="exam"><span class="quick-icon">◷</span><span><b>Thi thử tùy chỉnh</b><small>Tự chọn thời gian, số câu, mức độ và chương</small></span><span class="arrow">↗</span></button></article>
+        <div class="top-banner-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="quickRandomPractice">Luyện ngẫu nhiên 20 câu</button>
+          <button type="button" class="btn btn-outline btn-sm" data-go="exam">Thi thử tùy chỉnh</button>
         </div>
-        <div class="notice"><span>i</span><p><b>Lưu ý về dữ liệu:</b> Bộ câu hỏi hiện tại là dữ liệu mẫu được biên soạn dựa trên 5 chương tài liệu và file đề mẫu bạn cung cấp. Hãy kiểm tra lại đáp án/giải thích trước khi dùng làm ngân hàng câu hỏi chính thức.</p></div>
-      </section>
+      </div>
 
-      <section class="view" id="view-overview"><div class="page-heading"><p class="eyebrow">COURSE CONTENT</p><h1>Kiến thức trọng tâm</h1><p class="subhead">Cấu trúc nội dung theo 5 chương trong bộ tài liệu Quản trị tài chính doanh nghiệp.</p></div><div class="content-chapters" id="contentChapters"></div></section>
+      <div class="two-col">
+        <div class="col-main">
+          <div class="section-header">
+            <h1>Danh sách chương</h1>
+            <span class="muted" id="dashboardChapterMeta">5 chương · 500 câu hỏi</span>
+          </div>
 
-      <section class="view" id="view-tearsheet"><div class="page-heading"><p class="eyebrow">FORMULA REFERENCE</p><h1>Tear sheet</h1><p class="subhead">Bảng tra cứu công thức nhanh. Tìm kiếm theo tên, ký hiệu hoặc chủ đề.</p></div><div class="filter-row"><label class="searchbox">⌕ <input id="formulaSearch" placeholder="Tìm công thức, ví dụ: ROE, NPV, EAR..."></label><select id="formulaChapter"><option value="all">Tất cả chương</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></div><div class="formula-grid" id="formulaGrid"></div></section>
+          <div class="card list-card" id="chapterProgress"></div>
 
-      <section class="view" id="view-quiz"><div class="page-heading compact-heading"><div><p class="eyebrow">PRACTICE MODE <span>04 / 06</span></p><h1>Luyện trắc nghiệm</h1><p class="subhead">Chọn đáp án và xác nhận để xem kết quả cùng lời giải.</p></div><div class="quiz-summary"><b id="quizAnswered">0 / 20</b><small>ĐÃ TRẢ LỜI</small></div></div>
-        <div class="quiz-toolbar"><div class="filter-group"><label>Bộ câu hỏi<select id="setFilter"><option value="all">Tất cả câu hỏi</option><option value="core">Kiến thức trọng tâm</option><option value="calculation">Bài tập tính toán</option></select></label><label>Chương<select id="chapterFilter"><option value="all">Tất cả chương</option><option value="1">Chương 1</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></label><label>Mức độ<select id="difficultyFilter"><option value="all">Tất cả</option><option value="Dễ">Dễ</option><option value="Trung bình">Trung bình</option><option value="Khó">Khó</option></select></label><label>Trạng thái<select id="statusFilter"><option value="all">Tất cả</option><option value="unanswered">Chưa làm</option><option value="correct">Đã trả lời đúng</option><option value="wrong">Cần ôn lại</option></select></label></div><div class="quiz-toolbar-actions"><button type="button" class="text-btn" id="resetFilters">Đặt lại bộ lọc ↺</button><button type="button" class="secondary-btn" id="clearFilteredAnswers">↺ Làm sạch câu đang lọc</button><button type="button" class="danger-btn" id="clearAllAnswers">✕ Xóa tất cả đáp án</button></div></div>
-        <div class="quiz-progress-line"><div><span id="quizProgressText">Tiến độ 0%</span><span id="quizScoreText">Đúng 0 · Sai 0</span></div><div class="progress-track"><span id="quizProgressBar"></span></div></div>
-        <div id="questionList" class="question-list"></div><div id="emptyQuestions" class="empty-state hidden">Không có câu hỏi phù hợp với bộ lọc hiện tại.</div>
-      </section>
+          <div class="section-header mt-24">
+            <h2>Phiên luyện tập & thi thử gần đây</h2>
+            <button type="button" class="btn-link hidden" id="clearHistoryBtn">Xóa lịch sử</button>
+          </div>
+          <div class="card" id="recentSessions"></div>
+        </div>
 
-      <section class="view" id="view-essay"><div class="page-heading"><p class="eyebrow">LONG-FORM PRACTICE</p><h1>Luyện tập tự luận</h1><p class="subhead">Dàn ý và các bước triển khai cho dạng câu hỏi tự luận. Đây là khung ôn tập, không phải đáp án mẫu hoàn chỉnh.</p></div><div class="essay-list" id="essayList"></div></section>
+        <aside class="col-side">
+          <div class="card side-card">
+            <div class="card-header">
+              <h2>Thống kê nhanh</h2>
+            </div>
+            <ul class="stat-list">
+              <li>
+                <span>Tổng số câu hỏi</span>
+                <span class="badge badge-dark" id="statTotalQuestions">0</span>
+              </li>
+              <li>
+                <span>Số chương</span>
+                <span class="badge badge-secondary" id="statTotalChapters">5</span>
+              </li>
+              <li>
+                <span>Đã hoàn thành</span>
+                <span class="badge badge-primary" id="statDone">0</span>
+              </li>
+              <li>
+                <span>Trả lời đúng</span>
+                <span class="badge badge-success" id="statCorrect">0</span>
+              </li>
+              <li>
+                <span>Trả lời sai</span>
+                <span class="badge badge-danger" id="statWrong">0</span>
+              </li>
+              <li>
+                <span>Độ chính xác</span>
+                <span class="badge badge-info" id="statAccuracy">—</span>
+              </li>
+              <li>
+                <span>Phiên đã hoàn thành</span>
+                <span class="badge badge-secondary" id="statSessions">0</span>
+              </li>
+            </ul>
+            <div class="side-progress-box">
+              <div class="progress-row-meta">
+                <span>Tiến độ chung</span>
+                <strong id="statDonePct">0%</strong>
+              </div>
+              <div class="progress-bar"><span id="doneBar"></span></div>
+            </div>
+          </div>
 
-      <section class="view" id="view-exam">
-        <div class="page-heading"><p class="eyebrow">EXAM SIMULATOR</p><h1>Thi thử tùy chỉnh</h1><p class="subhead">Tự chọn thời gian, số câu, mức độ, dạng câu hỏi và phạm vi ôn tập (tổng hợp hoặc lọc theo từng chương).</p></div>
-        <div id="examIntro" class="exam-intro panel">
-          <div class="exam-intro-copy">
-            <div class="exam-head-line"><span class="exam-symbol">◷</span><div><p class="eyebrow" id="examEyebrow">MOCK EXAM · TÙY CHỈNH</p><h2>Thiết lập đề thi thử</h2></div></div>
-            <div class="exam-config">
+          <div class="card side-card">
+            <div class="card-header card-header-blue">
+              <h2>Bắt đầu nhanh</h2>
+            </div>
+            <div class="quick-links">
+              <button type="button" class="quick-row" id="sideRandomPractice">
+                <span>Luyện ngẫu nhiên 20 câu</span>
+                <span class="muted">→</span>
+              </button>
+              <button type="button" class="quick-row" id="sideUnansweredPractice">
+                <span>Luyện câu chưa làm</span>
+                <span class="muted" id="sideUnansweredCount">0</span>
+              </button>
+              <button type="button" class="quick-row" id="sideWrongPractice">
+                <span>Ôn lại câu làm sai</span>
+                <span class="muted" id="sideWrongCount">0</span>
+              </button>
+              <button type="button" class="quick-row" data-go="bank">
+                <span>Mở ngân hàng câu hỏi</span>
+                <span class="muted">→</span>
+              </button>
+              <button type="button" class="quick-row" data-go="tearsheet">
+                <span>Tra cứu công thức</span>
+                <span class="muted" id="sideFormulaCount">29</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="card side-card">
+            <div class="card-body small-note">
+              <strong>Lưu trữ cục bộ:</strong> Tiến độ và lịch sử phiên học được lưu trên trình duyệt của bạn. Dùng nút làm sạch trong mục <em>Ngân hàng câu hỏi</em> nếu muốn ôn lại từ đầu.
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PRACTICE INTERFACE (FOCUSED SESSION) -->
+    <section class="view" id="view-practice">
+      <div class="practice-topbar card">
+        <div class="practice-session-info">
+          <strong id="practiceSessionTitle">Luyện tập ngẫu nhiên</strong>
+          <span class="muted" id="practiceSessionMeta">Đang tải...</span>
+        </div>
+        <div class="practice-topbar-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="practiceNewRandom">Đổi bộ ngẫu nhiên 20 câu</button>
+          <button type="button" class="btn btn-outline btn-sm" data-go="bank">Chọn từ ngân hàng</button>
+          <button type="button" class="btn btn-primary btn-sm" id="practiceFinishBtn">Kết thúc phiên</button>
+        </div>
+      </div>
+
+      <div id="practiceBody" class="two-col practice-layout">
+        <div class="col-main">
+          <div class="card practice-card" id="practiceQuestionCard"></div>
+        </div>
+
+        <aside class="col-side">
+          <div class="card side-card">
+            <div class="card-header">
+              <h2>Tiến độ phiên</h2>
+              <span class="mono small" id="practiceCounter">0 / 0</span>
+            </div>
+            <div class="card-body">
+              <div class="progress-bar mb-12"><span id="practiceProgressBar"></span></div>
+              <div class="mini-stats-row">
+                <span>Đúng: <strong class="text-success" id="practiceCorrectCount">0</strong></span>
+                <span>Sai: <strong class="text-danger" id="practiceWrongCount">0</strong></span>
+                <span>Còn lại: <strong id="practiceLeftCount">0</strong></span>
+              </div>
+              <div class="q-nav-grid" id="practiceNavGrid"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div id="practiceSummary" class="hidden"></div>
+    </section>
+
+    <!-- QUESTION BANK -->
+    <section class="view" id="view-bank">
+      <div class="section-header">
+        <div>
+          <h1>Ngân hàng câu hỏi</h1>
+          <p class="muted">Lọc theo chương, chủ đề, mức độ, dạng câu hỏi và bắt đầu phiên luyện tập trực tiếp từ kết quả lọc.</p>
+        </div>
+        <div class="header-badges">
+          <span class="badge badge-primary" id="bankFilteredBadge">0 / 0 câu</span>
+          <span class="badge badge-secondary" id="quizAnswered">Đã làm 0 / 0</span>
+        </div>
+      </div>
+
+      <div class="card filter-card">
+        <div class="filter-grid">
+          <label class="field">
+            <span>Chương</span>
+            <select id="chapterFilter">
+              <option value="all">Tất cả chương</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Chủ đề (Topic)</span>
+            <select id="topicFilter">
+              <option value="all">Tất cả chủ đề</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Mức độ</span>
+            <select id="difficultyFilter">
+              <option value="all">Tất cả mức độ</option>
+              <option value="Dễ">Dễ</option>
+              <option value="Trung bình">Trung bình</option>
+              <option value="Khó">Khó</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Dạng câu hỏi</span>
+            <select id="setFilter">
+              <option value="all">Tất cả dạng</option>
+              <option value="core">CONCEPT (Kiến thức)</option>
+              <option value="calculation">CALCULATION (Tính toán)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Trạng thái</span>
+            <select id="statusFilter">
+              <option value="all">Tất cả trạng thái</option>
+              <option value="unanswered">Chưa làm</option>
+              <option value="correct">Trả lời đúng</option>
+              <option value="wrong">Trả lời sai</option>
+              <option value="saved">Đã đánh dấu</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Tìm nhanh</span>
+            <input type="search" id="bankSearch" placeholder="Từ khóa câu hỏi, mã câu...">
+          </label>
+        </div>
+
+        <div class="filter-footer">
+          <div class="filter-footer-left">
+            <button type="button" class="btn btn-primary btn-sm" id="practiceFilteredBtn">Luyện tập bộ lọc này (0 câu)</button>
+            <button type="button" class="btn btn-outline btn-sm" id="resetFilters">Đặt lại bộ lọc</button>
+          </div>
+          <div class="filter-footer-right">
+            <button type="button" class="btn btn-outline btn-sm" id="clearFilteredAnswers">Làm sạch câu đang lọc</button>
+            <button type="button" class="btn btn-danger-outline btn-sm" id="clearAllAnswers">Xóa tất cả đáp án</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="bank-progress-strip">
+        <span id="quizProgressText">Tiến độ: 0%</span>
+        <span id="quizScoreText">Đúng 0 · Sai 0</span>
+        <div class="progress-bar"><span id="quizProgressBar"></span></div>
+      </div>
+
+      <div id="questionList" class="question-list"></div>
+      <div id="emptyQuestions" class="card empty-state hidden">Không có câu hỏi nào phù hợp với bộ lọc hiện tại.</div>
+      <div id="bankPagination" class="pagination hidden"></div>
+    </section>
+
+    <!-- MOCK EXAM -->
+    <section class="view" id="view-exam">
+      <div class="section-header">
+        <div>
+          <h1>Thi thử tùy chỉnh</h1>
+          <p class="muted">Thiết lập số câu, thời gian làm bài, mức độ, dạng câu hỏi và phạm vi chương trước khi bắt đầu.</p>
+        </div>
+      </div>
+
+      <div id="examIntro" class="two-col">
+        <div class="col-main">
+          <div class="card">
+            <div class="card-header">
+              <h2>Cấu hình đề thi</h2>
+              <span class="muted small" id="examEyebrow">Tùy chỉnh</span>
+            </div>
+            <div class="card-body exam-config">
               <div class="cfg-block">
                 <span class="cfg-label">Phạm vi kiến thức</span>
                 <div class="cfg-chips" id="examScopeGroup">
@@ -67,6 +288,7 @@
                 </div>
                 <div class="cfg-chapters hidden" id="examChapterPicker"></div>
               </div>
+
               <div class="cfg-two-col">
                 <div class="cfg-block">
                   <span class="cfg-label">Mức độ câu hỏi</span>
@@ -81,11 +303,12 @@
                   <span class="cfg-label">Dạng câu hỏi</span>
                   <div class="cfg-chips" id="examTypeGroup">
                     <button type="button" class="cfg-chip active" data-type="all">Tất cả</button>
-                    <button type="button" class="cfg-chip" data-type="core">Kiến thức</button>
-                    <button type="button" class="cfg-chip" data-type="calculation">Tính toán</button>
+                    <button type="button" class="cfg-chip" data-type="core">CONCEPT</button>
+                    <button type="button" class="cfg-chip" data-type="calculation">CALCULATION</button>
                   </div>
                 </div>
               </div>
+
               <div class="cfg-two-col">
                 <div class="cfg-block">
                   <label class="cfg-label" for="examCountInput">Số câu hỏi</label>
@@ -100,6 +323,7 @@
                     </div>
                   </div>
                 </div>
+
                 <div class="cfg-block">
                   <label class="cfg-label" for="examTimeInput">Thời gian (phút)</label>
                   <div class="cfg-input-row">
@@ -114,23 +338,91 @@
                   </div>
                 </div>
               </div>
+
+              <div class="cfg-pool-hint" id="examPoolHint">Đang tải ngân hàng câu hỏi...</div>
             </div>
-            <div class="cfg-pool-hint" id="examPoolHint">Đang tải ngân hàng câu hỏi...</div>
-            <div class="exam-facts">
-              <span><b id="examFactCount">30</b><small>CÂU THI</small></span>
-              <span><b id="examFactTime">90'</b><small>THỜI GIAN</small></span>
-              <span><b id="examFactPool">500</b><small>CÂU PHÙ HỢP</small></span>
-            </div>
-            <button class="primary-btn" id="startExam">Bắt đầu thi thử <span>→</span></button>
           </div>
-          <div class="exam-side-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-center"><span id="examArtMin">90</span><small>MIN</small></div><span class="art-tag tag-a" id="examArtScope">TỔNG HỢP</span><span class="art-tag tag-b" id="examArtCount">30 CÂU</span></div>
         </div>
-        <div id="examWorkspace" class="hidden"></div>
-        <div id="examResult" class="hidden"></div>
-      </section>
-    </main>
-    <footer><span>QTTCDN <b>·</b> STUDY SPACE</span><span>Frontend demo · Dữ liệu lưu trong trình duyệt</span></footer>
-  </div>
+
+        <aside class="col-side">
+          <div class="card side-card">
+            <div class="card-header card-header-blue">
+              <h2>Tóm tắt đề thi</h2>
+            </div>
+            <ul class="stat-list">
+              <li>
+                <span>Số câu sẽ thi</span>
+                <span class="badge badge-primary" id="examFactCount">30</span>
+              </li>
+              <li>
+                <span>Thời gian làm bài</span>
+                <span class="badge badge-dark" id="examFactTime">90 phút</span>
+              </li>
+              <li>
+                <span>Kho câu hỏi phù hợp</span>
+                <span class="badge badge-secondary" id="examFactPool">500</span>
+              </li>
+              <li>
+                <span>Phạm vi</span>
+                <span class="small-val" id="examArtScope">Tổng hợp</span>
+              </li>
+            </ul>
+            <div class="card-body">
+              <button type="button" class="btn btn-primary btn-block" id="startExam">Bắt đầu thi thử →</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div id="examWorkspace" class="hidden"></div>
+      <div id="examResult" class="hidden"></div>
+    </section>
+
+    <!-- FORMULA REFERENCE -->
+    <section class="view" id="view-tearsheet">
+      <div class="section-header">
+        <div>
+          <h1>Bảng công thức (Tear sheet)</h1>
+          <p class="muted">Tra cứu nhanh công thức trọng tâm theo tên, ký hiệu hoặc chương.</p>
+        </div>
+      </div>
+
+      <div class="card filter-card">
+        <div class="formula-filter-row">
+          <input type="search" id="formulaSearch" placeholder="Tìm công thức, ví dụ: ROE, NPV, EAR, OCF...">
+          <select id="formulaChapter">
+            <option value="all">Tất cả chương</option>
+            <option value="2">Chương 2</option>
+            <option value="3">Chương 3</option>
+            <option value="4">Chương 4</option>
+            <option value="5">Chương 5</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="formula-grid" id="formulaGrid"></div>
+    </section>
+
+    <!-- ESSAY OUTLINES -->
+    <section class="view" id="view-essay">
+      <div class="section-header">
+        <div>
+          <h1>Gợi ý tự luận</h1>
+          <p class="muted">Khung dàn ý và các bước triển khai theo 5 chương kiến thức.</p>
+        </div>
+      </div>
+      <div class="essay-list" id="essayList"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>QTTCDN</strong> · Hệ thống ôn tập Quản trị tài chính doanh nghiệp</span>
+      <span class="muted">Chạy cục bộ · Dữ liệu lưu trong trình duyệt</span>
+    </div>
+  </footer>
+
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=6"></script>
-</body></html>
+  <script src="app.js?v=7"></script>
+</body>
+</html>
