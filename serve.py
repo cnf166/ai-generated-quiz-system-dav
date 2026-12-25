@@ -186,7 +186,6 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                     "shortName": short_name,
                     "desc": desc or existing_meta.get("desc") or f"Ôn tập trắc nghiệm môn {name}.",
                     "formulas": existing_meta.get("formulas", []),
-                    "essays": existing_meta.get("essays", []),
                 }
                 write_json(meta_path, meta)
 
@@ -198,7 +197,7 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                 self._send_json(201, {"ok": True, "subject": scan_subject(slug), "subjects": subjects})
                 return
 
-            # POST /api/subjects/<slug>/meta -> update subject metadata / formulas / essays
+            # POST /api/subjects/<slug>/meta -> update subject metadata / formulas
             m_meta = re.fullmatch(r"/api/subjects/([a-z0-9_-]+)/meta", path)
             if m_meta:
                 slug = m_meta.group(1)
@@ -208,19 +207,33 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                     return
                 meta_path = os.path.join(sdir, "subject.json")
                 meta = read_json(meta_path, {"id": slug}) or {"id": slug}
+                meta["id"] = slug
                 if "name" in data and str(data["name"]).strip():
                     meta["name"] = str(data["name"]).strip()
                 if "shortName" in data and str(data["shortName"]).strip():
                     meta["shortName"] = str(data["shortName"]).strip()
-                if "desc" in data:
+                if "desc" in data and str(data["desc"]).strip():
                     meta["desc"] = str(data["desc"]).strip()
                 if isinstance(data.get("formulas"), list):
-                    meta["formulas"] = data["formulas"]
-                if isinstance(data.get("essays"), list):
-                    meta["essays"] = data["essays"]
+                    mode = str(data.get("formulasMode", "replace")).strip().lower()
+                    if mode == "append":
+                        existing_f = meta.get("formulas") if isinstance(meta.get("formulas"), list) else []
+                        meta["formulas"] = existing_f + data["formulas"]
+                    else:
+                        meta["formulas"] = data["formulas"]
+                meta.pop("essays", None)
                 write_json(meta_path, meta)
                 subjects = list_all_subjects(sync_index=True)
-                self._send_json(200, {"ok": True, "subject": scan_subject(slug), "subjects": subjects})
+                self._send_json(
+                    200,
+                    {
+                        "ok": True,
+                        "file": f"data/{slug}/subject.json",
+                        "formulaCount": len(meta.get("formulas", [])),
+                        "subject": scan_subject(slug),
+                        "subjects": subjects,
+                    },
+                )
                 return
 
             # POST /api/subjects/<slug>/chapters/<ch> -> write questions_chapter_<ch>.json
@@ -254,7 +267,6 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                             "shortName": subj_name,
                             "desc": f"Ôn tập trắc nghiệm môn {subj_name}.",
                             "formulas": [],
-                            "essays": [],
                         },
                     )
 

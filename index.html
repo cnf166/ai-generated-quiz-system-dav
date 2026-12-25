@@ -26,7 +26,6 @@
         <button type="button" class="nav-link" data-view="bank">Ngân hàng</button>
         <button type="button" class="nav-link" data-view="exam">Thi thử</button>
         <button type="button" class="nav-link" data-view="tearsheet">Công thức</button>
-        <button type="button" class="nav-link" data-view="essay">Tự luận</button>
         <button type="button" class="nav-link" data-view="migrate">Quản lý môn</button>
       </nav>
     </div>
@@ -412,23 +411,12 @@
       <div class="formula-grid" id="formulaGrid"></div>
     </section>
 
-    <!-- ESSAY OUTLINES -->
-    <section class="view" id="view-essay">
-      <div class="section-header">
-        <div>
-          <h1>Gợi ý tự luận</h1>
-          <p class="muted">Khung dàn ý và các bước triển khai theo các chương kiến thức.</p>
-        </div>
-      </div>
-      <div class="essay-list" id="essayList"></div>
-    </section>
-
     <!-- MIGRATE / SUBJECT LIBRARY & PROMPT IMPORTER -->
     <section class="view" id="view-migrate">
       <div class="section-header">
         <div>
-          <h1>Quản lý môn học & Nạp câu hỏi</h1>
-          <p class="muted">Quản lý nhiều môn học độc lập trong <code>data/&lt;ma-mon&gt;/</code>. Mỗi môn có tiến độ, lịch sử và bộ câu hỏi riêng.</p>
+          <h1>Quản lý môn học & Nạp dữ liệu</h1>
+          <p class="muted">Quản lý nhiều môn học độc lập trong <code>data/&lt;ma-mon&gt;/</code>. Hỗ trợ nạp cả câu hỏi trắc nghiệm lẫn bảng công thức vào <code>subject.json</code>.</p>
         </div>
         <span class="badge badge-info" id="migServerBadge">Đang kiểm tra kết nối...</span>
       </div>
@@ -438,11 +426,11 @@
           <!-- Step 1: Prompt Builder -->
           <div class="card">
             <div class="card-header">
-              <h2>1. Tạo prompt mẫu theo chương</h2>
+              <h2>1. Tạo prompt mẫu gửi AI</h2>
               <div class="cfg-chips" id="promptModeGroup">
                 <button type="button" class="cfg-chip active" data-pmode="chapter">Tạo câu hỏi</button>
                 <button type="button" class="cfg-chip" data-pmode="continue">Tạo đợt tiếp</button>
-                <button type="button" class="cfg-chip" data-pmode="meta">Công thức & tự luận</button>
+                <button type="button" class="cfg-chip" data-pmode="meta">Bảng công thức</button>
               </div>
             </div>
             <div class="card-body">
@@ -451,23 +439,23 @@
                   <span>Môn đích để nạp</span>
                   <select id="migTargetSubject"></select>
                 </label>
-                <label class="field">
+                <label class="field" data-question-only>
                   <span>Tên chương</span>
                   <input type="text" id="migChapterTitle" placeholder="Ví dụ: Tổng quan thương mại quốc tế">
                 </label>
-                <label class="field">
+                <label class="field" data-question-only>
                   <span>Số chương</span>
                   <input type="number" id="migChapterNum" min="1" max="99" value="1">
                 </label>
                 <label class="field">
-                  <span>Số câu (nên 50–75 câu/lần)</span>
+                  <span id="migCountLabel">Số câu (nên 50–75 câu/lần)</span>
                   <input type="number" id="migCount" min="5" max="150" value="50">
                 </label>
-                <label class="field">
+                <label class="field" data-question-only>
                   <span>Bắt đầu từ câu số</span>
                   <input type="number" id="migStartIdx" min="1" max="500" value="1">
                 </label>
-                <label class="field">
+                <label class="field" data-question-only>
                   <span>Dạng câu hỏi</span>
                   <select id="migTypeMode">
                     <option value="concept">Chỉ lý thuyết (CONCEPT)</option>
@@ -478,7 +466,7 @@
 
               <div class="prompt-box-wrap">
                 <div class="prompt-box-head">
-                  <span class="muted small">Sao chép đoạn này rồi gửi kèm slide/PDF chương đó cho AI:</span>
+                  <span class="muted small">Sao chép đoạn này rồi gửi kèm slide/PDF cho ChatGPT, Gemini hoặc Claude:</span>
                   <button type="button" class="btn btn-primary btn-sm" id="copyPromptBtn">Sao chép prompt</button>
                 </div>
                 <textarea id="generatedPrompt" class="code-textarea" rows="13" readonly></textarea>
@@ -489,23 +477,24 @@
           <!-- Step 2: Validate & Save JSON -->
           <div class="card">
             <div class="card-header">
-              <h2>2. Kiểm tra & lưu câu hỏi JSON vào thư mục môn</h2>
+              <h2>2. Kiểm tra & lưu JSON vào thư mục môn</h2>
               <label class="btn btn-outline btn-sm file-upload-btn">
                 Chọn file .json
                 <input type="file" id="migFileInput" accept=".json,application/json" hidden>
               </label>
             </div>
             <div class="card-body">
-              <p class="muted small mb-12" id="migImportIntro">Dán nguyên đoạn AI trả về vào ô dưới đây (web tự bỏ khung <code>```json</code> nếu có), bấm kiểm tra rồi lưu trực tiếp vào thư mục môn đã chọn.</p>
+              <p class="muted small mb-12" id="migImportIntro">Dán nguyên đoạn AI trả về vào ô dưới đây (web tự nhận diện là <strong>câu hỏi trắc nghiệm</strong> hay <strong>bảng công thức cho <code>subject.json</code></strong> và tự bỏ khung <code>```json</code> nếu có).</p>
 
-              <textarea id="migJsonInput" class="code-textarea" rows="8" placeholder='Dán mảng JSON [ { "id": "CH01_Q001", ... } ] vào đây...'></textarea>
+              <textarea id="migJsonInput" class="code-textarea" rows="8" placeholder='Dán mảng JSON câu hỏi [ { "id": "CH01_Q001", ... } ] HOẶC JSON bảng công thức { "formulas": [ ... ] } vào đây...'></textarea>
 
               <div id="migCheckStatus" class="cfg-pool-hint hidden mt-12"></div>
 
               <div class="migrate-actions mt-12">
                 <button type="button" class="btn btn-outline btn-sm" id="migValidateBtn">Kiểm tra JSON</button>
-                <button type="button" class="btn btn-primary btn-sm" id="migImportChapterBtn" disabled>Lưu chương vào thư mục môn</button>
-                <button type="button" class="btn btn-outline btn-sm" id="migDownloadChapterBtn" disabled>Tải file questions_chapter_X.json</button>
+                <button type="button" class="btn btn-primary btn-sm" id="migImportChapterBtn" disabled>Lưu vào thư mục môn</button>
+                <button type="button" class="btn btn-outline btn-sm hidden" id="migAppendFormulasBtn" disabled>Nối thêm vào công thức hiện có</button>
+                <button type="button" class="btn btn-outline btn-sm" id="migDownloadChapterBtn" disabled>Tải file .json</button>
               </div>
             </div>
           </div>
@@ -564,6 +553,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="dist/app.js?v=1"></script>
+  <script src="dist/app.js?v=2"></script>
 </body>
 </html>

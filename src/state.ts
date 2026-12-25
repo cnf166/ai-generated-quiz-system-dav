@@ -1,4 +1,4 @@
-import { DEFAULT_CHAPTERS, DEFAULT_ESSAYS, DEFAULT_FORMULAS, DEFAULT_SUBJECT_META } from './defaults';
+import { DEFAULT_CHAPTERS, DEFAULT_FORMULAS, DEFAULT_SUBJECT_META } from './defaults';
 import {
   loadActiveSubjectId,
   loadExamConfig,
@@ -9,16 +9,15 @@ import {
 } from './storage';
 import type {
   Chapter,
-  Essay,
   ExamConfig,
   ExamMeta,
   Formula,
-  ImportValidationResult,
   PracticeSession,
   PromptMode,
   Question,
   StudyState,
   SubjectMeta,
+  ValidatedImport,
   ViewId,
 } from './types';
 
@@ -30,13 +29,12 @@ export interface AppStore {
   serverWritable: boolean;
   chapters: Chapter[];
   formulas: Formula[];
-  essays: Essay[];
   questions: Question[];
   state: StudyState;
   examConfig: ExamConfig;
   activeView: ViewId;
   promptMode: PromptMode;
-  validatedImport: Extract<ImportValidationResult, { ok: true }> | null;
+  validatedImport: ValidatedImport | null;
   bankPage: number;
   pendingChoices: Record<number, number>;
   practice: PracticeSession;
@@ -56,7 +54,6 @@ export const app: AppStore = {
   serverWritable: false,
   chapters: initialChapters,
   formulas: DEFAULT_FORMULAS.map((f) => ({ ...f })),
-  essays: DEFAULT_ESSAYS.map((e) => ({ ...e, outline: [...e.outline] })),
   questions: [],
   state: loadStudyState(initialSubjectId),
   examConfig: loadExamConfig(initialSubjectId, initialChapters),

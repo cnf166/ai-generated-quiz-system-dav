@@ -19,7 +19,7 @@ import {
   startPracticeSession,
   startRandomPractice,
 } from './views/practice';
-import { bindReferenceEvents, renderEssays, renderFormulas } from './views/reference';
+import { bindReferenceEvents, renderFormulas } from './views/reference';
 
 const VALID_VIEWS: readonly ViewId[] = [
   'dashboard',
@@ -27,7 +27,6 @@ const VALID_VIEWS: readonly ViewId[] = [
   'bank',
   'exam',
   'tearsheet',
-  'essay',
   'migrate',
 ];
 
@@ -51,7 +50,6 @@ function go(view: ViewId): void {
   if (view === 'bank') renderQuestions();
   if (view === 'exam') renderExamConfig();
   if (view === 'tearsheet') renderFormulas();
-  if (view === 'essay') renderEssays();
   if (view === 'migrate') {
     renderPromptPreview();
     renderSubjectHeader();
@@ -79,16 +77,14 @@ async function switchSubject(slug: string): Promise<void> {
   setActiveSubjectId(slug);
 
   try {
-    const { subjChapters, subjFormulas, subjEssays, rawBank } = await fetchSubjectContent(slug);
+    const { subjChapters, subjFormulas, rawBank } = await fetchSubjectContent(slug);
     app.chapters = subjChapters;
     app.formulas = subjFormulas;
-    app.essays = subjEssays;
     app.questions = normalizeBank(rawBank);
   } catch (err) {
     console.error(err);
     app.chapters = [];
     app.formulas = [];
-    app.essays = [];
     app.questions = [];
     toast('Không tải được dữ liệu môn học.');
   }
@@ -108,7 +104,6 @@ async function switchSubject(slug: string): Promise<void> {
   renderDashboard();
   renderFormulas();
   renderQuestions();
-  renderEssays();
   renderQuizStats();
   renderExamConfig();
 

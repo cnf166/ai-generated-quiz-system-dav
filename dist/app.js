@@ -100,63 +100,6 @@
     { ch: 5, name: "T\u1EF7 su\u1EA5t sinh l\u1EE3i n\u1ED9i t\u1EA1i", f: "0 = \u2212C\u2080 + \u03A3 [C\u209C / (1+IRR)\u1D57]", desc: "IRR l\xE0 m\u1EE9c l\xE3i su\u1EA5t l\xE0m NPV b\u1EB1ng 0." },
     { ch: 5, name: "Th\u1EDDi gian thu h\u1ED3i v\u1ED1n", f: "Payback = th\u1EDDi \u0111i\u1EC3m d\xF2ng ti\u1EC1n t\xEDch l\u0169y \u2265 v\u1ED1n \u0111\u1EA7u t\u01B0 ban \u0111\u1EA7u", desc: "Kh\xF4ng chi\u1EBFt kh\u1EA5u d\xF2ng ti\u1EC1n; b\u1ECF qua d\xF2ng ti\u1EC1n sau th\u1EDDi \u0111i\u1EC3m ho\xE0n v\u1ED1n." }
   ];
-  var DEFAULT_ESSAYS = [
-    {
-      ch: 1,
-      title: "Tr\xECnh b\xE0y ba quy\u1EBFt \u0111\u1ECBnh c\u01A1 b\u1EA3n c\u1EE7a qu\u1EA3n tr\u1ECB t\xE0i ch\xEDnh doanh nghi\u1EC7p.",
-      level: "L\xFD thuy\u1EBFt",
-      outline: [
-        "Quy\u1EBFt \u0111\u1ECBnh \u0111\u1EA7u t\u01B0: l\u1EF1a ch\u1ECDn t\xE0i s\u1EA3n/d\u1EF1 \xE1n d\xE0i h\u1EA1n; ph\xE2n t\xEDch l\u1EE3i \xEDch, chi ph\xED v\xE0 r\u1EE7i ro.",
-        "Quy\u1EBFt \u0111\u1ECBnh t\xE0i tr\u1EE3: l\u1EF1a ch\u1ECDn c\u01A1 c\u1EA5u n\u1EE3 v\xE0 v\u1ED1n ch\u1EE7 s\u1EDF h\u1EEFu \u0111\u1EC3 t\xE0i tr\u1EE3 cho \u0111\u1EA7u t\u01B0.",
-        "Qu\u1EA3n l\xFD v\u1ED1n l\u01B0u \u0111\u1ED9ng: qu\u1EA3n l\xFD ti\u1EC1n, kho\u1EA3n ph\u1EA3i thu, h\xE0ng t\u1ED3n kho v\xE0 ngh\u0129a v\u1EE5 ng\u1EAFn h\u1EA1n.",
-        "Li\xEAn h\u1EC7 t\xE1c \u0111\u1ED9ng c\u1EE7a t\u1EEBng quy\u1EBFt \u0111\u1ECBnh t\u1EDBi d\xF2ng ti\u1EC1n v\xE0 gi\xE1 tr\u1ECB doanh nghi\u1EC7p."
-      ]
-    },
-    {
-      ch: 2,
-      title: "Ph\xE2n bi\u1EC7t l\u1EE3i nhu\u1EADn k\u1EBF to\xE1n v\xE0 d\xF2ng ti\u1EC1n d\u01B0\u1EDBi g\xF3c \u0111\u1ED9 t\xE0i ch\xEDnh.",
-      level: "Ph\xE2n t\xEDch",
-      outline: [
-        "N\xEAu c\u01A1 s\u1EDF ghi nh\u1EADn doanh thu/chi ph\xED v\xE0 nguy\xEAn t\u1EAFc d\u1ED3n t\xEDch.",
-        "Gi\u1EA3i th\xEDch v\xEC sao doanh thu ghi nh\u1EADn ch\u01B0a ch\u1EAFc \u0111\xE3 thu ti\u1EC1n; chi ph\xED ch\u01B0a ch\u1EAFc \u0111\xE3 chi ti\u1EC1n ngay.",
-        "Ph\xE2n bi\u1EC7t l\u1EE3i nhu\u1EADn r\xF2ng v\u1EDBi OCF v\xE0 d\xF2ng ti\u1EC1n t\u1EEB t\xE0i s\u1EA3n.",
-        "\u0110\u01B0a v\xED d\u1EE5 b\xE1n ch\u1ECBu ho\u1EB7c kh\u1EA5u hao \u0111\u1EC3 l\xE0m r\xF5 kh\xE1c bi\u1EC7t."
-      ]
-    },
-    {
-      ch: 3,
-      title: "Tr\xECnh b\xE0y \xFD ngh\u0129a c\u1EE7a ph\xE2n t\xEDch t\u1EF7 s\u1ED1 t\xE0i ch\xEDnh v\xE0 c\xE1c nh\xF3m t\u1EF7 s\u1ED1 th\u01B0\u1EDDng d\xF9ng.",
-      level: "L\xFD thuy\u1EBFt",
-      outline: [
-        "M\u1EE5c \u0111\xEDch: \u0111\xE1nh gi\xE1 thanh kho\u1EA3n, hi\u1EC7u qu\u1EA3 ho\u1EA1t \u0111\u1ED9ng, \u0111\xF2n b\u1EA9y v\xE0 kh\u1EA3 n\u0103ng sinh l\u1EE3i.",
-        "N\xEAu c\xF4ng th\u1EE9c/\xFD ngh\u0129a c\u1EE7a t\u1EF7 s\u1ED1 thanh kho\u1EA3n.",
-        "N\xEAu t\u1EF7 s\u1ED1 ho\u1EA1t \u0111\u1ED9ng v\xE0 kh\u1EA3 n\u0103ng s\u1EED d\u1EE5ng t\xE0i s\u1EA3n.",
-        "N\xEAu t\u1EF7 s\u1ED1 \u0111\xF2n b\u1EA9y v\xE0 t\u1EF7 s\u1ED1 sinh l\u1EE3i; l\u01B0u \xFD c\u1EA7n so s\xE1nh theo th\u1EDDi gian/ng\xE0nh."
-      ]
-    },
-    {
-      ch: 4,
-      title: "Gi\u1EA3i th\xEDch gi\xE1 tr\u1ECB th\u1EDDi gian c\u1EE7a ti\u1EC1n v\xE0 nguy\xEAn t\u1EAFc chi\u1EBFt kh\u1EA5u d\xF2ng ti\u1EC1n.",
-      level: "Ph\xE2n t\xEDch",
-      outline: [
-        "M\u1ED9t \u0111\u1ED3ng h\xF4m nay c\xF3 gi\xE1 tr\u1ECB kh\xE1c m\u1ED9t \u0111\u1ED3ng trong t\u01B0\u01A1ng lai do kh\u1EA3 n\u0103ng sinh l\u1EE3i v\xE0 r\u1EE7i ro.",
-        "Ph\xE2n bi\u1EC7t PV v\xE0 FV; n\xEAu vai tr\xF2 c\u1EE7a l\xE3i su\u1EA5t v\xE0 s\u1ED1 k\u1EF3.",
-        "Tr\xECnh b\xE0y l\xE3i k\xE9p v\xE0 nguy\xEAn t\u1EAFc quy \u0111\u1ED5i c\xE1c d\xF2ng ti\u1EC1n v\u1EC1 c\xF9ng m\u1ED9t th\u1EDDi \u0111i\u1EC3m.",
-        "N\xEAu \xFD ngh\u0129a c\u1EE7a l\xE3i su\u1EA5t chi\u1EBFt kh\u1EA5u/chi ph\xED c\u01A1 h\u1ED9i."
-      ]
-    },
-    {
-      ch: 5,
-      title: "So s\xE1nh NPV, IRR v\xE0 th\u1EDDi gian thu h\u1ED3i v\u1ED1n trong th\u1EA9m \u0111\u1ECBnh d\u1EF1 \xE1n.",
-      level: "So s\xE1nh",
-      outline: [
-        "\u0110\u1ECBnh ngh\u0129a v\xE0 quy t\u1EAFc ch\u1EA5p nh\u1EADn c\u1EE7a NPV.",
-        "\u0110\u1ECBnh ngh\u0129a IRR; n\xEAu c\xE1c v\u1EA5n \u0111\u1EC1 c\xF3 th\u1EC3 g\u1EB7p nh\u01B0 nhi\u1EC1u IRR ho\u1EB7c xung \u0111\u1ED9t x\u1EBFp h\u1EA1ng.",
-        "Tr\xECnh b\xE0y payback v\xE0 payback c\xF3 chi\u1EBFt kh\u1EA5u; n\xEAu h\u1EA1n ch\u1EBF.",
-        "K\u1EBFt lu\u1EADn v\xEC sao NPV th\u01B0\u1EDDng \u0111\u01B0\u1EE3c \u01B0u ti\xEAn khi m\u1EE5c ti\xEAu l\xE0 t\u1ED1i \u0111a h\xF3a gi\xE1 tr\u1ECB doanh nghi\u1EC7p."
-      ]
-    }
-  ];
 
   // src/utils.ts
   function $(selector) {
@@ -358,7 +301,6 @@
     serverWritable: false,
     chapters: initialChapters,
     formulas: DEFAULT_FORMULAS.map((f) => ({ ...f })),
-    essays: DEFAULT_ESSAYS.map((e) => ({ ...e, outline: [...e.outline] })),
     questions: [],
     state: loadStudyState(initialSubjectId),
     examConfig: loadExamConfig(initialSubjectId, initialChapters),
@@ -492,6 +434,14 @@
                 );
                 if (!chRes.ok) allChOk = false;
               }
+              if (Array.isArray(entry.formulas) && entry.formulas.length) {
+                const fRes = await fetch(`/api/subjects/${encodeURIComponent(entry.id)}/meta`, {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({ formulas: entry.formulas, formulasMode: "replace" })
+                });
+                if (!fRes.ok) allChOk = false;
+              }
               if (allChOk) {
                 delete remainingMap[entry.id];
                 syncedCount++;
@@ -555,7 +505,6 @@
     const basePath = `./data/${slug}`;
     let subjChapters = [];
     let subjFormulas = [];
-    let subjEssays = [];
     let rawBank = [];
     if (location.protocol !== "file:") {
       try {
@@ -563,7 +512,6 @@
         if (mRes.ok) {
           const meta = await mRes.json();
           subjFormulas = Array.isArray(meta.formulas) ? meta.formulas : [];
-          subjEssays = Array.isArray(meta.essays) ? meta.essays : [];
         }
       } catch {
       }
@@ -619,12 +567,14 @@
     } else if (slug === "qttcdn") {
       subjChapters = DEFAULT_CHAPTERS.map((c) => ({ ...c, topics: [...c.topics] }));
       subjFormulas = DEFAULT_FORMULAS.map((f) => ({ ...f }));
-      subjEssays = DEFAULT_ESSAYS.map((e) => ({ ...e, outline: [...e.outline] }));
       rawBank = await loadFallbackScript("./data/questions.js");
     }
     if (!app.serverWritable) {
       const browserEntry = loadBrowserSubjects()[slug];
       if (browserEntry) {
+        if (Array.isArray(browserEntry.formulas) && browserEntry.formulas.length) {
+          subjFormulas = browserEntry.formulas;
+        }
         if (Array.isArray(browserEntry.chapters) && browserEntry.chapters.length) {
           const chMap = new Map(subjChapters.map((c) => [c.id, c]));
           browserEntry.chapters.forEach((c) => {
@@ -651,7 +601,7 @@
         }
       }
     }
-    return { subjChapters, subjFormulas, subjEssays, rawBank };
+    return { subjChapters, subjFormulas, rawBank };
   }
   async function apiCreateSubject(id, name) {
     const res = await fetch("/api/subjects", {
@@ -677,6 +627,25 @@
     return {
       ok: Boolean(res.ok && payload.ok),
       file: payload.file,
+      subjects: payload.subjects,
+      error: payload.error
+    };
+  }
+  async function apiSaveSubjectFormulas(slug, formulas, mode = "replace", metaPatch) {
+    const res = await fetch(`/api/subjects/${encodeURIComponent(slug)}/meta`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        ...metaPatch,
+        formulas,
+        formulasMode: mode
+      })
+    });
+    const payload = await res.json();
+    return {
+      ok: Boolean(res.ok && payload.ok),
+      file: payload.file,
+      formulaCount: payload.formulaCount,
       subjects: payload.subjects,
       error: payload.error
     };
@@ -1639,7 +1608,7 @@
     }
     const intro = $("#migImportIntro");
     if (intro) {
-      intro.innerHTML = app.serverWritable ? "D\xE1n nguy\xEAn \u0111o\u1EA1n AI tr\u1EA3 v\u1EC1 v\xE0o \xF4 d\u01B0\u1EDBi \u0111\xE2y (web t\u1EF1 b\u1ECF khung <code>```json</code> n\u1EBFu c\xF3), b\u1EA5m ki\u1EC3m tra r\u1ED3i b\u1EA5m l\u01B0u \u0111\u1EC3 ghi th\u1EB3ng th\xE0nh file v\xE0o th\u01B0 m\u1EE5c <code>data/&lt;ma-mon&gt;/</code>." : "B\u1EA1n \u0111ang m\u1EDF \u1EDF ch\u1EBF \u0111\u1ED9 t\u0129nh (kh\xF4ng qua <code>serve.py</code>). Web v\u1EABn ki\u1EC3m tra JSON, n\u1EA1p l\u01B0u t\u1EA1m theo t\u1EEBng m\xF4n tr\xEAn tr\xECnh duy\u1EC7t v\xE0 cho t\u1EA3i file <code>.json</code> v\u1EC1 ch\xE9p v\xE0o <code>data/</code>.";
+      intro.innerHTML = app.serverWritable ? "D\xE1n nguy\xEAn \u0111o\u1EA1n AI tr\u1EA3 v\u1EC1 v\xE0o \xF4 d\u01B0\u1EDBi \u0111\xE2y (web t\u1EF1 nh\u1EADn di\u1EC7n l\xE0 <strong>c\xE2u h\u1ECFi tr\u1EAFc nghi\u1EC7m</strong> hay <strong>b\u1EA3ng c\xF4ng th\u1EE9c cho <code>subject.json</code></strong> v\xE0 t\u1EF1 b\u1ECF khung <code>```json</code> n\u1EBFu c\xF3), r\u1ED3i l\u01B0u th\u1EB3ng v\xE0o th\u01B0 m\u1EE5c <code>data/&lt;ma-mon&gt;/</code>." : "B\u1EA1n \u0111ang m\u1EDF \u1EDF ch\u1EBF \u0111\u1ED9 t\u0129nh (kh\xF4ng qua <code>serve.py</code>). Web v\u1EABn t\u1EF1 nh\u1EADn di\u1EC7n c\xE2u h\u1ECFi ho\u1EB7c b\u1EA3ng c\xF4ng th\u1EE9c, l\u01B0u t\u1EA1m theo t\u1EEBng m\xF4n tr\xEAn tr\xECnh duy\u1EC7t v\xE0 cho t\u1EA3i file <code>.json</code> ho\xE0n ch\u1EC9nh \u0111\u1EC3 ch\xE9p v\xE0o <code>data/</code>.";
     }
     renderSubjectLibrary();
   }
@@ -1680,14 +1649,24 @@
     const startId = `CH${chCode}_Q${padNum(startIdx, 3)}`;
     const endId = `CH${chCode}_Q${padNum(endIdx, 3)}`;
     if (app.promptMode === "meta") {
-      return `D\u1EF1a tr\xEAn \u0111\u1EC1 c\u01B0\u01A1ng v\xE0 t\xE0i li\u1EC7u m\xF4n ${subj} t\xF4i g\u1EEDi k\xE8m, h\xE3y tr\u1EA3 v\u1EC1 \u0111\xFAng m\u1ED9t \u0111\u1ED1i t\u01B0\u1EE3ng JSON ch\u1EE9a formulas v\xE0 essays \u0111\u1EC3 c\u1EADp nh\u1EADt v\xE0o data/${targetMeta.id}/subject.json:
+      const formulaCount = Math.max(5, Math.min(80, Number($("#migCount")?.value) || 20));
+      return `D\u1EF1a tr\xEAn \u0111\u1EC1 c\u01B0\u01A1ng v\xE0 t\xE0i li\u1EC7u m\xF4n ${subj} t\xF4i g\u1EEDi k\xE8m, h\xE3y t\u1EA1o kho\u1EA3ng ${formulaCount} m\u1EE5c c\xF4ng th\u1EE9c ho\u1EB7c kh\xE1i ni\u1EC7m tr\u1ECDng t\xE2m cho b\u1EA3ng tra c\u1EE9u (Tear sheet) b\u1EB1ng ti\u1EBFng Vi\u1EC7t.
 
+Y\xEAu c\u1EA7u:
+- Ph\u1EE7 \u0111\u1EC1u c\xE1c ch\u01B0\u01A1ng c\xF3 trong t\xE0i li\u1EC7u, \u0111i\u1EC1n \u0111\xFAng s\u1ED1 ch\u01B0\u01A1ng v\xE0o tr\u01B0\u1EDDng "ch".
+- "f" ghi ng\u1EAFn g\u1ECDn bi\u1EC3u th\u1EE9c, c\xF4ng th\u1EE9c ho\u1EB7c quy t\u1EAFc c\u1ED1t l\xF5i.
+- "desc" gi\u1EA3i th\xEDch ng\u1EAFn g\u1ECDn 1 c\xE2u \xFD ngh\u0129a ho\u1EB7c \u0111i\u1EC1u ki\u1EC7n \xE1p d\u1EE5ng.
+- Ch\u1EC9 tr\u1EA3 v\u1EC1 \u0111\xFAng JSON theo m\u1EABu d\u01B0\u1EDBi \u0111\xE2y, kh\xF4ng vi\u1EBFt th\xEAm l\u1EDDi gi\u1EA3i th\xEDch b\xEAn ngo\xE0i.
+
+M\u1EABu:
 {
   "formulas": [
-    { "ch": 1, "name": "T\xEAn c\xF4ng th\u1EE9c ho\u1EB7c kh\xE1i ni\u1EC7m", "f": "Bi\u1EC3u th\u1EE9c / t\xF3m t\u1EAFt ng\u1EAFn", "desc": "Gi\u1EA3i th\xEDch ng\u1EAFn" }
-  ],
-  "essays": [
-    { "ch": 1, "title": "\u0110\u1EC1 b\xE0i t\u1EF1 lu\u1EADn", "level": "L\xFD thuy\u1EBFt", "outline": ["\xDD 1", "\xDD 2", "\xDD 3", "\xDD 4"] }
+    {
+      "ch": 1,
+      "name": "T\xEAn c\xF4ng th\u1EE9c ho\u1EB7c kh\xE1i ni\u1EC7m",
+      "f": "Bi\u1EC3u th\u1EE9c ho\u1EB7c t\xF3m t\u1EAFt c\u1ED1t l\xF5i",
+      "desc": "Gi\u1EA3i th\xEDch ng\u1EAFn g\u1ECDn \xFD ngh\u0129a ho\u1EB7c c\xE1ch d\xF9ng."
+    }
   ]
 }`;
     }
@@ -1740,16 +1719,25 @@ M\u1EABu m\u1ED7i c\xE2u:
 ]`;
   }
   function renderPromptPreview() {
+    const isMeta = app.promptMode === "meta";
+    $$("#promptFields [data-question-only]").forEach((el) => {
+      el.classList.toggle("hidden", isMeta);
+    });
+    const countLabel = $("#migCountLabel");
+    if (countLabel) {
+      countLabel.textContent = isMeta ? "S\u1ED1 m\u1EE5c c\xF4ng th\u1EE9c (n\xEAn 15\u201330 m\u1EE5c)" : "S\u1ED1 c\xE2u (n\xEAn 50\u201375 c\xE2u/l\u1EA7n)";
+    }
     const out = $("#generatedPrompt");
-    if (!out) return;
-    out.value = buildPromptText();
+    if (out) out.value = buildPromptText();
     $$("#promptModeGroup [data-pmode]").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.pmode === app.promptMode);
     });
-    const chNum = Math.max(1, Number($("#migChapterNum")?.value) || 1);
-    const dlBtn = $("#migDownloadChapterBtn");
-    if (dlBtn) {
-      dlBtn.textContent = `T\u1EA3i file questions_chapter_${chNum}.json`;
+    if (!app.validatedImport) {
+      const chNum = Math.max(1, Number($("#migChapterNum")?.value) || 1);
+      const dlBtn = $("#migDownloadChapterBtn");
+      if (dlBtn) {
+        dlBtn.textContent = isMeta ? "T\u1EA3i file subject.json" : `T\u1EA3i file questions_chapter_${chNum}.json`;
+      }
     }
   }
   function stripCodeFences(raw) {
@@ -1758,6 +1746,51 @@ M\u1EABu m\u1ED7i c\xE2u:
       text = text.replace(/^```[a-zA-Z]*\s*/, "").replace(/\s*```$/, "").trim();
     }
     return text;
+  }
+  function validateFormulaList(rawList, metaPatch) {
+    if (!rawList.length) {
+      return { ok: false, errors: ["Danh s\xE1ch c\xF4ng th\u1EE9c (formulas) kh\xF4ng \u0111\u01B0\u1EE3c r\u1ED7ng."] };
+    }
+    const defaultCh = Math.max(1, Number($("#migChapterNum")?.value) || 1);
+    const errors = [];
+    const formulas = [];
+    const chaptersFound = /* @__PURE__ */ new Set();
+    rawList.forEach((entry, idx) => {
+      if (!entry || typeof entry !== "object") {
+        errors.push(`M\u1EE5c #${idx + 1}: kh\xF4ng ph\u1EA3i \u0111\u1ED1i t\u01B0\u1EE3ng JSON h\u1EE3p l\u1EC7.`);
+        return;
+      }
+      const item = entry;
+      const name = String(item.name ?? item.title ?? "").trim();
+      const f = String(item.f ?? item.formula ?? "").trim();
+      const desc = String(item.desc ?? item.description ?? "").trim();
+      const ch = Math.max(1, Number(item.ch ?? item.chapter ?? defaultCh) || defaultCh);
+      if (!name) errors.push(`M\u1EE5c #${idx + 1}: thi\u1EBFu t\xEAn c\xF4ng th\u1EE9c/kh\xE1i ni\u1EC7m (name).`);
+      if (!f) errors.push(`M\u1EE5c #${idx + 1}: thi\u1EBFu bi\u1EC3u th\u1EE9c/t\xF3m t\u1EAFt (f).`);
+      chaptersFound.add(ch);
+      formulas.push({ ch, name, f, desc });
+    });
+    if (errors.length) {
+      return { ok: false, errors };
+    }
+    return {
+      kind: "formulas",
+      ok: true,
+      formulas,
+      metaPatch,
+      stats: {
+        total: formulas.length,
+        chapters: [...chaptersFound].sort((a, b) => a - b)
+      }
+    };
+  }
+  function looksLikeFormulaArray(arr) {
+    const first = arr[0];
+    if (!first || typeof first !== "object") return false;
+    const obj = first;
+    const hasFormulaFields = ("f" in obj || "formula" in obj) && ("name" in obj || "title" in obj);
+    const hasQuestionFields = "question" in obj || "options" in obj || "o" in obj;
+    return hasFormulaFields && !hasQuestionFields;
   }
   function validateImportedJson(rawText) {
     const cleaned = stripCodeFences(rawText);
@@ -1776,8 +1809,33 @@ M\u1EABu m\u1ED7i c\xE2u:
         ]
       };
     }
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+      const obj = parsed;
+      if (Array.isArray(obj.formulas)) {
+        const metaPatch = {};
+        if (typeof obj.name === "string" && obj.name.trim()) metaPatch.name = obj.name.trim();
+        if (typeof obj.shortName === "string" && obj.shortName.trim()) metaPatch.shortName = obj.shortName.trim();
+        if (typeof obj.desc === "string" && obj.desc.trim()) metaPatch.desc = obj.desc.trim();
+        return validateFormulaList(
+          obj.formulas,
+          Object.keys(metaPatch).length ? metaPatch : void 0
+        );
+      }
+      return {
+        ok: false,
+        errors: [
+          'JSON d\u1EA1ng \u0111\u1ED1i t\u01B0\u1EE3ng c\u1EA7n ch\u1EE9a m\u1EA3ng "formulas": [ ... ]. N\u1EBFu n\u1EA1p c\xE2u h\u1ECFi tr\u1EAFc nghi\u1EC7m, h\xE3y d\xF9ng m\u1EA3ng [ { "question": ... } ].'
+        ]
+      };
+    }
     if (!Array.isArray(parsed) || !parsed.length) {
-      return { ok: false, errors: ["D\u1EEF li\u1EC7u ph\u1EA3i l\xE0 m\u1ED9t m\u1EA3ng JSON [ ... ] ch\u1EE9a \xEDt nh\u1EA5t 1 c\xE2u h\u1ECFi."] };
+      return {
+        ok: false,
+        errors: ['D\u1EEF li\u1EC7u ph\u1EA3i l\xE0 m\u1EA3ng c\xE2u h\u1ECFi [ ... ] ho\u1EB7c \u0111\u1ED1i t\u01B0\u1EE3ng b\u1EA3ng c\xF4ng th\u1EE9c { "formulas": [ ... ] }.']
+      };
+    }
+    if (looksLikeFormulaArray(parsed)) {
+      return validateFormulaList(parsed);
     }
     const defaultCh = Math.max(1, Number($("#migChapterNum")?.value) || 1);
     const errors = [];
@@ -1841,6 +1899,7 @@ M\u1EABu m\u1ED7i c\xE2u:
       return { ok: false, errors };
     }
     return {
+      kind: "questions",
       ok: true,
       items: normalizedRaw,
       stats: {
@@ -1857,35 +1916,95 @@ M\u1EABu m\u1ED7i c\xE2u:
   }
   function runImportValidation() {
     const statusEl = $("#migCheckStatus");
-    const importChBtn = $("#migImportChapterBtn");
+    const importBtn = $("#migImportChapterBtn");
+    const appendBtn = $("#migAppendFormulasBtn");
     const dlBtn = $("#migDownloadChapterBtn");
     const inputEl = $("#migJsonInput");
-    if (!statusEl || !importChBtn || !dlBtn || !inputEl) return;
+    if (!statusEl || !importBtn || !appendBtn || !dlBtn || !inputEl) return;
     const targetMeta = getSelectedTargetSubject();
     const res = validateImportedJson(inputEl.value);
     statusEl.classList.remove("hidden");
     if (!res.ok) {
       app.validatedImport = null;
-      importChBtn.disabled = true;
+      importBtn.disabled = true;
+      appendBtn.disabled = true;
+      appendBtn.classList.add("hidden");
       dlBtn.disabled = true;
       statusEl.className = "cfg-pool-hint error mt-12";
       statusEl.textContent = res.errors.slice(0, 4).join(" ");
       return;
     }
     app.validatedImport = res;
-    const s = res.stats;
-    importChBtn.disabled = false;
+    importBtn.disabled = false;
     dlBtn.disabled = false;
-    importChBtn.textContent = app.serverWritable ? `L\u01B0u v\xE0o data/${targetMeta.id}/questions_chapter_${s.targetCh}.json` : `N\u1EA1p Ch\u01B0\u01A1ng ${s.targetCh} v\xE0o tr\xECnh duy\u1EC7t (${s.total} c\xE2u)`;
+    if (res.kind === "formulas") {
+      const s2 = res.stats;
+      appendBtn.classList.remove("hidden");
+      appendBtn.disabled = false;
+      importBtn.textContent = app.serverWritable ? `L\u01B0u b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o data/${targetMeta.id}/subject.json` : `L\u01B0u b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o tr\xECnh duy\u1EC7t (${s2.total} m\u1EE5c)`;
+      dlBtn.textContent = "T\u1EA3i file subject.json";
+      statusEl.className = "cfg-pool-hint mt-12";
+      statusEl.textContent = `H\u1EE3p l\u1EC7 (B\u1EA3ng c\xF4ng th\u1EE9c): ${s2.total} m\u1EE5c (Ch\u01B0\u01A1ng ${s2.chapters.join(", ")}) cho m\xF4n ${targetMeta.name}. B\u1EA5m l\u01B0u \u0111\u1EC3 t\u1EF1 \u0111\u1ED9ng gh\xE9p v\xE0o subject.json.`;
+      return;
+    }
+    const s = res.stats;
+    appendBtn.classList.add("hidden");
+    appendBtn.disabled = true;
+    importBtn.textContent = app.serverWritable ? `L\u01B0u v\xE0o data/${targetMeta.id}/questions_chapter_${s.targetCh}.json` : `N\u1EA1p Ch\u01B0\u01A1ng ${s.targetCh} v\xE0o tr\xECnh duy\u1EC7t (${s.total} c\xE2u)`;
     dlBtn.textContent = `T\u1EA3i file questions_chapter_${s.targetCh}.json`;
     statusEl.className = "cfg-pool-hint mt-12";
-    statusEl.textContent = `H\u1EE3p l\u1EC7: ${s.total} c\xE2u (Ch\u01B0\u01A1ng ${s.chapters.join(", ")}) \xB7 ${s.easy} D\u1EC5 / ${s.medium} Trung b\xECnh / ${s.hard} Kh\xF3 \xB7 ${s.concept} CONCEPT / ${s.calc} CALCULATION.`;
+    statusEl.textContent = `H\u1EE3p l\u1EC7 (C\xE2u h\u1ECFi tr\u1EAFc nghi\u1EC7m): ${s.total} c\xE2u (Ch\u01B0\u01A1ng ${s.chapters.join(", ")}) \xB7 ${s.easy} D\u1EC5 / ${s.medium} Trung b\xECnh / ${s.hard} Kh\xF3 \xB7 ${s.concept} CONCEPT / ${s.calc} CALCULATION.`;
+  }
+  async function saveValidatedFormulas(mode, deps) {
+    if (!app.validatedImport || app.validatedImport.kind !== "formulas") return;
+    const targetMeta = getSelectedTargetSubject();
+    const slug = targetMeta.id;
+    const incomingFormulas = app.validatedImport.formulas;
+    const metaPatch = app.validatedImport.metaPatch;
+    if (app.serverWritable) {
+      try {
+        const res = await apiSaveSubjectFormulas(slug, incomingFormulas, mode, metaPatch);
+        if (!res.ok) {
+          toast(res.error || "Kh\xF4ng ghi \u0111\u01B0\u1EE3c b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o subject.json.");
+          return;
+        }
+        if (Array.isArray(res.subjects)) app.subjects = res.subjects;
+        await deps.switchSubject(slug);
+        toast(
+          mode === "append" ? `\u0110\xE3 n\u1ED1i th\xEAm ${incomingFormulas.length} c\xF4ng th\u1EE9c v\xE0o data/${slug}/subject.json (t\u1ED5ng ${res.formulaCount ?? app.formulas.length}).` : `\u0110\xE3 l\u01B0u ${incomingFormulas.length} c\xF4ng th\u1EE9c v\xE0o data/${slug}/subject.json.`
+        );
+      } catch {
+        toast("L\u1ED7i k\u1EBFt n\u1ED1i t\u1EDBi serve.py khi l\u01B0u subject.json.");
+      }
+    } else {
+      const map = loadBrowserSubjects();
+      if (!map[slug]) {
+        map[slug] = {
+          id: slug,
+          name: targetMeta.name,
+          shortName: targetMeta.shortName || targetMeta.name,
+          desc: targetMeta.desc || "",
+          formulas: slug === app.activeSubjectId ? [...app.formulas] : [],
+          chapters: slug === app.activeSubjectId ? [...app.chapters] : [],
+          chaptersData: {}
+        };
+      }
+      map[slug].formulas = mode === "append" ? [...map[slug].formulas || [], ...incomingFormulas] : incomingFormulas;
+      if (!persistBrowserSubjects(map)) return;
+      await deps.switchSubject(slug);
+      toast(`\u0110\xE3 l\u01B0u ${incomingFormulas.length} c\xF4ng th\u1EE9c cho ${targetMeta.name} tr\xEAn tr\xECnh duy\u1EC7t.`);
+    }
   }
   function bindMigrateEvents(deps) {
     $("#promptModeGroup")?.addEventListener("click", (e) => {
       const btn = e.target?.closest("[data-pmode]");
       if (!btn?.dataset.pmode) return;
       app.promptMode = btn.dataset.pmode;
+      const countEl = $("#migCount");
+      if (countEl) {
+        if (app.promptMode === "meta" && Number(countEl.value) === 50) countEl.value = "20";
+        if (app.promptMode !== "meta" && Number(countEl.value) === 20) countEl.value = "50";
+      }
       renderPromptPreview();
     });
     ["migTargetSubject", "migChapterTitle", "migChapterNum", "migCount", "migStartIdx", "migTypeMode"].forEach(
@@ -1944,7 +2063,6 @@ M\u1EABu m\u1ED7i c\xE2u:
             shortName: name,
             desc: `\xD4n t\u1EADp tr\u1EAFc nghi\u1EC7m m\xF4n ${name}.`,
             formulas: [],
-            essays: [],
             chapters: [],
             chaptersData: {}
           };
@@ -2041,13 +2159,25 @@ M\u1EABu m\u1ED7i c\xE2u:
     $("#migJsonInput")?.addEventListener("input", () => {
       app.validatedImport = null;
       const importBtn = $("#migImportChapterBtn");
+      const appendBtn = $("#migAppendFormulasBtn");
       const dlBtn = $("#migDownloadChapterBtn");
       if (importBtn) importBtn.disabled = true;
+      if (appendBtn) {
+        appendBtn.disabled = true;
+        appendBtn.classList.add("hidden");
+      }
       if (dlBtn) dlBtn.disabled = true;
     });
     $("#migValidateBtn")?.addEventListener("click", runImportValidation);
+    $("#migAppendFormulasBtn")?.addEventListener("click", async () => {
+      await saveValidatedFormulas("append", deps);
+    });
     $("#migImportChapterBtn")?.addEventListener("click", async () => {
       if (!app.validatedImport?.ok) return;
+      if (app.validatedImport.kind === "formulas") {
+        await saveValidatedFormulas("replace", deps);
+        return;
+      }
       const targetMeta = getSelectedTargetSubject();
       const slug = targetMeta.id;
       const targetCh = app.validatedImport.stats.targetCh;
@@ -2077,9 +2207,8 @@ M\u1EABu m\u1ED7i c\xE2u:
             name: targetMeta.name,
             shortName: targetMeta.shortName || targetMeta.name,
             desc: targetMeta.desc || "",
-            formulas: slug === app.activeSubjectId ? app.formulas : [],
-            essays: slug === app.activeSubjectId ? app.essays : [],
-            chapters: slug === app.activeSubjectId ? app.chapters : [],
+            formulas: slug === app.activeSubjectId ? [...app.formulas] : [],
+            chapters: slug === app.activeSubjectId ? [...app.chapters] : [],
             chaptersData: {}
           };
         }
@@ -2100,6 +2229,19 @@ M\u1EABu m\u1ED7i c\xE2u:
     });
     $("#migDownloadChapterBtn")?.addEventListener("click", () => {
       if (!app.validatedImport?.ok) return;
+      if (app.validatedImport.kind === "formulas") {
+        const targetMeta = getSelectedTargetSubject();
+        const subjectFile = {
+          id: targetMeta.id,
+          name: app.validatedImport.metaPatch?.name || targetMeta.name,
+          shortName: app.validatedImport.metaPatch?.shortName || targetMeta.shortName || targetMeta.name,
+          desc: app.validatedImport.metaPatch?.desc || targetMeta.desc || `\xD4n t\u1EADp tr\u1EAFc nghi\u1EC7m m\xF4n ${targetMeta.name}.`,
+          formulas: app.validatedImport.formulas
+        };
+        downloadJsonFile("subject.json", subjectFile);
+        toast("\u0110\xE3 t\u1EA3i xu\u1ED1ng subject.json ho\xE0n ch\u1EC9nh.");
+        return;
+      }
       const targetCh = app.validatedImport.stats.targetCh;
       downloadJsonFile(`questions_chapter_${targetCh}.json`, app.validatedImport.items);
       toast(`\u0110\xE3 t\u1EA3i xu\u1ED1ng questions_chapter_${targetCh}.json.`);
@@ -2475,43 +2617,11 @@ M\u1EABu m\u1ED7i c\xE2u:
             <p>${esc(f.desc)}</p>
           </article>
         `
-    ).join("") || '<div class="card empty-state">Kh\xF4ng t\xECm th\u1EA5y c\xF4ng th\u1EE9c ph\xF9 h\u1EE3p.</div>';
-  }
-  function renderEssays() {
-    const listEl = $("#essayList");
-    if (!listEl) return;
-    if (!app.essays.length) {
-      listEl.innerHTML = '<div class="card empty-state">M\xF4n n\xE0y ch\u01B0a c\xF3 d\xE0n \xFD t\u1EF1 lu\u1EADn. B\u1EA1n c\xF3 th\u1EC3 d\xF9ng m\u1EE5c Qu\u1EA3n l\xFD m\xF4n \u0111\u1EC3 t\u1EA1o g\u1EE3i \xFD t\u1EF1 lu\u1EADn b\u1EB1ng AI.</div>';
-      return;
-    }
-    listEl.innerHTML = app.essays.map(
-      (e) => `
-        <article class="essay-card">
-          <button type="button" class="essay-toggle">
-            <span class="chapter-num">Ch\u01B0\u01A1ng ${e.ch}</span>
-            <span>
-              <b>${esc(e.title)}</b>
-              <small>${esc(e.level)} \xB7 G\u1EE3i \xFD tri\u1EC3n khai</small>
-            </span>
-            <span class="arrow">\u203A</span>
-          </button>
-          <div class="essay-body">
-            <strong>G\u1EE3i \xFD c\u1EA5u tr\xFAc b\xE0i l\xE0m</strong>
-            <ol>${e.outline.map((item) => `<li>${esc(item)}</li>`).join("")}</ol>
-          </div>
-        </article>
-      `
-    ).join("");
+    ).join("") || '<div class="card empty-state">M\xF4n n\xE0y ch\u01B0a c\xF3 c\xF4ng th\u1EE9c ph\xF9 h\u1EE3p. B\u1EA1n c\xF3 th\u1EC3 t\u1EA1o v\xE0 n\u1EA1p b\u1EA3ng c\xF4ng th\u1EE9c \u1EDF m\u1EE5c Qu\u1EA3n l\xFD m\xF4n.</div>';
   }
   function bindReferenceEvents() {
     $("#formulaSearch")?.addEventListener("input", renderFormulas);
     $("#formulaChapter")?.addEventListener("change", renderFormulas);
-    $("#essayList")?.addEventListener("click", (e) => {
-      const toggle = e.target?.closest(".essay-toggle");
-      if (toggle?.parentElement) {
-        toggle.parentElement.classList.toggle("open");
-      }
-    });
   }
 
   // src/main.ts
@@ -2521,7 +2631,6 @@ M\u1EABu m\u1ED7i c\xE2u:
     "bank",
     "exam",
     "tearsheet",
-    "essay",
     "migrate"
   ];
   function go(view) {
@@ -2542,7 +2651,6 @@ M\u1EABu m\u1ED7i c\xE2u:
     if (view === "bank") renderQuestions();
     if (view === "exam") renderExamConfig();
     if (view === "tearsheet") renderFormulas();
-    if (view === "essay") renderEssays();
     if (view === "migrate") {
       renderPromptPreview();
       renderSubjectHeader();
@@ -2566,16 +2674,14 @@ M\u1EABu m\u1ED7i c\xE2u:
     };
     setActiveSubjectId(slug);
     try {
-      const { subjChapters, subjFormulas, subjEssays, rawBank } = await fetchSubjectContent(slug);
+      const { subjChapters, subjFormulas, rawBank } = await fetchSubjectContent(slug);
       app.chapters = subjChapters;
       app.formulas = subjFormulas;
-      app.essays = subjEssays;
       app.questions = normalizeBank(rawBank);
     } catch (err) {
       console.error(err);
       app.chapters = [];
       app.formulas = [];
-      app.essays = [];
       app.questions = [];
       toast("Kh\xF4ng t\u1EA3i \u0111\u01B0\u1EE3c d\u1EEF li\u1EC7u m\xF4n h\u1ECDc.");
     }
@@ -2591,7 +2697,6 @@ M\u1EABu m\u1ED7i c\xE2u:
     renderDashboard();
     renderFormulas();
     renderQuestions();
-    renderEssays();
     renderQuizStats();
     renderExamConfig();
     if (app.activeView === "practice") {

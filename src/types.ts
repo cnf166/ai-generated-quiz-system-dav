@@ -1,4 +1,4 @@
-export type ViewId = 'dashboard' | 'practice' | 'bank' | 'exam' | 'tearsheet' | 'essay' | 'migrate';
+export type ViewId = 'dashboard' | 'practice' | 'bank' | 'exam' | 'tearsheet' | 'migrate';
 
 export type DifficultyLabel = 'Dễ' | 'Trung bình' | 'Khó';
 
@@ -25,13 +25,6 @@ export interface Formula {
   name: string;
   f: string;
   desc: string;
-}
-
-export interface Essay {
-  ch: number;
-  title: string;
-  level: string;
-  outline: string[];
 }
 
 export interface QuestionSource {
@@ -166,7 +159,6 @@ export interface SubjectMeta {
 
 export interface SubjectFilePayload extends SubjectMeta {
   formulas?: Formula[];
-  essays?: Essay[];
 }
 
 export interface BrowserSubjectEntry {
@@ -175,7 +167,6 @@ export interface BrowserSubjectEntry {
   shortName: string;
   desc: string;
   formulas: Formula[];
-  essays: Essay[];
   chapters: Chapter[];
   chaptersData: Record<string, NormalizedRawQuestion[]>;
 }
@@ -191,9 +182,22 @@ export interface ImportStats {
   concept: number;
 }
 
-export type ImportValidationResult =
-  | { ok: false; errors: string[] }
-  | { ok: true; items: NormalizedRawQuestion[]; stats: ImportStats };
+export interface FormulaImportStats {
+  total: number;
+  chapters: number[];
+}
+
+export type ValidatedImport =
+  | { kind: 'questions'; ok: true; items: NormalizedRawQuestion[]; stats: ImportStats }
+  | {
+      kind: 'formulas';
+      ok: true;
+      formulas: Formula[];
+      stats: FormulaImportStats;
+      metaPatch?: { name?: string; shortName?: string; desc?: string };
+    };
+
+export type ImportValidationResult = { ok: false; errors: string[] } | ValidatedImport;
 
 declare global {
   interface Window {

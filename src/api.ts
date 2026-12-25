@@ -1,9 +1,8 @@
-import { DEFAULT_CHAPTERS, DEFAULT_ESSAYS, DEFAULT_FORMULAS, DEFAULT_SUBJECT_META } from './defaults';
+import { DEFAULT_CHAPTERS, DEFAULT_FORMULAS, DEFAULT_SUBJECT_META } from './defaults';
 import { app, setActiveSubjectId } from './state';
 import { loadBrowserSubjects, persistBrowserSubjects } from './storage';
 import type {
   Chapter,
-  Essay,
   Formula,
   NormalizedRawQuestion,
   Question,
@@ -122,6 +121,15 @@ export async function detectServerAndSubjects(): Promise<void> {
               if (!chRes.ok) allChOk = false;
             }
 
+            if (Array.isArray(entry.formulas) && entry.formulas.length) {
+              const fRes = await fetch(`/api/subjects/${encodeURIComponent(entry.id)}/meta`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ formulas: entry.formulas, formulasMode: 'replace' }),
+              });
+              if (!fRes.ok) allChOk = false;
+            }
+
             if (allChOk) {
               delete remainingMap[entry.id];
               syncedCount++;
@@ -188,7 +196,6 @@ export async function detectServerAndSubjects(): Promise<void> {
 export interface SubjectContent {
   subjChapters: Chapter[];
   subjFormulas: Formula[];
-  subjEssays: Essay[];
   rawBank: RawQuestion[];
 }
 
@@ -196,7 +203,6 @@ export async function fetchSubjectContent(slug: string): Promise<SubjectContent>
   const basePath = `./data/${slug}`;
   let subjChapters: Chapter[] = [];
   let subjFormulas: Formula[] = [];
-  let subjEssays: Essay[] = [];
   let rawBank: RawQuestion[] = [];
 
   if (location.protocol !== 'file:') {
@@ -205,7 +211,6 @@ export async function fetchSubjectContent(slug: string): Promise<SubjectContent>
       if (mRes.ok) {
         const meta = (await mRes.json()) as SubjectFilePayload;
         subjFormulas = Array.isArray(meta.formulas) ? meta.formulas : [];
-        subjEssays = Array.isArray(meta.essays) ? meta.essays : [];
       }
     } catch {}
 
@@ -263,13 +268,16 @@ export async function fetchSubjectContent(slug: string): Promise<SubjectContent>
   } else if (slug === 'qttcdn') {
     subjChapters = DEFAULT_CHAPTERS.map((c) => ({ ...c, topics: [...c.topics] }));
     subjFormulas = DEFAULT_FORMULAS.map((f) => ({ ...f }));
-    subjEssays = DEFAULT_ESSAYS.map((e) => ({ ...e, outline: [...e.outline] }));
     rawBank = await loadFallbackScript('./data/questions.js');
   }
 
   if (!app.serverWritable) {
     const browserEntry = loadBrowserSubjects()[slug];
     if (browserEntry) {
+      if (Array.isArray(browserEntry.formulas) && browserEntry.formulas.length) {
+        subjFormulas = browserEntry.formulas;
+      }
+
       if (Array.isArray(browserEntry.chapters) && browserEntry.chapters.length) {
         const chMap = new Map<number, Chapter>(subjChapters.map((c) => [c.id, c]));
         browserEntry.chapters.forEach((c) => {
@@ -298,7 +306,7 @@ export async function fetchSubjectContent(slug: string): Promise<SubjectContent>
     }
   }
 
-  return { subjChapters, subjFormulas, subjEssays, rawBank };
+  return { subjChapters, subjFormulas, rawBank };
 }
 
 export async function apiCreateSubject(
@@ -343,6 +351,43 @@ export async function apiSaveChapterQuestions(
   return {
     ok: Boolean(res.ok && payload.ok),
     file: payload.file,
+    subjects: payload.subjects,
+    error: payload.error,
+  };
+}
+
+export async function apiSaveSubjectFormulas(
+  slug: string,
+  formulas: Formula[],
+  mode: 'replace' | 'append' = 'replace',
+  metaPatch?: { name?: string; shortName?: string; desc?: string }
+): Promise<{
+  ok: boolean;
+  file?: string;
+  formulaCount?: number;
+  subjects?: SubjectMeta[];
+  error?: string;
+}> {
+  const res = await fetch(`/api/subjects/${encodeURIComponent(slug)}/meta`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      ...metaPatch,
+      formulas,
+      formulasMode: mode,
+    }),
+  });
+  const payload = (await res.json()) as {
+    ok?: boolean;
+    file?: string;
+    formulaCount?: number;
+    subjects?: SubjectMeta[];
+    error?: string;
+  };
+  return {
+    ok: Boolean(res.ok && payload.ok),
+    file: payload.file,
+    formulaCount: payload.formulaCount,
     subjects: payload.subjects,
     error: payload.error,
   };

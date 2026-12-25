@@ -1,4 +1,4 @@
-import type { Chapter, Essay, Formula, SubjectMeta } from './types';
+import type { Chapter, Formula, SubjectMeta } from './types';
 
 export const DEFAULT_SUBJECT_META: SubjectMeta = {
   id: 'qttcdn',
@@ -100,62 +100,4 @@ export const DEFAULT_FORMULAS: Formula[] = [
   { ch: 5, name: 'Chỉ số khả năng sinh lợi', f: 'PI = PV of Future Cash Flows / Initial Investment', desc: 'Với dự án độc lập, PI > 1 tương ứng NPV > 0.' },
   { ch: 5, name: 'Tỷ suất sinh lợi nội tại', f: '0 = −C₀ + Σ [Cₜ / (1+IRR)ᵗ]', desc: 'IRR là mức lãi suất làm NPV bằng 0.' },
   { ch: 5, name: 'Thời gian thu hồi vốn', f: 'Payback = thời điểm dòng tiền tích lũy ≥ vốn đầu tư ban đầu', desc: 'Không chiết khấu dòng tiền; bỏ qua dòng tiền sau thời điểm hoàn vốn.' },
-];
-
-export const DEFAULT_ESSAYS: Essay[] = [
-  {
-    ch: 1,
-    title: 'Trình bày ba quyết định cơ bản của quản trị tài chính doanh nghiệp.',
-    level: 'Lý thuyết',
-    outline: [
-      'Quyết định đầu tư: lựa chọn tài sản/dự án dài hạn; phân tích lợi ích, chi phí và rủi ro.',
-      'Quyết định tài trợ: lựa chọn cơ cấu nợ và vốn chủ sở hữu để tài trợ cho đầu tư.',
-      'Quản lý vốn lưu động: quản lý tiền, khoản phải thu, hàng tồn kho và nghĩa vụ ngắn hạn.',
-      'Liên hệ tác động của từng quyết định tới dòng tiền và giá trị doanh nghiệp.',
-    ],
-  },
-  {
-    ch: 2,
-    title: 'Phân biệt lợi nhuận kế toán và dòng tiền dưới góc độ tài chính.',
-    level: 'Phân tích',
-    outline: [
-      'Nêu cơ sở ghi nhận doanh thu/chi phí và nguyên tắc dồn tích.',
-      'Giải thích vì sao doanh thu ghi nhận chưa chắc đã thu tiền; chi phí chưa chắc đã chi tiền ngay.',
-      'Phân biệt lợi nhuận ròng với OCF và dòng tiền từ tài sản.',
-      'Đưa ví dụ bán chịu hoặc khấu hao để làm rõ khác biệt.',
-    ],
-  },
-  {
-    ch: 3,
-    title: 'Trình bày ý nghĩa của phân tích tỷ số tài chính và các nhóm tỷ số thường dùng.',
-    level: 'Lý thuyết',
-    outline: [
-      'Mục đích: đánh giá thanh khoản, hiệu quả hoạt động, đòn bẩy và khả năng sinh lợi.',
-      'Nêu công thức/ý nghĩa của tỷ số thanh khoản.',
-      'Nêu tỷ số hoạt động và khả năng sử dụng tài sản.',
-      'Nêu tỷ số đòn bẩy và tỷ số sinh lợi; lưu ý cần so sánh theo thời gian/ngành.',
-    ],
-  },
-  {
-    ch: 4,
-    title: 'Giải thích giá trị thời gian của tiền và nguyên tắc chiết khấu dòng tiền.',
-    level: 'Phân tích',
-    outline: [
-      'Một đồng hôm nay có giá trị khác một đồng trong tương lai do khả năng sinh lợi và rủi ro.',
-      'Phân biệt PV và FV; nêu vai trò của lãi suất và số kỳ.',
-      'Trình bày lãi kép và nguyên tắc quy đổi các dòng tiền về cùng một thời điểm.',
-      'Nêu ý nghĩa của lãi suất chiết khấu/chi phí cơ hội.',
-    ],
-  },
-  {
-    ch: 5,
-    title: 'So sánh NPV, IRR và thời gian thu hồi vốn trong thẩm định dự án.',
-    level: 'So sánh',
-    outline: [
-      'Định nghĩa và quy tắc chấp nhận của NPV.',
-      'Định nghĩa IRR; nêu các vấn đề có thể gặp như nhiều IRR hoặc xung đột xếp hạng.',
-      'Trình bày payback và payback có chiết khấu; nêu hạn chế.',
-      'Kết luận vì sao NPV thường được ưu tiên khi mục tiêu là tối đa hóa giá trị doanh nghiệp.',
-    ],
-  },
 ];
