@@ -5,235 +5,124 @@
   "desc": "Ôn tập trắc nghiệm Quản trị tài chính doanh nghiệp theo 5 chương.",
   "formulas": [
     {
-      "ch": 2,
-      "name": "Phương trình kế toán",
-      "f": "Assets = Liabilities + Equity",
-      "desc": "Tổng tài sản bằng tổng nợ phải trả cộng vốn chủ sở hữu."
+      "ch": 1,
+      "name": "Ký hiệu tiệm cận Big-O",
+      "f": "T(n) = O(g(n)) <=> ∃ c > 0, n0: T(n) <= c·g(n) ∀ n >= n0",
+      "desc": "Xác định chặn trên tốc độ tăng trưởng thời gian hoặc bộ nhớ khi n đủ lớn."
     },
-    {
-      "ch": 2,
-      "name": "Vốn luân chuyển ròng",
-      "f": "NWC = Current Assets − Current Liabilities",
-      "desc": "Chênh lệch giữa tài sản ngắn hạn và nợ ngắn hạn."
-    },
-    {
-      "ch": 2,
-      "name": "Thu nhập ròng",
-      "f": "NI = Revenue − Expenses",
-      "desc": "Thu nhập ròng bằng tổng doanh thu trừ tổng chi phí."
-    },
-    {
-      "ch": 2,
-      "name": "Dòng tiền hoạt động",
-      "f": "OCF = EBIT + Depreciation − Taxes",
-      "desc": "Cách tính OCF thường dùng trong tài chính doanh nghiệp."
-    },
-    {
-      "ch": 2,
-      "name": "Chi tiêu vốn ròng",
-      "f": "NCS = Ending NFA − Beginning NFA + Depreciation",
-      "desc": "NFA là tài sản cố định ròng."
-    },
-    {
-      "ch": 2,
-      "name": "Dòng tiền từ tài sản",
-      "f": "CFFA = OCF − NCS − Change in NWC",
-      "desc": "Dòng tiền tạo ra từ tài sản của doanh nghiệp."
-    },
-    {
-      "ch": 2,
-      "name": "Dòng tiền cho chủ nợ",
-      "f": "CF to Creditors = Interest − Net New Borrowing",
-      "desc": "Net new borrowing là nợ dài hạn cuối kỳ trừ đầu kỳ."
-    },
-    {
-      "ch": 2,
-      "name": "Dòng tiền cho cổ đông",
-      "f": "CF to Stockholders = Dividends − Net New Equity",
-      "desc": "Net new equity là vốn cổ phần phát hành mới trừ mua lại."
-    },
-    {
-      "ch": 3,
-      "name": "Tỷ số thanh toán hiện hành",
-      "f": "CR = Current Assets / Current Liabilities",
-      "desc": "Đo lường khả năng thanh toán nghĩa vụ ngắn hạn."
-    },
-    {
-      "ch": 3,
-      "name": "Tỷ số thanh toán nhanh",
-      "f": "QR = (CA − Inventory) / CL",
-      "desc": "Loại hàng tồn kho khỏi tài sản ngắn hạn."
-    },
-    {
-      "ch": 3,
-      "name": "Vòng quay hàng tồn kho",
-      "f": "Inventory Turnover = COGS / Average Inventory",
-      "desc": "Số vòng hàng tồn kho luân chuyển trong kỳ."
-    },
-    {
-      "ch": 3,
-      "name": "Số ngày lưu kho",
-      "f": "DSI = 365 / Inventory Turnover",
-      "desc": "Số ngày bình quân hàng tồn kho nằm trong kho."
-    },
-    {
-      "ch": 3,
-      "name": "Biên lợi nhuận",
-      "f": "Profit Margin = Net Income / Sales",
-      "desc": "Tỷ lệ lợi nhuận ròng trên doanh thu."
-    },
-    {
-      "ch": 3,
-      "name": "ROA",
-      "f": "ROA = Net Income / Total Assets",
-      "desc": "Tỷ suất sinh lợi trên tổng tài sản."
-    },
-    {
-      "ch": 3,
-      "name": "ROE",
-      "f": "ROE = Net Income / Equity",
-      "desc": "Tỷ suất sinh lợi trên vốn chủ sở hữu."
-    },
-    {
-      "ch": 3,
-      "name": "Dupont cơ bản",
-      "f": "ROE = Profit Margin × Asset Turnover × Equity Multiplier",
-      "desc": "Phân rã ROE thành biên lợi nhuận, vòng quay tài sản và đòn bẩy."
-    },
-    {
-      "ch": 3,
-      "name": "Tỷ lệ tăng trưởng nội tại",
-      "f": "IGR = (ROA × b) / (1 − ROA × b)",
-      "desc": "b là tỷ lệ lợi nhuận giữ lại; giả định không phát hành vốn mới và không vay nợ mới."
-    },
-    {
-      "ch": 3,
-      "name": "Tỷ lệ tăng trưởng bền vững",
-      "f": "SGR = (ROE × b) / (1 − ROE × b)",
-      "desc": "Công thức có mẫu số phản ánh tăng trưởng khi duy trì cấu trúc vốn."
-    },
-    {
-      "ch": 4,
-      "name": "Giá trị hiện tại",
-      "f": "PV = FV / (1 + r)ⁿ",
-      "desc": "Chiết khấu dòng tiền tương lai về thời điểm hiện tại."
-    },
-    {
-      "ch": 4,
-      "name": "Giá trị tương lai",
-      "f": "FV = PV × (1 + r)ⁿ",
-      "desc": "Tính giá trị khoản tiền sau n kỳ ghép lãi."
-    },
-    {
-      "ch": 4,
-      "name": "Lãi suất hiệu dụng năm",
-      "f": "EAR = (1 + APR/m)^m − 1",
-      "desc": "m là số lần ghép lãi trong một năm."
-    },
-    {
-      "ch": 4,
-      "name": "Ghép lãi liên tục",
-      "f": "FV = PV × e^(r×t)  |  PV = FV × e^(−r×t)",
-      "desc": "Dùng khi lãi được ghép liên tục."
-    },
-    {
-      "ch": 4,
-      "name": "Niên kim thông thường",
-      "f": "PV = C × [1 − 1/(1+r)ⁿ] / r",
-      "desc": "Dòng tiền bằng nhau, trả vào cuối mỗi kỳ."
-    },
-    {
-      "ch": 4,
-      "name": "Dòng tiền vĩnh cửu",
-      "f": "PV = C / r",
-      "desc": "Dòng tiền cố định, phát sinh vô hạn và khoản đầu tiên vào cuối kỳ kế tiếp."
-    },
-    {
-      "ch": 4,
-      "name": "Dòng tiền vĩnh cửu tăng trưởng",
-      "f": "PV = C₁ / (r − g)",
-      "desc": "Điều kiện: r > g; C₁ là dòng tiền kỳ tiếp theo."
-    },
-    {
-      "ch": 5,
-      "name": "Giá trị hiện tại thuần",
-      "f": "NPV = −C₀ + Σ [Cₜ / (1+r)ᵗ]",
-      "desc": "Chấp nhận dự án độc lập nếu NPV > 0."
-    },
-    {
-      "ch": 5,
-      "name": "Chỉ số khả năng sinh lợi",
-      "f": "PI = PV of Future Cash Flows / Initial Investment",
-      "desc": "Với dự án độc lập, PI > 1 tương ứng NPV > 0."
-    },
-    {
-      "ch": 5,
-      "name": "Tỷ suất sinh lợi nội tại",
-      "f": "0 = −C₀ + Σ [Cₜ / (1+IRR)ᵗ]",
-      "desc": "IRR là mức lãi suất làm NPV bằng 0."
-    },
-    {
-      "ch": 5,
-      "name": "Thời gian thu hồi vốn",
-      "f": "Payback = thời điểm dòng tiền tích lũy ≥ vốn đầu tư ban đầu",
-      "desc": "Không chiết khấu dòng tiền; bỏ qua dòng tiền sau thời điểm hoàn vốn."
-    }
-  ],
-  "essays": [
     {
       "ch": 1,
-      "title": "Trình bày ba quyết định cơ bản của quản trị tài chính doanh nghiệp.",
-      "level": "Lý thuyết",
-      "outline": [
-        "Quyết định đầu tư: lựa chọn tài sản/dự án dài hạn; phân tích lợi ích, chi phí và rủi ro.",
-        "Quyết định tài trợ: lựa chọn cơ cấu nợ và vốn chủ sở hữu để tài trợ cho đầu tư.",
-        "Quản lý vốn lưu động: quản lý tiền, khoản phải thu, hàng tồn kho và nghĩa vụ ngắn hạn.",
-        "Liên hệ tác động của từng quyết định tới dòng tiền và giá trị doanh nghiệp."
-      ]
+      "name": "Ký hiệu tiệm cận Omega và Theta",
+      "f": "Θ(g(n)) <=> Ω(g(n)) ∩ O(g(n))",
+      "desc": "Biểu diễn chặn dưới (Ω) và chặn chặt (Θ) để đánh giá chính xác bậc thuật toán."
+    },
+    {
+      "ch": 1,
+      "name": "Phân tích khấu hao (Amortized Analysis)",
+      "f": "T_avg = (∑ c_i) / n",
+      "desc": "Tính chi phí trung bình mỗi thao tác trên dãy thao tác liên tiếp như mảng động."
     },
     {
       "ch": 2,
-      "title": "Phân biệt lợi nhuận kế toán và dòng tiền dưới góc độ tài chính.",
-      "level": "Phân tích",
-      "outline": [
-        "Nêu cơ sở ghi nhận doanh thu/chi phí và nguyên tắc dồn tích.",
-        "Giải thích vì sao doanh thu ghi nhận chưa chắc đã thu tiền; chi phí chưa chắc đã chi tiền ngay.",
-        "Phân biệt lợi nhuận ròng với OCF và dòng tiền từ tài sản.",
-        "Đưa ví dụ bán chịu hoặc khấu hao để làm rõ khác biệt."
-      ]
+      "name": "Công thức đệ quy chia để trị",
+      "f": "T(n) = a·T(n/b) + f(n)",
+      "desc": "Mô hình hóa thời gian chạy khi chia bài toán thành a bài toán con kích thước n/b."
+    },
+    {
+      "ch": 2,
+      "name": "Định lý Thợ (Master Theorem)",
+      "f": "So sánh f(n) với n^(log_b(a))",
+      "desc": "Xác định nhanh độ phức tạp tiệm cận cho quan hệ truy hồi chia để trị chuẩn."
+    },
+    {
+      "ch": 2,
+      "name": "Tìm kiếm nhị phân (Binary Search)",
+      "f": "mid = low + (high - low) / 2; T(n) = O(log n)",
+      "desc": "Áp dụng trên mảng đã sắp xếp để tránh tràn số khi tính chỉ số giữa."
     },
     {
       "ch": 3,
-      "title": "Trình bày ý nghĩa của phân tích tỷ số tài chính và các nhóm tỷ số thường dùng.",
-      "level": "Lý thuyết",
-      "outline": [
-        "Mục đích: đánh giá thanh khoản, hiệu quả hoạt động, đòn bẩy và khả năng sinh lợi.",
-        "Nêu công thức/ý nghĩa của tỷ số thanh khoản.",
-        "Nêu tỷ số hoạt động và khả năng sử dụng tài sản.",
-        "Nêu tỷ số đòn bẩy và tỷ số sinh lợi; lưu ý cần so sánh theo thời gian/ngành."
-      ]
+      "name": "Chi phí mảng động (Dynamic Array)",
+      "f": "Tăng gấp đôi khi đầy; chèn cuối O(1) khấu hao",
+      "desc": "Cân bằng giữa tần suất cấp phát lại bộ nhớ và chi phí truy cập ngẫu nhiên O(1)."
+    },
+    {
+      "ch": 3,
+      "name": "Bất biến LIFO của Stack và FIFO của Queue",
+      "f": "Stack: push/pop đỉnh; Queue: enqueue cuối, dequeue đầu",
+      "desc": "Đảm bảo thứ tự xử lý O(1) cho đệ quy, duyệt DFS/BFS và bộ đệm tác vụ."
     },
     {
       "ch": 4,
-      "title": "Giải thích giá trị thời gian của tiền và nguyên tắc chiết khấu dòng tiền.",
-      "level": "Phân tích",
-      "outline": [
-        "Một đồng hôm nay có giá trị khác một đồng trong tương lai do khả năng sinh lợi và rủi ro.",
-        "Phân biệt PV và FV; nêu vai trò của lãi suất và số kỳ.",
-        "Trình bày lãi kép và nguyên tắc quy đổi các dòng tiền về cùng một thời điểm.",
-        "Nêu ý nghĩa của lãi suất chiết khấu/chi phí cơ hội."
-      ]
+      "name": "Hàm băm chia dư (Modular Hashing)",
+      "f": "h(k) = k mod m",
+      "desc": "Ánh xạ khóa thành chỉ số bảng băm; chọn m là số nguyên tố để giảm xung đột."
+    },
+    {
+      "ch": 4,
+      "name": "Hệ số tải bảng băm (Load Factor)",
+      "f": "α = n / m",
+      "desc": "Đo mức độ đầy của bảng băm để kích hoạt rehash và giữ tra cứu gần O(1)."
+    },
+    {
+      "ch": 4,
+      "name": "Thăm dò tuyến tính (Linear Probing)",
+      "f": "h(k, i) = (h'(k) + i) mod m",
+      "desc": "Giải quyết xung đột địa chỉ mở nhưng dễ gây hiện tượng tụ cụm sơ cấp."
     },
     {
       "ch": 5,
-      "title": "So sánh NPV, IRR và thời gian thu hồi vốn trong thẩm định dự án.",
-      "level": "So sánh",
-      "outline": [
-        "Định nghĩa và quy tắc chấp nhận của NPV.",
-        "Định nghĩa IRR; nêu các vấn đề có thể gặp như nhiều IRR hoặc xung đột xếp hạng.",
-        "Trình bày payback và payback có chiết khấu; nêu hạn chế.",
-        "Kết luận vì sao NPV thường được ưu tiên khi mục tiêu là tối đa hóa giá trị doanh nghiệp."
-      ]
+      "name": "Độ phức tạp sắp xếp so sánh",
+      "f": "Ω(n log n) trường hợp xấu nhất/trung bình",
+      "desc": "Chặn dưới lý thuyết dựa trên cây quyết định cho mọi thuật toán sắp xếp dựa trên so sánh."
+    },
+    {
+      "ch": 5,
+      "name": "So sánh Merge Sort, Quick Sort và Heap Sort",
+      "f": "Merge: O(n log n) ổn định; Quick: O(n²) xấu nhất; Heap: O(1) phụ",
+      "desc": "Dùng để chọn giải pháp theo yêu cầu ổn định, bộ nhớ phụ hoặc chống suy biến."
+    },
+    {
+      "ch": 6,
+      "name": "Quan hệ chỉ số Heap nhị phân (0-indexed)",
+      "f": "parent(i) = (i - 1) / 2; left = 2i + 1; right = 2i + 2",
+      "desc": "Biểu diễn cây nhị phân đầy đủ trên mảng liên tục cho hàng đợi ưu tiên."
+    },
+    {
+      "ch": 6,
+      "name": "Chiều cao cây nhị phân tìm kiếm cân bằng",
+      "f": "h = O(log n)",
+      "desc": "Giữ độ sâu logarit qua các phép quay (AVL/Red-Black) để tìm kiếm, chèn, xóa O(log n)."
+    },
+    {
+      "ch": 6,
+      "name": "Duyệt cây theo thứ tự giữa (In-order)",
+      "f": "Left -> Node -> Right",
+      "desc": "Trả về dãy khóa tăng dần trên cây nhị phân tìm kiếm chuẩn."
+    },
+    {
+      "ch": 7,
+      "name": "Giới hạn cạnh đồ thị đơn",
+      "f": "Vô hướng: |E| <= |V|(|V|-1)/2; Có hướng: |E| <= |V|(|V|-1)",
+      "desc": "Đánh giá mật độ đồ thị để chọn danh sách kề (thưa) hay ma trận kề (dày)."
+    },
+    {
+      "ch": 7,
+      "name": "Union-Find với nén đường và xếp hạng",
+      "f": "α(|V|) ≈ O(1) khấu hao mỗi thao tác",
+      "desc": "Kiểm tra liên thông và hợp nhất tập rời rạc nhanh trong Kruskal và bài toán nhóm."
+    },
+    {
+      "ch": 8,
+      "name": "Thuật toán Dijkstra với Binary Heap",
+      "f": "O((|V| + |E|) log |V|)",
+      "desc": "Tìm đường đi ngắn nhất một nguồn khi mọi trọng số cạnh đều không âm."
+    },
+    {
+      "ch": 8,
+      "name": "Bellman-Ford và phát hiện chu trình âm",
+      "f": "O(|V|·|E|); nới lỏng thêm lần |V| để kiểm tra chu trình âm",
+      "desc": "Áp dụng khi đồ thị có cạnh trọng số âm và cần phát hiện chu trình âm tới hạn."
     }
   ]
 }

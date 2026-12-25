@@ -1,0 +1,158 @@
+{
+  "id": "cau-truc-du-lieu-va-giai-thuat-ctdl-gt",
+  "name": "Cấu trúc dữ liệu và giải thuật (CTDL&GT)",
+  "shortName": "Cấu trúc dữ liệu và giải thuật (CTDL&GT)",
+  "desc": "Ôn tập trắc nghiệm môn Cấu trúc dữ liệu và giải thuật (CTDL&GT).",
+  "formulas": [
+    {
+      "ch": 1,
+      "name": "Ký hiệu tiệm cận Big-O",
+      "f": "T(n) = O(g(n)) <=> ∃ c > 0, n0: T(n) <= c·g(n) ∀ n >= n0",
+      "desc": "Xác định chặn trên tăng trưởng thời gian hoặc bộ nhớ khi n đủ lớn."
+    },
+    {
+      "ch": 1,
+      "name": "Ký hiệu tiệm cận Omega và Theta",
+      "f": "Θ(g(n)) <=> Ω(g(n)) ∩ O(g(n))",
+      "desc": "Biểu diễn chặn dưới (Ω) và chặn chặt (Θ) để đánh giá bậc thuật toán."
+    },
+    {
+      "ch": 1,
+      "name": "Phân tích khấu hao (Amortized Analysis)",
+      "f": "T_avg = (∑ c_i) / n",
+      "desc": "Đánh giá chi phí trung bình mỗi thao tác trên dãy thao tác liên tiếp."
+    },
+    {
+      "ch": 2,
+      "name": "Công thức đệ quy chia để trị",
+      "f": "T(n) = a·T(n/b) + f(n)",
+      "desc": "Mô hình hóa thời gian chạy khi chia bài toán thành a bài toán con cỡ n/b."
+    },
+    {
+      "ch": 2,
+      "name": "Định lý Thợ (Master Theorem)",
+      "f": "So sánh f(n) với n^(log_b(a))",
+      "desc": "Xác định nhanh độ phức tạp tiệm cận cho quan hệ truy hồi chia để trị chuẩn."
+    },
+    {
+      "ch": 2,
+      "name": "Tìm kiếm nhị phân (Binary Search)",
+      "f": "mid = low + (high - low) / 2; T(n) = O(log n)",
+      "desc": "Áp dụng trên mảng đã sắp xếp để tránh tràn số khi tính chỉ số giữa."
+    },
+    {
+      "ch": 2,
+      "name": "Chuỗi điều hòa và tổng tích lũy",
+      "f": "H_n = ∑_{i=1..n} (1/i) = Θ(log n)",
+      "desc": "Ước lượng tổng số bội số hoặc chi phí phân tích vòng lặp phụ thuộc."
+    },
+    {
+      "ch": 3,
+      "name": "Mảng động (Dynamic Array)",
+      "f": "Tăng gấp đôi khi đầy; chèn cuối O(1) khấu hao",
+      "desc": "Cân bằng giữa tần suất cấp phát lại và truy cập ngẫu nhiên O(1)."
+    },
+    {
+      "ch": 3,
+      "name": "Danh sách liên kết (Linked List)",
+      "f": "Chèn/xóa tại con trỏ O(1); truy cập chỉ số O(n)",
+      "desc": "Phù hợp khi chèn xóa thường xuyên nhưng kém về tính cục bộ cache."
+    },
+    {
+      "ch": 3,
+      "name": "Stack (LIFO) và Queue (FIFO)",
+      "f": "push/pop đỉnh (O(1)); enqueue cuối, dequeue đầu (O(1))",
+      "desc": "Quản lý thứ tự xử lý cho đệ quy, DFS/BFS và hàng đợi tác vụ."
+    },
+    {
+      "ch": 4,
+      "name": "Hàm băm chia dư (Modular Hashing)",
+      "f": "h(k) = k mod m",
+      "desc": "Ánh xạ khóa thành chỉ số bảng băm; chọn m là số nguyên tố để giảm xung đột."
+    },
+    {
+      "ch": 4,
+      "name": "Hệ số tải bảng băm (Load Factor)",
+      "f": "α = n / m",
+      "desc": "Đo mức độ đầy của bảng băm để kích hoạt rehash và giữ tra cứu gần O(1)."
+    },
+    {
+      "ch": 4,
+      "name": "Thăm dò tuyến tính (Linear Probing)",
+      "f": "h(k, i) = (h'(k) + i) mod m",
+      "desc": "Giải quyết xung đột địa chỉ mở nhưng dễ gây tụ cụm sơ cấp."
+    },
+    {
+      "ch": 4,
+      "name": "Băm kép (Double Hashing)",
+      "f": "h(k, i) = (h1(k) + i·h2(k)) mod m",
+      "desc": "Giảm tụ cụm trong địa chỉ mở bằng bước nhảy phụ thuộc vào khóa."
+    },
+    {
+      "ch": 5,
+      "name": "Chặn dưới sắp xếp so sánh",
+      "f": "Ω(n log n) trường hợp xấu nhất/trung bình",
+      "desc": "Áp dụng cho mọi thuật toán sắp xếp dựa trên cây quyết định so sánh cặp."
+    },
+    {
+      "ch": 5,
+      "name": "So sánh Merge Sort, Quick Sort và Heap Sort",
+      "f": "Merge: O(n log n) ổn định; Quick: O(n²) xấu nhất; Heap: O(1) phụ",
+      "desc": "Chọn thuật toán theo yêu cầu ổn định, bộ nhớ phụ hoặc chống suy biến."
+    },
+    {
+      "ch": 5,
+      "name": "Sắp xếp tuyến tính không so sánh",
+      "f": "Counting/Radix: O(n + k) hoặc O(d·(n + b))",
+      "desc": "Dùng khi khóa là số nguyên trong miền giới hạn hoặc chuỗi độ dài cố định."
+    },
+    {
+      "ch": 6,
+      "name": "Quan hệ chỉ số Heap nhị phân (0-indexed)",
+      "f": "parent(i) = (i - 1)/2; left = 2i + 1; right = 2i + 2",
+      "desc": "Biểu diễn cây nhị phân đầy đủ trên mảng liên tục cho hàng đợi ưu tiên."
+    },
+    {
+      "ch": 6,
+      "name": "Xây dựng Heap (Floyd's Build-Heap)",
+      "f": "T(n) = Θ(n)",
+      "desc": "Biến mảng n phần tử thành heap bằng sift-down từ n/2 - 1 về 0."
+    },
+    {
+      "ch": 6,
+      "name": "Chiều cao cây nhị phân tìm kiếm cân bằng",
+      "f": "h = O(log n)",
+      "desc": "Giữ độ sâu logarit qua phép quay (AVL/Red-Black) để thao tác đạt O(log n)."
+    },
+    {
+      "ch": 6,
+      "name": "Duyệt cây theo thứ tự giữa (In-order)",
+      "f": "Left -> Node -> Right",
+      "desc": "Trả về dãy khóa tăng dần trên cây nhị phân tìm kiếm chuẩn."
+    },
+    {
+      "ch": 7,
+      "name": "Giới hạn cạnh đồ thị đơn",
+      "f": "Vô hướng: |E| <= |V|(|V|-1)/2; Có hướng: |E| <= |V|(|V|-1)",
+      "desc": "Đánh giá mật độ đồ thị để chọn danh sách kề (thưa) hay ma trận kề (dày)."
+    },
+    {
+      "ch": 7,
+      "name": "Union-Find (DSU) tối ưu",
+      "f": "α(|V|) ≈ O(1) khấu hao mỗi thao tác",
+      "desc": "Kết hợp nén đường và hợp nhất theo hạng/kích thước cho Kruskal và liên thông."
+    },
+    {
+      "ch": 8,
+      "name": "Thuật toán Dijkstra với Binary Heap",
+      "f": "O((|V| + |E|) log |V|)",
+      "desc": "Tìm đường đi ngắn nhất một nguồn khi mọi trọng số cạnh đều không âm."
+    },
+    {
+      "ch": 8,
+      "name": "Bellman-Ford và phát hiện chu trình âm",
+      "f": "O(|V|·|E|); nới lỏng thêm lần |V| để kiểm tra chu trình âm",
+      "desc": "Áp dụng khi đồ thị có cạnh trọng số âm và cần phát hiện chu trình âm."
+    }
+  ]
+}

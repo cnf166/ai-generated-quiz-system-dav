@@ -1,0 +1,4142 @@
+[
+  {
+    "id": "CH01_Q001",
+    "chapter": 1,
+    "topic": "Khái niệm thuật toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đặc trưng nào sau đây KHÔNG bắt buộc đối với một thuật toán chuẩn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính xác định"
+      },
+      {
+        "id": "B",
+        "text": "Tính hữu hạn"
+      },
+      {
+        "id": "C",
+        "text": "Tính đệ quy"
+      },
+      {
+        "id": "D",
+        "text": "Tính đúng đắn"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Đặc trưng của thuật toán",
+      "formula": "",
+      "solution": [
+        "Thuật toán cần có đầu vào/đầu ra rõ ràng, tính xác định, tính hữu hạn và tính đúng đắn; không nhất thiết phải dùng đệ quy."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q002",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận Big-O",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ký hiệu T(n) = O(g(n)) biểu diễn điều gì về tốc độ tăng trưởng của T(n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chặn dưới tiệm cận"
+      },
+      {
+        "id": "B",
+        "text": "Chặn trên tiệm cận"
+      },
+      {
+        "id": "C",
+        "text": "Chặn chặt tiệm cận"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị trung bình chính xác"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Định nghĩa Big-O",
+      "formula": "T(n) <= c * g(n)",
+      "solution": [
+        "Big-O mô tả chặn trên tiệm cận của hàm thời gian hoặc không gian khi n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q003",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận Omega",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ký hiệu Ω(g(n)) dùng để chỉ điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chặn dưới tiệm cận"
+      },
+      {
+        "id": "B",
+        "text": "Chặn trên tiệm cận"
+      },
+      {
+        "id": "C",
+        "text": "Sai số tuyệt đối"
+      },
+      {
+        "id": "D",
+        "text": "Số phép gán tối đa"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Định nghĩa Big-Omega",
+      "formula": "T(n) >= c * g(n)",
+      "solution": [
+        "Omega biểu diễn chặn dưới tiệm cận cho tốc độ tăng trưởng của thuật toán."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q004",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận Theta",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Khi nào T(n) = Θ(g(n))?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ khi T(n) = O(g(n))"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ khi T(n) = Ω(g(n))"
+      },
+      {
+        "id": "C",
+        "text": "Khi T(n) vừa là O(g(n)) vừa là Ω(g(n))"
+      },
+      {
+        "id": "D",
+        "text": "Khi T(n) / g(n) tiến tới 0"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Chặn chặt Theta",
+      "formula": "c1*g(n) <= T(n) <= c2*g(n)",
+      "solution": [
+        "Theta đòi hỏi tồn tại hai hằng số dương c1, c2 kẹp chặt T(n) giữa c1*g(n) và c2*g(n) với n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q005",
+    "chapter": 1,
+    "topic": "Độ phức tạp thời gian",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Vòng lặp for chạy từ i = 1 đến n, mỗi lần thực hiện 3 phép toán cơ bản. Tổng số phép toán theo n là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n + 3"
+      },
+      {
+        "id": "B",
+        "text": "3n"
+      },
+      {
+        "id": "C",
+        "text": "n^3"
+      },
+      {
+        "id": "D",
+        "text": "3n^2"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Đếm phép toán vòng lặp đơn",
+      "formula": "T(n) = c * n",
+      "solution": [
+        "Vòng lặp thực hiện n lần.",
+        "Mỗi lần tốn 3 phép toán nên tổng là 3 * n = 3n."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q006",
+    "chapter": 1,
+    "topic": "Độ phức tạp vòng lặp lồng nhau",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Hai vòng lặp lồng nhau độc lập, vòng ngoài chạy n lần và vòng trong chạy m lần. Độ phức tạp thời gian là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n + m)"
+      },
+      {
+        "id": "B",
+        "text": "O(max(n, m))"
+      },
+      {
+        "id": "C",
+        "text": "O(n * m)"
+      },
+      {
+        "id": "D",
+        "text": "O(log(n * m))"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Quy tắc nhân trong phân tích vòng lặp",
+      "formula": "T(n, m) = n * m",
+      "solution": [
+        "Mỗi lần lặp ngoài kích hoạt đầy đủ m lần lặp trong.",
+        "Tổng số lần lặp là n * m, tức O(n * m)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q007",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong tìm kiếm tuyến tính trên mảng n phần tử, trường hợp xấu nhất có độ phức tạp nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n log n)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Trường hợp xấu nhất của Linear Search",
+      "formula": "T_worst(n) = n",
+      "solution": [
+        "Khi phần tử nằm ở cuối mảng hoặc không tồn tại, cần duyệt hết n phần tử."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q008",
+    "chapter": 1,
+    "topic": "Độ phức tạp không gian",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Độ phức tạp không gian phụ (auxiliary space) của thuật toán tìm kiếm nhị phân lặp là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Bộ nhớ phụ của tìm kiếm nhị phân lặp",
+      "formula": "S_aux(n) = O(1)",
+      "solution": [
+        "Phiên bản lặp chỉ dùng vài biến chỉ số (low, high, mid), không tốn ngăn xếp đệ quy."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q009",
+    "chapter": 1,
+    "topic": "So sánh lớp độ phức tạp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong các lớp độ phức tạp sau, lớp nào tăng chậm nhất khi n tiến ra vô cùng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thứ tự tăng trưởng hàm chuẩn",
+      "formula": "O(1) < O(log n) < O(n) < O(n log n) < O(n^2)",
+      "solution": [
+        "Hàm logarit tăng chậm hơn nhiều so với hàm tuyến tính và đa thức."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q010",
+    "chapter": 1,
+    "topic": "Quy tắc cộng Big-O",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Một chương trình gồm hai đoạn nối tiếp có thời gian lần lượt là O(n^2) và O(n log n). Độ phức tạp tổng thể là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2 + n log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^3)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Quy tắc lấy bậc lớn nhất",
+      "formula": "O(f(n) + g(n)) = O(max(f(n), g(n)))",
+      "solution": [
+        "n^2 tăng nhanh hơn n log n khi n lớn.",
+        "Do đó tổng chi phối bởi O(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q011",
+    "chapter": 1,
+    "topic": "Tính chất logarit",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Giá trị của log2(1024) bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8"
+      },
+      {
+        "id": "B",
+        "text": "9"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      },
+      {
+        "id": "D",
+        "text": "12"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Logarit cơ số 2",
+      "formula": "2^k = n <=> k = log2(n)",
+      "solution": [
+        "2^10 = 1024.",
+        "Vậy log2(1024) = 10."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q012",
+    "chapter": 1,
+    "topic": "Đệ quy và truy hồi",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Điều kiện dừng (base case) trong thuật toán đệ quy có vai trò gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng tốc độ truy cập bộ nhớ cache"
+      },
+      {
+        "id": "B",
+        "text": "Ngăn vòng lặp đệ quy vô hạn và trả về kết quả cơ sở"
+      },
+      {
+        "id": "C",
+        "text": "Giảm bậc logarit của bài toán"
+      },
+      {
+        "id": "D",
+        "text": "Loại bỏ hoàn toàn ngăn xếp lời gọi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cơ sở đệ quy",
+      "formula": "T(n0) = O(1)",
+      "solution": [
+        "Không có điều kiện dừng, lời gọi đệ quy sẽ lặp vô hạn dẫn đến tràn ngăn xếp."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q013",
+    "chapter": 1,
+    "topic": "Khái niệm bài toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Một thể hiện (instance) của bài toán là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã nguồn cài đặt thuật toán"
+      },
+      {
+        "id": "B",
+        "text": "Bộ dữ liệu đầu vào cụ thể thỏa mãn đặc tả bài toán"
+      },
+      {
+        "id": "C",
+        "text": "Độ phức tạp không gian lớn nhất"
+      },
+      {
+        "id": "D",
+        "text": "Thời gian chạy đo trên một máy tính"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Bài toán và thể hiện bài toán",
+      "formula": "",
+      "solution": [
+        "Thể hiện là một trường hợp đầu vào cụ thể cần được giải quyết bởi thuật toán."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q014",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận nhỏ",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "T(n) = o(g(n)) có ý nghĩa gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T(n) tăng nhanh hơn hoặc bằng g(n)"
+      },
+      {
+        "id": "B",
+        "text": "T(n) tăng chậm hơn hẳn g(n) khi n ra vô cùng"
+      },
+      {
+        "id": "C",
+        "text": "T(n) bằng hằng số nhân g(n)"
+      },
+      {
+        "id": "D",
+        "text": "T(n) không tồn tại giới hạn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Little-o",
+      "formula": "lim_{n->inf} T(n)/g(n) = 0",
+      "solution": [
+        "Little-o là chặn trên không chặt; tỷ số T(n)/g(n) tiến về 0."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q015",
+    "chapter": 1,
+    "topic": "Phân tích thuật toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Vì sao người ta ưu tiên phân tích độ phức tạp tiệm cận thay vì chỉ đo thời gian thực (giây)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì thời gian thực luôn sai trong mọi ngôn ngữ"
+      },
+      {
+        "id": "B",
+        "text": "Vì phân tích tiệm cận độc lập với phần cứng, trình biên dịch và tải hệ thống"
+      },
+      {
+        "id": "C",
+        "text": "Vì máy tính không thể đo thời gian dưới 1 mili-giây"
+      },
+      {
+        "id": "D",
+        "text": "Vì độ phức tạp tiệm cận luôn nhỏ hơn thời gian thực"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ưu điểm mô hình tiệm cận",
+      "formula": "",
+      "solution": [
+        "Mô hình tiệm cận loại bỏ nhiễu phần cứng để so sánh bản chất tăng trưởng theo n."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q016",
+    "chapter": 1,
+    "topic": "Tổng dãy số",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Tổng 1 + 2 + 3 + ... + n bằng biểu thức nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n^2 / 2"
+      },
+      {
+        "id": "D",
+        "text": "2n + 1"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cấp số cộng cơ bản",
+      "formula": "S = n(n + 1) / 2",
+      "solution": [
+        "Tổng n số nguyên dương đầu tiên là n(n + 1)/2, có bậc Θ(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q017",
+    "chapter": 1,
+    "topic": "Độ phức tạp mũ",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Thuật toán có độ phức tạp O(2^n) thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đa thức"
+      },
+      {
+        "id": "B",
+        "text": "Logarit"
+      },
+      {
+        "id": "C",
+        "text": "Hàm mũ"
+      },
+      {
+        "id": "D",
+        "text": "Tuyến tính"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Phân loại độ phức tạp",
+      "formula": "T(n) = O(2^n)",
+      "solution": [
+        "Biến n nằm ở số mũ nên đây là độ phức tạp hàm mũ."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q018",
+    "chapter": 1,
+    "topic": "Phân tích khấu hao",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Phân tích khấu hao (amortized analysis) đánh giá điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi phí trung bình trên không gian xác suất ngẫu nhiên của đầu vào"
+      },
+      {
+        "id": "B",
+        "text": "Chi phí trung bình mỗi thao tác trong một chuỗi thao tác ở trường hợp xấu nhất"
+      },
+      {
+        "id": "C",
+        "text": "Chi phí thấp nhất có thể của một thao tác đơn lẻ"
+      },
+      {
+        "id": "D",
+        "text": "Dung lượng RAM tiêu thụ sau khi kết thúc chương trình"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Khái niệm chi phí khấu hao",
+      "formula": "T_amortized = (sum c_i) / n",
+      "solution": [
+        "Khác với phân tích trung bình xác suất, khấu hao đảm bảo tổng chi phí chuỗi n thao tác."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q019",
+    "chapter": 1,
+    "topic": "Đếm vòng lặp phụ thuộc",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Với vòng lặp lồng: for (i = 0; i < n; i++) for (j = i; j < n; j++) count++; giá trị count sau khi kết thúc là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2"
+      },
+      {
+        "id": "B",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "n(n + 1)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Tổng số lần lặp tam giác",
+      "formula": "sum_{i=0}^{n-1} (n - i) = n(n + 1)/2",
+      "solution": [
+        "Khi i = 0 có n lần; i = 1 có n - 1 lần; ...; i = n - 1 có 1 lần.",
+        "Tổng là n + (n-1) + ... + 1 = n(n+1)/2."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q020",
+    "chapter": 1,
+    "topic": "Đổi cơ số logarit",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong ký hiệu Big-O, vì sao log_a(n) và log_b(n) (với a, b > 1) thuộc cùng một lớp độ phức tạp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì chúng luôn bằng nhau với mọi n"
+      },
+      {
+        "id": "B",
+        "text": "Vì chúng chỉ khác nhau bởi một hệ số hằng số log_b(a)"
+      },
+      {
+        "id": "C",
+        "text": "Vì logarit không phụ thuộc vào cơ số khi n > 10"
+      },
+      {
+        "id": "D",
+        "text": "Vì chúng đều bằng O(1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Công thức đổi cơ số logarit",
+      "formula": "log_a(n) = log_b(n) / log_b(a)",
+      "solution": [
+        "Hệ số chuyển đổi log_b(a) là hằng số nên bị bỏ qua trong ký hiệu tiệm cận."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q021",
+    "chapter": 1,
+    "topic": "Quan hệ truy hồi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = T(n/2) + O(1), T(1) = O(1). Độ phức tạp của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Đệ quy giảm một nửa kích thước",
+      "formula": "T(n) = T(n/2) + c => O(log n)",
+      "solution": [
+        "Mỗi bước giảm n đi một nửa, mất log2(n) bước.",
+        "Mỗi bước tốn O(1) nên tổng là O(log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q022",
+    "chapter": 1,
+    "topic": "Quan hệ truy hồi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = 2T(n/2) + O(n). Theo Định lý Thợ, T(n) thuộc lớp nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Master Theorem trường hợp cân bằng",
+      "formula": "n^(log_2(2)) = n = f(n) => Θ(n log n)",
+      "solution": [
+        "a = 2, b = 2 nên n^(log_b(a)) = n.",
+        "f(n) = Θ(n) rơi vào trường hợp 2 nên T(n) = Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q023",
+    "chapter": 1,
+    "topic": "Vòng lặp nhân đôi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đoạn mã: for (i = 1; i < n; i *= 2) { for (j = 0; j < n; j++) sum++; } có độ phức tạp thời gian là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "O(log^2 n)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Kết hợp vòng logarit và vòng tuyến tính",
+      "formula": "T(n) = log2(n) * n",
+      "solution": [
+        "Vòng ngoài chạy khoảng log2(n) lần.",
+        "Vòng trong chạy n lần nên tổng là O(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q024",
+    "chapter": 1,
+    "topic": "Bẫy kiểm tra Big-O",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Phát biểu nào sau đây đúng về T(n) = 2^n và O(4^n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n KHÔNG phải là O(4^n)"
+      },
+      {
+        "id": "B",
+        "text": "2^n là O(4^n) nhưng không phải Θ(4^n)"
+      },
+      {
+        "id": "C",
+        "text": "2^n = Θ(4^n)"
+      },
+      {
+        "id": "D",
+        "text": "4^n = O(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chặn trên không chặt",
+      "formula": "2^n <= 4^n với mọi n >= 0",
+      "solution": [
+        "Big-O chỉ yêu cầu chặn trên nên 2^n = O(4^n) là đúng, nhưng tỷ số (1/2)^n -> 0 nên không phải Θ."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q025",
+    "chapter": 1,
+    "topic": "Phương pháp tính tổng",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng 1 + 1/2 + 1/4 + 1/8 + ... + 1/2^k có giá trị cận trên là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "k"
+      },
+      {
+        "id": "D",
+        "text": "log2(k)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chuỗi hình học giảm",
+      "formula": "sum_{i=0}^{k} (1/2)^i = 2 - 1/2^k < 2",
+      "solution": [
+        "Công bội q = 1/2 < 1.",
+        "Tổng tiến tới 2 khi k -> vô cùng, tức O(1)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q026",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp trung bình",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Giả sử khóa tìm kiếm luôn có mặt trong mảng n phần tử với xác suất đều 1/n. Số phép so sánh trung bình của tìm kiếm tuyến tính là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n / 4"
+      },
+      {
+        "id": "B",
+        "text": "(n + 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n - 1"
+      },
+      {
+        "id": "D",
+        "text": "log2(n) + 1"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Kỳ vọng số phép so sánh",
+      "formula": "E = (1/n) * (1 + 2 + ... + n) = (n + 1) / 2",
+      "solution": [
+        "Tổng số bước từ vị trí 1 đến n là n(n+1)/2.",
+        "Chia cho n được (n + 1)/2."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q027",
+    "chapter": 1,
+    "topic": "Đa thức và tiệm cận",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Với mọi hằng số k > 0, quan hệ nào sau đây đúng khi n đủ lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^k = O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "log n = O(n^k)"
+      },
+      {
+        "id": "C",
+        "text": "2^n = O(n^k)"
+      },
+      {
+        "id": "D",
+        "text": "n! = O(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Logarit luôn bị đa thức dương chi phối",
+      "formula": "lim_{n->inf} (log n) / n^k = 0",
+      "solution": [
+        "Mọi lũy thừa dương n^k đều tăng nhanh hơn log n khi n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q028",
+    "chapter": 1,
+    "topic": "Đếm vòng lặp điều kiện",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đoạn mã: s = 0; i = 1; while (s <= n) { i++; s += i; } dừng lại khi s vượt n. Số lần lặp xấp xỉ theo n là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(sqrt(n))"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tổng tích lũy bậc hai",
+      "formula": "s ≈ k(k + 1)/2 > n => k = O(sqrt(n))",
+      "solution": [
+        "Sau k bước, s xấp xỉ k^2 / 2.",
+        "Giải k^2 / 2 > n cho k = Θ(sqrt(n))."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q029",
+    "chapter": 1,
+    "topic": "Phân tích thuật toán đệ quy",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nhược điểm chính của cài đặt đệ quy ngây thơ cho dãy Fibonacci là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không thể trả về số nguyên lớn"
+      },
+      {
+        "id": "B",
+        "text": "Tính toán lặp lại nhiều bài toán con dẫn đến thời gian hàm mũ"
+      },
+      {
+        "id": "C",
+        "text": "Yêu cầu mảng đầu vào phải được sắp xếp"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ chạy đúng trên đồ thị không chu trình"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cây đệ quy chồng lấn",
+      "formula": "F(n) = F(n-1) + F(n-2) => O(phi^n)",
+      "solution": [
+        "Các giá trị F(k) bị tính lại nhiều lần nếu không dùng memoization hoặc quy hoạch động."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q030",
+    "chapter": 1,
+    "topic": "Độ phức tạp không gian",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Thuật toán đệ quy tính giai thừa có độ sâu ngăn xếp tối đa n. Độ phức tạp không gian của nó là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Không gian ngăn xếp gọi hàm",
+      "formula": "S(n) = O(n)",
+      "solution": [
+        "Mỗi khung gọi hàm tốn O(1) bộ nhớ và có tối đa n khung đồng thời trên call stack."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q031",
+    "chapter": 1,
+    "topic": "So sánh hằng số",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Thuật toán A chạy trong 100n phép toán, thuật toán B chạy trong n^2 phép toán. Giá trị n nhỏ nhất để A bắt đầu nhanh hơn B (với n > 0) là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n = 10"
+      },
+      {
+        "id": "B",
+        "text": "n = 99"
+      },
+      {
+        "id": "C",
+        "text": "n = 101"
+      },
+      {
+        "id": "D",
+        "text": "n = 1000"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Điểm giao của hai hàm chi phí",
+      "formula": "100n < n^2 <=> n > 100",
+      "solution": [
+        "Tại n = 100, hai thuật toán bằng nhau (10000).",
+        "Với n = 101, 100*101 = 10100 < 101^2 = 10201."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q032",
+    "chapter": 1,
+    "topic": "Phương pháp tính tổng",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng sum_{i=1}^{n} (n / i) có độ phức tạp tiệm cận nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chuỗi điều hòa",
+      "formula": "n * H_n ≈ n * ln(n)",
+      "solution": [
+        "Đưa n ra ngoài được n * (1 + 1/2 + ... + 1/n).",
+        "Số điều hòa H_n = Θ(log n) nên tổng là Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q033",
+    "chapter": 1,
+    "topic": "Khấu hao mảng động",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một mảng động bắt đầu dung lượng 1, nhân đôi khi đầy. Tổng số thao tác sao chép khi thực hiện 16 lần push_back là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "31"
+      },
+      {
+        "id": "D",
+        "text": "32"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Chi phí sao chép khi tăng gấp đôi",
+      "formula": "1 + 2 + 4 + 8 = 15",
+      "solution": [
+        "Các lần cấp phát lại xảy ra ở kích thước 1, 2, 4, 8.",
+        "Tổng số phần tử được sao chép là 1 + 2 + 4 + 8 = 15."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q034",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Tại sao trường hợp xấu nhất thường là tiêu chuẩn chính khi so sánh thuật toán trong tài liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì nó luôn dễ tính hơn trường hợp tốt nhất"
+      },
+      {
+        "id": "B",
+        "text": "Vì nó cung cấp bảo đảm an toàn (chặn trên) cho mọi đầu vào hợp lệ"
+      },
+      {
+        "id": "C",
+        "text": "Vì nó trùng với chi phí trung bình của mọi thuật toán"
+      },
+      {
+        "id": "D",
+        "text": "Vì nó bỏ qua kích thước đầu vào n"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ý nghĩa chặn xấu nhất",
+      "formula": "",
+      "solution": [
+        "Bảo đảm thuật toán không vượt quá ngưỡng tài nguyên cho phép kể cả khi gặp dữ liệu đối nghịch."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q035",
+    "chapter": 1,
+    "topic": "Bất đẳng thức tiệm cận",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Cho f(n) = n^2 + 3n + 5. Khẳng định nào sau đây SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f(n) = O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "f(n) = Ω(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "f(n) = Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "f(n) = o(n^2)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Phân biệt O và o",
+      "formula": "lim (n^2 + 3n + 5)/n^2 = 1 != 0",
+      "solution": [
+        "Giới hạn tỷ số bằng 1 nên f(n) không thể là o(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q036",
+    "chapter": 1,
+    "topic": "Đếm phép toán theo cặp",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Số cặp chỉ số (i, j) với 0 <= i < j < n là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2 / 2"
+      },
+      {
+        "id": "B",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "n(n - 1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tổ hợp chập 2",
+      "formula": "C(n, 2) = n(n - 1) / 2",
+      "solution": [
+        "Chọn 2 phần tử phân biệt từ n phần tử không phân biệt thứ tự có n(n - 1)/2 cách."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q037",
+    "chapter": 1,
+    "topic": "Độ phức tạp thuật toán",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một thuật toán có T(n) = O(n) trên mảng đã sắp xếp hay chưa sắp xếp nếu chỉ kiểm tra phần tử trùng lặp bằng hai vòng lặp lồng nhau?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vẫn là O(n)"
+      },
+      {
+        "id": "B",
+        "text": "Là O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "Là O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "Là O(1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Kiểm tra trùng lặp vét cạn",
+      "formula": "T(n) = n(n - 1)/2 = O(n^2)",
+      "solution": [
+        "So sánh mọi cặp (i, j) mất bậc hai bất kể mảng có được sắp xếp hay không."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q038",
+    "chapter": 1,
+    "topic": "Mô hình RAM",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong mô hình máy tính RAM chuẩn dùng để phân tích thuật toán, giả định nào sau đây là đúng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truy cập bộ nhớ cache L1 chậm hơn đĩa SSD"
+      },
+      {
+        "id": "B",
+        "text": "Mỗi phép toán cơ bản mất thời gian hằng số O(1)"
+      },
+      {
+        "id": "C",
+        "text": "Số lượng lõi CPU tăng theo n"
+      },
+      {
+        "id": "D",
+        "text": "Mọi số nguyên đều có độ dài vô hạn trong O(1) bit"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giả định mô hình RAM",
+      "formula": "",
+      "solution": [
+        "Mô hình RAM trừu tượng hóa các phép gán, số học, so sánh và truy cập chỉ số thành O(1)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q039",
+    "chapter": 1,
+    "topic": "Quan hệ truy hồi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = T(n - 1) + n, T(0) = 0. Độ phức tạp của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(2^n)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Khai triển truy hồi tuyến tính",
+      "formula": "T(n) = n + (n-1) + ... + 1 = n(n+1)/2",
+      "solution": [
+        "Khai triển n bước cộng dồn từ n xuống 1 cho tổng bậc hai Θ(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q040",
+    "chapter": 1,
+    "topic": "Giới hạn tăng trưởng",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "So sánh nào sau đây đúng với mọi n đủ lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^3 = O(2^n)"
+      },
+      {
+        "id": "B",
+        "text": "2^n = O(n^3)"
+      },
+      {
+        "id": "C",
+        "text": "n! = O(n^n)"
+      },
+      {
+        "id": "D",
+        "text": "n^2 = O(log n)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Đa thức so với hàm mũ",
+      "formula": "lim n^3 / 2^n = 0",
+      "solution": [
+        "Hàm mũ 2^n tăng nhanh hơn mọi đa thức n^k khi n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q041",
+    "chapter": 1,
+    "topic": "Phương pháp thế",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = 2T(n/2) + n log n. Độ phức tạp tiệm cận chính xác của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n log^2 n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(n log(log n))"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cây đệ quy có chi phí gộp n log n",
+      "formula": "sum_{i=0}^{log n} n * log(n / 2^i) ≈ n * log^2(n)/2",
+      "solution": [
+        "Có log2(n) tầng, mỗi tầng có tổng chi phí xấp xỉ O(n log n).",
+        "Nhân lại thu được Θ(n log^2 n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q042",
+    "chapter": 1,
+    "topic": "Phương pháp thế",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = 4T(n/2) + n^2. Độ phức tạp tiệm cận của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n^2 log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^3)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(n^4)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Master Theorem trường hợp 2",
+      "formula": "n^(log_2(4)) = n^2 = f(n) => Θ(n^2 log n)",
+      "solution": [
+        "a = 4, b = 2 nên n^(log_b(a)) = n^2.",
+        "f(n) = Θ(n^2) khớp trường hợp 2 nên T(n) = Θ(n^2 log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q043",
+    "chapter": 1,
+    "topic": "Phân tích bất đối xứng",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = T(n/3) + T(2n/3) + O(n). Độ phức tạp của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ((2/3)^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cây đệ quy chia không đều",
+      "formula": "height_min = log_{3/2}(n), height_max = log_3(n)",
+      "solution": [
+        "Tổng kích thước bài toán con ở mỗi tầng đều <= n nên chi phí mỗi tầng là O(n).",
+        "Chiều cao cây nằm giữa log_{3/2}(n) và log_3(n), đều là Θ(log n), nên tổng Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q044",
+    "chapter": 1,
+    "topic": "Phản ví dụ Big-O",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Cho f(n) = n^(1 + sin(n)). Phát biểu nào sau đây đúng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f(n) = Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "f(n) = O(n^2) nhưng không phải Θ(n)"
+      },
+      {
+        "id": "C",
+        "text": "f(n) = Ω(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "f(n) = o(n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Hàm dao động không có giới hạn tiệm cận chặt",
+      "formula": "n^0 <= n^(1 + sin n) <= n^2",
+      "solution": [
+        "sin(n) dao động trong [-1, 1] nên f(n) bị chặn trên bởi n^2, nhưng không có hằng số kẹp chặt ổn định để đạt Θ(n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q045",
+    "chapter": 1,
+    "topic": "Đếm vòng lặp tích lũy",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Đoạn mã: for (i = 1; i <= n; i++) for (j = 1; j <= n; j += i) count++; có độ phức tạp thời gian là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2 log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tổng số bội số của i trong [1..n]",
+      "formula": "sum_{i=1}^{n} (n / i) = Θ(n log n)",
+      "solution": [
+        "Với mỗi i, vòng trong chạy n / i lần.",
+        "Cộng từ i = 1 đến n ra chuỗi điều hòa nhân n, tức Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q046",
+    "chapter": 1,
+    "topic": "Khấu hao phương pháp tiềm năng",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Một cấu trúc dữ liệu có chi phí thực c_i = 1 cho thao tác thường và c_i = k cho thao tác thứ k (mỗi k thao tác mới có 1 lần tốn k). Chi phí khấu hao trung bình mỗi thao tác khi n = k^2 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(k)"
+      },
+      {
+        "id": "C",
+        "text": "O(log k)"
+      },
+      {
+        "id": "D",
+        "text": "O(k^2)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Phương pháp gộp (aggregate)",
+      "formula": "Total = (n - n/k)*1 + (n/k)*k = 2n - n/k",
+      "solution": [
+        "Trong n thao tác có n/k lần tốn k và n - n/k lần tốn 1.",
+        "Tổng chi phí xấp xỉ 2n nên chia cho n được O(1)."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q047",
+    "chapter": 1,
+    "topic": "So sánh hàm siêu mũ",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Thứ tự tăng trưởng nào sau đây đúng khi n đủ lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(log n)^n < 2^n < n!"
+      },
+      {
+        "id": "B",
+        "text": "2^n < n! < n^n"
+      },
+      {
+        "id": "C",
+        "text": "n! < 2^n < n^n"
+      },
+      {
+        "id": "D",
+        "text": "n^n < n! < 2^n"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thứ tự các hàm tăng rất nhanh",
+      "formula": "2^n < n! < n^n",
+      "solution": [
+        "n! = 1*2*...*n lớn hơn 2^n từ n >= 4 và nhỏ hơn n^n với mọi n >= 2."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q048",
+    "chapter": 1,
+    "topic": "Tính chất logarit giai thừa",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Theo xấp xỉ Stirling, độ phức tạp tiệm cận của log2(n!) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(log^2 n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Công thức Stirling",
+      "formula": "log(n!) = n log n - n + O(log n)",
+      "solution": [
+        "Khai triển log(1*2*...*n) = sum log i xấp xỉ tích phân n log n - n, nên là Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q049",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp xấu nhất",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Nếu một thuật toán có độ phức tạp trường hợp xấu nhất là O(n^2), điều này có loại trừ khả năng nó chạy trong O(n) trên một số đầu vào đặc biệt không?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có, vì O(n^2) cấm mọi đầu vào chạy nhanh hơn"
+      },
+      {
+        "id": "B",
+        "text": "Không, O(n^2) chỉ là chặn trên của trường hợp xấu nhất"
+      },
+      {
+        "id": "C",
+        "text": "Có, nếu thuật toán là xác định"
+      },
+      {
+        "id": "D",
+        "text": "Không, nhưng chỉ áp dụng cho thuật toán ngẫu nhiên"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Phân biệt worst-case và best-case",
+      "formula": "T_best(n) <= T_avg(n) <= T_worst(n)",
+      "solution": [
+        "Ví dụ Insertion Sort có trường hợp xấu nhất O(n^2) nhưng trường hợp tốt nhất (mảng đã sắp xếp) là O(n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q050",
+    "chapter": 1,
+    "topic": "Đánh giá tiệm cận hàm tích",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho f(n) = n * 2^n + n^3 * log2(n) + 10^9 * n^2. Độ phức tạp tiệm cận Θ của f(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^3 log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n * 2^n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(10^9 * n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Xác định số hạng chi phối",
+      "formula": "Θ(max(n*2^n, n^3 log n, n^2)) = Θ(n * 2^n)",
+      "solution": [
+        "Hàm mũ nhân đa thức n * 2^n tăng nhanh hơn n^3 log n và n^2 khi n đủ lớn.",
+        "Hằng số 10^9 không ảnh hưởng tới bậc tiệm cận."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q051",
+    "chapter": 1,
+    "topic": "Khái niệm thuật toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đặc trưng nào sau đây KHÔNG bắt buộc đối với một thuật toán chuẩn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tính xác định"
+      },
+      {
+        "id": "B",
+        "text": "Tính hữu hạn"
+      },
+      {
+        "id": "C",
+        "text": "Tính đệ quy"
+      },
+      {
+        "id": "D",
+        "text": "Tính đúng đắn"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Đặc trưng của thuật toán",
+      "formula": "",
+      "solution": [
+        "Thuật toán cần có đầu vào/đầu ra rõ ràng, tính xác định, tính hữu hạn và tính đúng đắn; không nhất thiết phải dùng đệ quy."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q052",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận Big-O",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ký hiệu T(n) = O(g(n)) biểu diễn điều gì về tốc độ tăng trưởng của T(n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chặn dưới tiệm cận"
+      },
+      {
+        "id": "B",
+        "text": "Chặn trên tiệm cận"
+      },
+      {
+        "id": "C",
+        "text": "Chặn chặt tiệm cận"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị trung bình chính xác"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Định nghĩa Big-O",
+      "formula": "T(n) <= c * g(n)",
+      "solution": [
+        "Big-O mô tả chặn trên tiệm cận của hàm thời gian hoặc không gian khi n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q053",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận Omega",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ký hiệu Ω(g(n)) dùng để chỉ điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chặn dưới tiệm cận"
+      },
+      {
+        "id": "B",
+        "text": "Chặn trên tiệm cận"
+      },
+      {
+        "id": "C",
+        "text": "Sai số tuyệt đối"
+      },
+      {
+        "id": "D",
+        "text": "Số phép gán tối đa"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Định nghĩa Big-Omega",
+      "formula": "T(n) >= c * g(n)",
+      "solution": [
+        "Omega biểu diễn chặn dưới tiệm cận cho tốc độ tăng trưởng của thuật toán."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q054",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận Theta",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Khi nào T(n) = Θ(g(n))?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ khi T(n) = O(g(n))"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ khi T(n) = Ω(g(n))"
+      },
+      {
+        "id": "C",
+        "text": "Khi T(n) vừa là O(g(n)) vừa là Ω(g(n))"
+      },
+      {
+        "id": "D",
+        "text": "Khi T(n) / g(n) tiến tới 0"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Chặn chặt Theta",
+      "formula": "c1*g(n) <= T(n) <= c2*g(n)",
+      "solution": [
+        "Theta đòi hỏi tồn tại hai hằng số dương c1, c2 kẹp chặt T(n) giữa c1*g(n) và c2*g(n) với n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q055",
+    "chapter": 1,
+    "topic": "Độ phức tạp thời gian",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Vòng lặp for chạy từ i = 1 đến n, mỗi lần thực hiện 3 phép toán cơ bản. Tổng số phép toán theo n là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n + 3"
+      },
+      {
+        "id": "B",
+        "text": "3n"
+      },
+      {
+        "id": "C",
+        "text": "n^3"
+      },
+      {
+        "id": "D",
+        "text": "3n^2"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Đếm phép toán vòng lặp đơn",
+      "formula": "T(n) = c * n",
+      "solution": [
+        "Vòng lặp thực hiện n lần.",
+        "Mỗi lần tốn 3 phép toán nên tổng là 3 * n = 3n."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q056",
+    "chapter": 1,
+    "topic": "Độ phức tạp vòng lặp lồng nhau",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Hai vòng lặp lồng nhau độc lập, vòng ngoài chạy n lần và vòng trong chạy m lần. Độ phức tạp thời gian là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n + m)"
+      },
+      {
+        "id": "B",
+        "text": "O(max(n, m))"
+      },
+      {
+        "id": "C",
+        "text": "O(n * m)"
+      },
+      {
+        "id": "D",
+        "text": "O(log(n * m))"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Quy tắc nhân trong phân tích vòng lặp",
+      "formula": "T(n, m) = n * m",
+      "solution": [
+        "Mỗi lần lặp ngoài kích hoạt đầy đủ m lần lặp trong.",
+        "Tổng số lần lặp là n * m, tức O(n * m)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q057",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong tìm kiếm tuyến tính trên mảng n phần tử, trường hợp xấu nhất có độ phức tạp nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n log n)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Trường hợp xấu nhất của Linear Search",
+      "formula": "T_worst(n) = n",
+      "solution": [
+        "Khi phần tử nằm ở cuối mảng hoặc không tồn tại, cần duyệt hết n phần tử."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q058",
+    "chapter": 1,
+    "topic": "Độ phức tạp không gian",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Độ phức tạp không gian phụ (auxiliary space) của thuật toán tìm kiếm nhị phân lặp là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Bộ nhớ phụ của tìm kiếm nhị phân lặp",
+      "formula": "S_aux(n) = O(1)",
+      "solution": [
+        "Phiên bản lặp chỉ dùng vài biến chỉ số (low, high, mid), không tốn ngăn xếp đệ quy."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q059",
+    "chapter": 1,
+    "topic": "So sánh lớp độ phức tạp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong các lớp độ phức tạp sau, lớp nào tăng chậm nhất khi n tiến ra vô cùng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thứ tự tăng trưởng hàm chuẩn",
+      "formula": "O(1) < O(log n) < O(n) < O(n log n) < O(n^2)",
+      "solution": [
+        "Hàm logarit tăng chậm hơn nhiều so với hàm tuyến tính và đa thức."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q060",
+    "chapter": 1,
+    "topic": "Quy tắc cộng Big-O",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Một chương trình gồm hai đoạn nối tiếp có thời gian lần lượt là O(n^2) và O(n log n). Độ phức tạp tổng thể là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n^2 + n log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^3)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Quy tắc lấy bậc lớn nhất",
+      "formula": "O(f(n) + g(n)) = O(max(f(n), g(n)))",
+      "solution": [
+        "n^2 tăng nhanh hơn n log n khi n lớn.",
+        "Do đó tổng chi phối bởi O(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q061",
+    "chapter": 1,
+    "topic": "Tính chất logarit",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Giá trị của log2(1024) bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8"
+      },
+      {
+        "id": "B",
+        "text": "9"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      },
+      {
+        "id": "D",
+        "text": "12"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Logarit cơ số 2",
+      "formula": "2^k = n <=> k = log2(n)",
+      "solution": [
+        "2^10 = 1024.",
+        "Vậy log2(1024) = 10."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q062",
+    "chapter": 1,
+    "topic": "Đệ quy và truy hồi",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Điều kiện dừng (base case) trong thuật toán đệ quy có vai trò gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng tốc độ truy cập bộ nhớ cache"
+      },
+      {
+        "id": "B",
+        "text": "Ngăn vòng lặp đệ quy vô hạn và trả về kết quả cơ sở"
+      },
+      {
+        "id": "C",
+        "text": "Giảm bậc logarit của bài toán"
+      },
+      {
+        "id": "D",
+        "text": "Loại bỏ hoàn toàn ngăn xếp lời gọi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cơ sở đệ quy",
+      "formula": "T(n0) = O(1)",
+      "solution": [
+        "Không có điều kiện dừng, lời gọi đệ quy sẽ lặp vô hạn dẫn đến tràn ngăn xếp."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q063",
+    "chapter": 1,
+    "topic": "Khái niệm bài toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Một thể hiện (instance) của bài toán là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mã nguồn cài đặt thuật toán"
+      },
+      {
+        "id": "B",
+        "text": "Bộ dữ liệu đầu vào cụ thể thỏa mãn đặc tả bài toán"
+      },
+      {
+        "id": "C",
+        "text": "Độ phức tạp không gian lớn nhất"
+      },
+      {
+        "id": "D",
+        "text": "Thời gian chạy đo trên một máy tính"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Bài toán và thể hiện bài toán",
+      "formula": "",
+      "solution": [
+        "Thể hiện là một trường hợp đầu vào cụ thể cần được giải quyết bởi thuật toán."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q064",
+    "chapter": 1,
+    "topic": "Ký hiệu tiệm cận nhỏ",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "T(n) = o(g(n)) có ý nghĩa gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "T(n) tăng nhanh hơn hoặc bằng g(n)"
+      },
+      {
+        "id": "B",
+        "text": "T(n) tăng chậm hơn hẳn g(n) khi n ra vô cùng"
+      },
+      {
+        "id": "C",
+        "text": "T(n) bằng hằng số nhân g(n)"
+      },
+      {
+        "id": "D",
+        "text": "T(n) không tồn tại giới hạn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Little-o",
+      "formula": "lim_{n->inf} T(n)/g(n) = 0",
+      "solution": [
+        "Little-o là chặn trên không chặt; tỷ số T(n)/g(n) tiến về 0."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q065",
+    "chapter": 1,
+    "topic": "Phân tích thuật toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Vì sao người ta ưu tiên phân tích độ phức tạp tiệm cận thay vì chỉ đo thời gian thực (giây)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì thời gian thực luôn sai trong mọi ngôn ngữ"
+      },
+      {
+        "id": "B",
+        "text": "Vì phân tích tiệm cận độc lập với phần cứng, trình biên dịch và tải hệ thống"
+      },
+      {
+        "id": "C",
+        "text": "Vì máy tính không thể đo thời gian dưới 1 mili-giây"
+      },
+      {
+        "id": "D",
+        "text": "Vì độ phức tạp tiệm cận luôn nhỏ hơn thời gian thực"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ưu điểm mô hình tiệm cận",
+      "formula": "",
+      "solution": [
+        "Mô hình tiệm cận loại bỏ nhiễu phần cứng để so sánh bản chất tăng trưởng theo n."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q066",
+    "chapter": 1,
+    "topic": "Tổng dãy số",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Tổng 1 + 2 + 3 + ... + n bằng biểu thức nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "B",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n^2 / 2"
+      },
+      {
+        "id": "D",
+        "text": "2n + 1"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cấp số cộng cơ bản",
+      "formula": "S = n(n + 1) / 2",
+      "solution": [
+        "Tổng n số nguyên dương đầu tiên là n(n + 1)/2, có bậc Θ(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q067",
+    "chapter": 1,
+    "topic": "Độ phức tạp mũ",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Thuật toán có độ phức tạp O(2^n) thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đa thức"
+      },
+      {
+        "id": "B",
+        "text": "Logarit"
+      },
+      {
+        "id": "C",
+        "text": "Hàm mũ"
+      },
+      {
+        "id": "D",
+        "text": "Tuyến tính"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Phân loại độ phức tạp",
+      "formula": "T(n) = O(2^n)",
+      "solution": [
+        "Biến n nằm ở số mũ nên đây là độ phức tạp hàm mũ."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q068",
+    "chapter": 1,
+    "topic": "Phân tích khấu hao",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Phân tích khấu hao (amortized analysis) đánh giá điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi phí trung bình trên không gian xác suất ngẫu nhiên của đầu vào"
+      },
+      {
+        "id": "B",
+        "text": "Chi phí trung bình mỗi thao tác trong một chuỗi thao tác ở trường hợp xấu nhất"
+      },
+      {
+        "id": "C",
+        "text": "Chi phí thấp nhất có thể của một thao tác đơn lẻ"
+      },
+      {
+        "id": "D",
+        "text": "Dung lượng RAM tiêu thụ sau khi kết thúc chương trình"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Khái niệm chi phí khấu hao",
+      "formula": "T_amortized = (sum c_i) / n",
+      "solution": [
+        "Khác với phân tích trung bình xác suất, khấu hao đảm bảo tổng chi phí chuỗi n thao tác."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q069",
+    "chapter": 1,
+    "topic": "Đếm vòng lặp phụ thuộc",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Với vòng lặp lồng: for (i = 0; i < n; i++) for (j = i; j < n; j++) count++; giá trị count sau khi kết thúc là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2"
+      },
+      {
+        "id": "B",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "n(n + 1)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Tổng số lần lặp tam giác",
+      "formula": "sum_{i=0}^{n-1} (n - i) = n(n + 1)/2",
+      "solution": [
+        "Khi i = 0 có n lần; i = 1 có n - 1 lần; ...; i = n - 1 có 1 lần.",
+        "Tổng là n + (n-1) + ... + 1 = n(n+1)/2."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q070",
+    "chapter": 1,
+    "topic": "Đổi cơ số logarit",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong ký hiệu Big-O, vì sao log_a(n) và log_b(n) (với a, b > 1) thuộc cùng một lớp độ phức tạp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì chúng luôn bằng nhau với mọi n"
+      },
+      {
+        "id": "B",
+        "text": "Vì chúng chỉ khác nhau bởi một hệ số hằng số log_b(a)"
+      },
+      {
+        "id": "C",
+        "text": "Vì logarit không phụ thuộc vào cơ số khi n > 10"
+      },
+      {
+        "id": "D",
+        "text": "Vì chúng đều bằng O(1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Công thức đổi cơ số logarit",
+      "formula": "log_a(n) = log_b(n) / log_b(a)",
+      "solution": [
+        "Hệ số chuyển đổi log_b(a) là hằng số nên bị bỏ qua trong ký hiệu tiệm cận."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q071",
+    "chapter": 1,
+    "topic": "Quan hệ truy hồi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = T(n/2) + O(1), T(1) = O(1). Độ phức tạp của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Đệ quy giảm một nửa kích thước",
+      "formula": "T(n) = T(n/2) + c => O(log n)",
+      "solution": [
+        "Mỗi bước giảm n đi một nửa, mất log2(n) bước.",
+        "Mỗi bước tốn O(1) nên tổng là O(log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q072",
+    "chapter": 1,
+    "topic": "Quan hệ truy hồi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = 2T(n/2) + O(n). Theo Định lý Thợ, T(n) thuộc lớp nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Master Theorem trường hợp cân bằng",
+      "formula": "n^(log_2(2)) = n = f(n) => Θ(n log n)",
+      "solution": [
+        "a = 2, b = 2 nên n^(log_b(a)) = n.",
+        "f(n) = Θ(n) rơi vào trường hợp 2 nên T(n) = Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q073",
+    "chapter": 1,
+    "topic": "Vòng lặp nhân đôi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đoạn mã: for (i = 1; i < n; i *= 2) { for (j = 0; j < n; j++) sum++; } có độ phức tạp thời gian là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "D",
+        "text": "O(log^2 n)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Kết hợp vòng logarit và vòng tuyến tính",
+      "formula": "T(n) = log2(n) * n",
+      "solution": [
+        "Vòng ngoài chạy khoảng log2(n) lần.",
+        "Vòng trong chạy n lần nên tổng là O(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q074",
+    "chapter": 1,
+    "topic": "Bẫy kiểm tra Big-O",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Phát biểu nào sau đây đúng về T(n) = 2^n và O(4^n)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2^n KHÔNG phải là O(4^n)"
+      },
+      {
+        "id": "B",
+        "text": "2^n là O(4^n) nhưng không phải Θ(4^n)"
+      },
+      {
+        "id": "C",
+        "text": "2^n = Θ(4^n)"
+      },
+      {
+        "id": "D",
+        "text": "4^n = O(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chặn trên không chặt",
+      "formula": "2^n <= 4^n với mọi n >= 0",
+      "solution": [
+        "Big-O chỉ yêu cầu chặn trên nên 2^n = O(4^n) là đúng, nhưng tỷ số (1/2)^n -> 0 nên không phải Θ."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q075",
+    "chapter": 1,
+    "topic": "Phương pháp tính tổng",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng 1 + 1/2 + 1/4 + 1/8 + ... + 1/2^k có giá trị cận trên là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "k"
+      },
+      {
+        "id": "D",
+        "text": "log2(k)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chuỗi hình học giảm",
+      "formula": "sum_{i=0}^{k} (1/2)^i = 2 - 1/2^k < 2",
+      "solution": [
+        "Công bội q = 1/2 < 1.",
+        "Tổng tiến tới 2 khi k -> vô cùng, tức O(1)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q076",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp trung bình",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Giả sử khóa tìm kiếm luôn có mặt trong mảng n phần tử với xác suất đều 1/n. Số phép so sánh trung bình của tìm kiếm tuyến tính là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n / 4"
+      },
+      {
+        "id": "B",
+        "text": "(n + 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n - 1"
+      },
+      {
+        "id": "D",
+        "text": "log2(n) + 1"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Kỳ vọng số phép so sánh",
+      "formula": "E = (1/n) * (1 + 2 + ... + n) = (n + 1) / 2",
+      "solution": [
+        "Tổng số bước từ vị trí 1 đến n là n(n+1)/2.",
+        "Chia cho n được (n + 1)/2."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q077",
+    "chapter": 1,
+    "topic": "Đa thức và tiệm cận",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Với mọi hằng số k > 0, quan hệ nào sau đây đúng khi n đủ lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^k = O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "log n = O(n^k)"
+      },
+      {
+        "id": "C",
+        "text": "2^n = O(n^k)"
+      },
+      {
+        "id": "D",
+        "text": "n! = O(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Logarit luôn bị đa thức dương chi phối",
+      "formula": "lim_{n->inf} (log n) / n^k = 0",
+      "solution": [
+        "Mọi lũy thừa dương n^k đều tăng nhanh hơn log n khi n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q078",
+    "chapter": 1,
+    "topic": "Đếm vòng lặp điều kiện",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đoạn mã: s = 0; i = 1; while (s <= n) { i++; s += i; } dừng lại khi s vượt n. Số lần lặp xấp xỉ theo n là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(log n)"
+      },
+      {
+        "id": "B",
+        "text": "O(sqrt(n))"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tổng tích lũy bậc hai",
+      "formula": "s ≈ k(k + 1)/2 > n => k = O(sqrt(n))",
+      "solution": [
+        "Sau k bước, s xấp xỉ k^2 / 2.",
+        "Giải k^2 / 2 > n cho k = Θ(sqrt(n))."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q079",
+    "chapter": 1,
+    "topic": "Phân tích thuật toán đệ quy",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nhược điểm chính của cài đặt đệ quy ngây thơ cho dãy Fibonacci là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không thể trả về số nguyên lớn"
+      },
+      {
+        "id": "B",
+        "text": "Tính toán lặp lại nhiều bài toán con dẫn đến thời gian hàm mũ"
+      },
+      {
+        "id": "C",
+        "text": "Yêu cầu mảng đầu vào phải được sắp xếp"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ chạy đúng trên đồ thị không chu trình"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cây đệ quy chồng lấn",
+      "formula": "F(n) = F(n-1) + F(n-2) => O(phi^n)",
+      "solution": [
+        "Các giá trị F(k) bị tính lại nhiều lần nếu không dùng memoization hoặc quy hoạch động."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q080",
+    "chapter": 1,
+    "topic": "Độ phức tạp không gian",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Thuật toán đệ quy tính giai thừa có độ sâu ngăn xếp tối đa n. Độ phức tạp không gian của nó là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Không gian ngăn xếp gọi hàm",
+      "formula": "S(n) = O(n)",
+      "solution": [
+        "Mỗi khung gọi hàm tốn O(1) bộ nhớ và có tối đa n khung đồng thời trên call stack."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q081",
+    "chapter": 1,
+    "topic": "So sánh hằng số",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Thuật toán A chạy trong 100n phép toán, thuật toán B chạy trong n^2 phép toán. Giá trị n nhỏ nhất để A bắt đầu nhanh hơn B (với n > 0) là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n = 10"
+      },
+      {
+        "id": "B",
+        "text": "n = 99"
+      },
+      {
+        "id": "C",
+        "text": "n = 101"
+      },
+      {
+        "id": "D",
+        "text": "n = 1000"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Điểm giao của hai hàm chi phí",
+      "formula": "100n < n^2 <=> n > 100",
+      "solution": [
+        "Tại n = 100, hai thuật toán bằng nhau (10000).",
+        "Với n = 101, 100*101 = 10100 < 101^2 = 10201."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q082",
+    "chapter": 1,
+    "topic": "Phương pháp tính tổng",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng sum_{i=1}^{n} (n / i) có độ phức tạp tiệm cận nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chuỗi điều hòa",
+      "formula": "n * H_n ≈ n * ln(n)",
+      "solution": [
+        "Đưa n ra ngoài được n * (1 + 1/2 + ... + 1/n).",
+        "Số điều hòa H_n = Θ(log n) nên tổng là Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q083",
+    "chapter": 1,
+    "topic": "Khấu hao mảng động",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một mảng động bắt đầu dung lượng 1, nhân đôi khi đầy. Tổng số thao tác sao chép khi thực hiện 16 lần push_back là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15"
+      },
+      {
+        "id": "B",
+        "text": "16"
+      },
+      {
+        "id": "C",
+        "text": "31"
+      },
+      {
+        "id": "D",
+        "text": "32"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Chi phí sao chép khi tăng gấp đôi",
+      "formula": "1 + 2 + 4 + 8 = 15",
+      "solution": [
+        "Các lần cấp phát lại xảy ra ở kích thước 1, 2, 4, 8.",
+        "Tổng số phần tử được sao chép là 1 + 2 + 4 + 8 = 15."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q084",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Tại sao trường hợp xấu nhất thường là tiêu chuẩn chính khi so sánh thuật toán trong tài liệu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì nó luôn dễ tính hơn trường hợp tốt nhất"
+      },
+      {
+        "id": "B",
+        "text": "Vì nó cung cấp bảo đảm an toàn (chặn trên) cho mọi đầu vào hợp lệ"
+      },
+      {
+        "id": "C",
+        "text": "Vì nó trùng với chi phí trung bình của mọi thuật toán"
+      },
+      {
+        "id": "D",
+        "text": "Vì nó bỏ qua kích thước đầu vào n"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ý nghĩa chặn xấu nhất",
+      "formula": "",
+      "solution": [
+        "Bảo đảm thuật toán không vượt quá ngưỡng tài nguyên cho phép kể cả khi gặp dữ liệu đối nghịch."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q085",
+    "chapter": 1,
+    "topic": "Bất đẳng thức tiệm cận",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Cho f(n) = n^2 + 3n + 5. Khẳng định nào sau đây SAI?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f(n) = O(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "f(n) = Ω(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "f(n) = Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "f(n) = o(n^2)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Phân biệt O và o",
+      "formula": "lim (n^2 + 3n + 5)/n^2 = 1 != 0",
+      "solution": [
+        "Giới hạn tỷ số bằng 1 nên f(n) không thể là o(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q086",
+    "chapter": 1,
+    "topic": "Đếm phép toán theo cặp",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Số cặp chỉ số (i, j) với 0 <= i < j < n là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^2 / 2"
+      },
+      {
+        "id": "B",
+        "text": "n(n - 1) / 2"
+      },
+      {
+        "id": "C",
+        "text": "n(n + 1) / 2"
+      },
+      {
+        "id": "D",
+        "text": "n(n - 1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tổ hợp chập 2",
+      "formula": "C(n, 2) = n(n - 1) / 2",
+      "solution": [
+        "Chọn 2 phần tử phân biệt từ n phần tử không phân biệt thứ tự có n(n - 1)/2 cách."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q087",
+    "chapter": 1,
+    "topic": "Độ phức tạp thuật toán",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một thuật toán có T(n) = O(n) trên mảng đã sắp xếp hay chưa sắp xếp nếu chỉ kiểm tra phần tử trùng lặp bằng hai vòng lặp lồng nhau?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vẫn là O(n)"
+      },
+      {
+        "id": "B",
+        "text": "Là O(n^2)"
+      },
+      {
+        "id": "C",
+        "text": "Là O(log n)"
+      },
+      {
+        "id": "D",
+        "text": "Là O(1)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Kiểm tra trùng lặp vét cạn",
+      "formula": "T(n) = n(n - 1)/2 = O(n^2)",
+      "solution": [
+        "So sánh mọi cặp (i, j) mất bậc hai bất kể mảng có được sắp xếp hay không."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q088",
+    "chapter": 1,
+    "topic": "Mô hình RAM",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong mô hình máy tính RAM chuẩn dùng để phân tích thuật toán, giả định nào sau đây là đúng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Truy cập bộ nhớ cache L1 chậm hơn đĩa SSD"
+      },
+      {
+        "id": "B",
+        "text": "Mỗi phép toán cơ bản mất thời gian hằng số O(1)"
+      },
+      {
+        "id": "C",
+        "text": "Số lượng lõi CPU tăng theo n"
+      },
+      {
+        "id": "D",
+        "text": "Mọi số nguyên đều có độ dài vô hạn trong O(1) bit"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giả định mô hình RAM",
+      "formula": "",
+      "solution": [
+        "Mô hình RAM trừu tượng hóa các phép gán, số học, so sánh và truy cập chỉ số thành O(1)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        2
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q089",
+    "chapter": 1,
+    "topic": "Quan hệ truy hồi",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = T(n - 1) + n, T(0) = 0. Độ phức tạp của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(2^n)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Khai triển truy hồi tuyến tính",
+      "formula": "T(n) = n + (n-1) + ... + 1 = n(n+1)/2",
+      "solution": [
+        "Khai triển n bước cộng dồn từ n xuống 1 cho tổng bậc hai Θ(n^2)."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q090",
+    "chapter": 1,
+    "topic": "Giới hạn tăng trưởng",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "So sánh nào sau đây đúng với mọi n đủ lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "n^3 = O(2^n)"
+      },
+      {
+        "id": "B",
+        "text": "2^n = O(n^3)"
+      },
+      {
+        "id": "C",
+        "text": "n! = O(n^n)"
+      },
+      {
+        "id": "D",
+        "text": "n^2 = O(log n)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Đa thức so với hàm mũ",
+      "formula": "lim n^3 / 2^n = 0",
+      "solution": [
+        "Hàm mũ 2^n tăng nhanh hơn mọi đa thức n^k khi n đủ lớn."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q091",
+    "chapter": 1,
+    "topic": "Phương pháp thế",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = 2T(n/2) + n log n. Độ phức tạp tiệm cận chính xác của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n log^2 n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(n log(log n))"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cây đệ quy có chi phí gộp n log n",
+      "formula": "sum_{i=0}^{log n} n * log(n / 2^i) ≈ n * log^2(n)/2",
+      "solution": [
+        "Có log2(n) tầng, mỗi tầng có tổng chi phí xấp xỉ O(n log n).",
+        "Nhân lại thu được Θ(n log^2 n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q092",
+    "chapter": 1,
+    "topic": "Phương pháp thế",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = 4T(n/2) + n^2. Độ phức tạp tiệm cận của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n^2 log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^3)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(n^4)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Master Theorem trường hợp 2",
+      "formula": "n^(log_2(4)) = n^2 = f(n) => Θ(n^2 log n)",
+      "solution": [
+        "a = 4, b = 2 nên n^(log_b(a)) = n^2.",
+        "f(n) = Θ(n^2) khớp trường hợp 2 nên T(n) = Θ(n^2 log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q093",
+    "chapter": 1,
+    "topic": "Phân tích bất đối xứng",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho T(n) = T(n/3) + T(2n/3) + O(n). Độ phức tạp của T(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ((2/3)^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cây đệ quy chia không đều",
+      "formula": "height_min = log_{3/2}(n), height_max = log_3(n)",
+      "solution": [
+        "Tổng kích thước bài toán con ở mỗi tầng đều <= n nên chi phí mỗi tầng là O(n).",
+        "Chiều cao cây nằm giữa log_{3/2}(n) và log_3(n), đều là Θ(log n), nên tổng Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q094",
+    "chapter": 1,
+    "topic": "Phản ví dụ Big-O",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Cho f(n) = n^(1 + sin(n)). Phát biểu nào sau đây đúng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "f(n) = Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "f(n) = O(n^2) nhưng không phải Θ(n)"
+      },
+      {
+        "id": "C",
+        "text": "f(n) = Ω(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "f(n) = o(n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Hàm dao động không có giới hạn tiệm cận chặt",
+      "formula": "n^0 <= n^(1 + sin n) <= n^2",
+      "solution": [
+        "sin(n) dao động trong [-1, 1] nên f(n) bị chặn trên bởi n^2, nhưng không có hằng số kẹp chặt ổn định để đạt Θ(n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q095",
+    "chapter": 1,
+    "topic": "Đếm vòng lặp tích lũy",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Đoạn mã: for (i = 1; i <= n; i++) for (j = 1; j <= n; j += i) count++; có độ phức tạp thời gian là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(n)"
+      },
+      {
+        "id": "B",
+        "text": "O(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "O(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "O(n^2 log n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tổng số bội số của i trong [1..n]",
+      "formula": "sum_{i=1}^{n} (n / i) = Θ(n log n)",
+      "solution": [
+        "Với mỗi i, vòng trong chạy n / i lần.",
+        "Cộng từ i = 1 đến n ra chuỗi điều hòa nhân n, tức Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q096",
+    "chapter": 1,
+    "topic": "Khấu hao phương pháp tiềm năng",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Một cấu trúc dữ liệu có chi phí thực c_i = 1 cho thao tác thường và c_i = k cho thao tác thứ k (mỗi k thao tác mới có 1 lần tốn k). Chi phí khấu hao trung bình mỗi thao tác khi n = k^2 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "O(1)"
+      },
+      {
+        "id": "B",
+        "text": "O(k)"
+      },
+      {
+        "id": "C",
+        "text": "O(log k)"
+      },
+      {
+        "id": "D",
+        "text": "O(k^2)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Phương pháp gộp (aggregate)",
+      "formula": "Total = (n - n/k)*1 + (n/k)*k = 2n - n/k",
+      "solution": [
+        "Trong n thao tác có n/k lần tốn k và n - n/k lần tốn 1.",
+        "Tổng chi phí xấp xỉ 2n nên chia cho n được O(1)."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q097",
+    "chapter": 1,
+    "topic": "So sánh hàm siêu mũ",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Thứ tự tăng trưởng nào sau đây đúng khi n đủ lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(log n)^n < 2^n < n!"
+      },
+      {
+        "id": "B",
+        "text": "2^n < n! < n^n"
+      },
+      {
+        "id": "C",
+        "text": "n! < 2^n < n^n"
+      },
+      {
+        "id": "D",
+        "text": "n^n < n! < 2^n"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thứ tự các hàm tăng rất nhanh",
+      "formula": "2^n < n! < n^n",
+      "solution": [
+        "n! = 1*2*...*n lớn hơn 2^n từ n >= 4 và nhỏ hơn n^n với mọi n >= 2."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q098",
+    "chapter": 1,
+    "topic": "Tính chất logarit giai thừa",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Theo xấp xỉ Stirling, độ phức tạp tiệm cận của log2(n!) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n log n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(log^2 n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Công thức Stirling",
+      "formula": "log(n!) = n log n - n + O(log n)",
+      "solution": [
+        "Khai triển log(1*2*...*n) = sum log i xấp xỉ tích phân n log n - n, nên là Θ(n log n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q099",
+    "chapter": 1,
+    "topic": "Phân tích trường hợp xấu nhất",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Nếu một thuật toán có độ phức tạp trường hợp xấu nhất là O(n^2), điều này có loại trừ khả năng nó chạy trong O(n) trên một số đầu vào đặc biệt không?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có, vì O(n^2) cấm mọi đầu vào chạy nhanh hơn"
+      },
+      {
+        "id": "B",
+        "text": "Không, O(n^2) chỉ là chặn trên của trường hợp xấu nhất"
+      },
+      {
+        "id": "C",
+        "text": "Có, nếu thuật toán là xác định"
+      },
+      {
+        "id": "D",
+        "text": "Không, nhưng chỉ áp dụng cho thuật toán ngẫu nhiên"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Phân biệt worst-case và best-case",
+      "formula": "T_best(n) <= T_avg(n) <= T_worst(n)",
+      "solution": [
+        "Ví dụ Insertion Sort có trường hợp xấu nhất O(n^2) nhưng trường hợp tốt nhất (mảng đã sắp xếp) là O(n)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q100",
+    "chapter": 1,
+    "topic": "Đánh giá tiệm cận hàm tích",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Cho f(n) = n * 2^n + n^3 * log2(n) + 10^9 * n^2. Độ phức tạp tiệm cận Θ của f(n) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Θ(n^3 log n)"
+      },
+      {
+        "id": "B",
+        "text": "Θ(n * 2^n)"
+      },
+      {
+        "id": "C",
+        "text": "Θ(10^9 * n^2)"
+      },
+      {
+        "id": "D",
+        "text": "Θ(2^n)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Xác định số hạng chi phối",
+      "formula": "Θ(max(n*2^n, n^3 log n, n^2)) = Θ(n * 2^n)",
+      "solution": [
+        "Hàm mũ nhân đa thức n * 2^n tăng nhanh hơn n^3 log n và n^2 khi n đủ lớn.",
+        "Hằng số 10^9 không ảnh hưởng tới bậc tiệm cận."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  }
+]
