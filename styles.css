@@ -40,3 +40,14 @@ body.light .cfg-pool-hint.warn{background:#fff7ea;border-color:#e5c58e;color:#8a
 body.light .cfg-pool-hint.error{background:#fff0f2;border-color:#e5b2b9;color:#9b2c3b}
 @media(max-width:1050px){.exam-intro{grid-template-columns:1fr}.exam-side-art{min-height:220px}}
 @media(max-width:760px){.cfg-two-col{grid-template-columns:1fr}.exam-intro-copy{padding:20px 16px}.exam-work-right{width:100%;justify-content:space-between}}
+
+.quiz-toolbar{flex-wrap:wrap}
+.quiz-toolbar-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.danger-btn{border:1px solid #6e3742;background:#2a171e;color:#f7b4bb;border-radius:8px;padding:9px 12px;font:600 10px inherit;cursor:pointer;transition:.15s}
+.danger-btn:hover{border-color:#a84c5c;background:#3a1d26;color:#ffd8dc}
+.retry-question{padding:8px 12px}
+.feedback-formula{margin:4px 0 6px;padding:6px 9px;border-radius:6px;background:#081620;border:1px solid #234353;color:#9deae3;font:11px 'IBM Plex Mono',monospace;overflow-wrap:anywhere}
+body.light .danger-btn{background:#fff1f3;border-color:#e4aeb7;color:#a02b3c}
+body.light .danger-btn:hover{background:#ffe3e7;border-color:#cf8290}
+body.light .feedback-formula{background:#f0f7f9;border-color:#c4dce3;color:#14686d}
+@media(max-width:760px){.quiz-toolbar-actions{width:100%;justify-content:flex-start}}

@@ -1,0 +1,4199 @@
+[
+  {
+    "id": "CH04_Q001",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Giá trị hiện tại (PV) của một khoản tiền nhận trong tương lai thể hiện điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng tiền lãi tích lũy đến cuối kỳ"
+      },
+      {
+        "id": "B",
+        "text": "Giá trị tương đương của khoản tiền đó tại thời điểm hiện tại"
+      },
+      {
+        "id": "C",
+        "text": "Giá trị danh nghĩa không phụ thuộc lãi suất"
+      },
+      {
+        "id": "D",
+        "text": "Khoản tiền gốc ban đầu luôn bằng dòng tiền tương lai"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "PV quy đổi dòng tiền tương lai về thời điểm hiện tại bằng lãi suất chiết khấu.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "Chiết khấu dòng tiền tương lai về hiện tại.",
+        "PV phụ thuộc vào dòng tiền, lãi suất và thời điểm nhận tiền."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q002",
+    "chapter": 4,
+    "topic": "Discount rate",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong công thức PV = C_T/(1+r)^T, r đại diện cho yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dòng tiền tại thời điểm T"
+      },
+      {
+        "id": "B",
+        "text": "Lãi suất chiết khấu mỗi kỳ"
+      },
+      {
+        "id": "C",
+        "text": "Số kỳ đầu tư"
+      },
+      {
+        "id": "D",
+        "text": "Chi phí đầu tư ban đầu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Lãi suất chiết khấu được dùng để quy đổi dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "Xác định r là discount rate.",
+        "T là số kỳ; C_T là dòng tiền tại thời điểm T."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q003",
+    "chapter": 4,
+    "topic": "Net Present Value",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, nếu NPV của một dự án lớn hơn 0 thì quyết định nào được đề xuất?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không thể đưa ra quyết định"
+      },
+      {
+        "id": "B",
+        "text": "Dự án hòa vốn"
+      },
+      {
+        "id": "C",
+        "text": "Nên đầu tư"
+      },
+      {
+        "id": "D",
+        "text": "Không đầu tư"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "NPV dương cho thấy giá trị hiện tại của dòng tiền vượt chi phí đầu tư.",
+      "formula": "NPV = -Chi phí + PV",
+      "solution": [
+        "NPV > 0.",
+        "Theo tiêu chuẩn trong slide, dự án nên được đầu tư."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q004",
+    "chapter": 4,
+    "topic": "Compound Interest",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Lãi kép (compound interest) được mô tả như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lãi phát sinh được tái đầu tư để tiếp tục sinh lãi"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ tính lãi trên vốn gốc ban đầu"
+      },
+      {
+        "id": "C",
+        "text": "Lãi được trả một lần khi kết thúc hợp đồng"
+      },
+      {
+        "id": "D",
+        "text": "Lãi suất giảm dần theo từng kỳ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Slide mô tả lãi kép là việc từng khoản lãi phát sinh được tái đầu tư.",
+      "formula": "FV = C0(1+r)^T",
+      "solution": [
+        "Lãi kỳ trước được nhập vào số dư để tính lãi kỳ sau."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q005",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong công thức FV = C0(1+r)^T, C0 là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Số kỳ đầu tư"
+      },
+      {
+        "id": "B",
+        "text": "Khoản đầu tư tại kỳ 0"
+      },
+      {
+        "id": "C",
+        "text": "Lãi suất mỗi kỳ"
+      },
+      {
+        "id": "D",
+        "text": "Dòng tiền tại kỳ T"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "C0 là khoản đầu tư ban đầu tại thời điểm hiện tại.",
+      "formula": "FV = C0(1+r)^T",
+      "solution": [
+        "Đối chiếu các biến trong công thức giá trị tương lai."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q006",
+    "chapter": 4,
+    "topic": "NPV decision",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Nếu NPV = 0, dự án ở trạng thái nào theo tiêu chuẩn trong slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hòa vốn"
+      },
+      {
+        "id": "B",
+        "text": "Có lợi nhuận vô hạn"
+      },
+      {
+        "id": "C",
+        "text": "Không đầu tư vì NPV âm"
+      },
+      {
+        "id": "D",
+        "text": "Nên đầu tư vì NPV dương"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Slide nêu NPV bằng 0 tương ứng trạng thái hòa vốn.",
+      "formula": "NPV = -Chi phí + PV",
+      "solution": [
+        "Thay NPV = 0 vào tiêu chuẩn quyết định."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q007",
+    "chapter": 4,
+    "topic": "Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao giá trị tương lai theo lãi kép thường lớn hơn cách chỉ tính lãi trên vốn gốc với cùng lãi suất dương và số kỳ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì lãi suất chiết khấu luôn bằng 0"
+      },
+      {
+        "id": "B",
+        "text": "Vì lãi phát sinh ở các kỳ trước tiếp tục tạo ra lãi"
+      },
+      {
+        "id": "C",
+        "text": "Vì dòng tiền tương lai được cộng thêm một khoản phí"
+      },
+      {
+        "id": "D",
+        "text": "Vì số kỳ được tự động tăng lên"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Lãi kép tái đầu tư khoản lãi đã phát sinh.",
+      "formula": "FV = C0(1+r)^T",
+      "solution": [
+        "Mỗi kỳ, số dư gồm vốn gốc và lãi tích lũy được dùng làm cơ sở tính lãi."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q008",
+    "chapter": 4,
+    "topic": "Discounting",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Khi lãi suất chiết khấu tăng, PV của một dòng tiền tương lai cố định sẽ thay đổi thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luôn bằng dòng tiền tương lai"
+      },
+      {
+        "id": "B",
+        "text": "Tăng"
+      },
+      {
+        "id": "C",
+        "text": "Không đổi"
+      },
+      {
+        "id": "D",
+        "text": "Giảm"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Lãi suất cao hơn làm mẫu số (1+r)^T lớn hơn.",
+      "formula": "PV = C_T/(1+r)^T",
+      "solution": [
+        "Giữ C_T và T không đổi; r tăng làm PV giảm."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q009",
+    "chapter": 4,
+    "topic": "Time value of money",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Hai khoản tiền có cùng mệnh giá nhưng nhận ở hai thời điểm khác nhau thường cần được xử lý thế nào khi định giá?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cộng trực tiếp mà không cần điều chỉnh"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ so sánh mệnh giá"
+      },
+      {
+        "id": "C",
+        "text": "Quy đổi về cùng một thời điểm bằng lãi suất phù hợp"
+      },
+      {
+        "id": "D",
+        "text": "Bỏ qua thời điểm nhận tiền"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "DCF so sánh các dòng tiền sau khi quy đổi về cùng mốc thời gian.",
+      "formula": "PV = C_T/(1+r)^T",
+      "solution": [
+        "Dùng chiết khấu để quy đổi dòng tiền tương lai về hiện tại."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q010",
+    "chapter": 4,
+    "topic": "One-period valuation",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong trường hợp một kỳ, giá trị hiện tại của khoản tiền C1 nhận vào cuối năm 1 được tính bằng công thức nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "PV = C1/(1+r)"
+      },
+      {
+        "id": "B",
+        "text": "PV = C1/r"
+      },
+      {
+        "id": "C",
+        "text": "PV = C1 + r"
+      },
+      {
+        "id": "D",
+        "text": "PV = C1(1+r)"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Công thức một kỳ là trường hợp T = 1 của công thức chiết khấu.",
+      "formula": "PV = C1/(1+r)",
+      "solution": [
+        "Chiết khấu dòng tiền năm 1 đúng một kỳ."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q011",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Gửi $1,000.00 hôm nay với lãi suất 5%/năm, ghép lãi hàng năm. Giá trị tương lai sau 2 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,050.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,157.62"
+      },
+      {
+        "id": "C",
+        "text": "$1,100.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,102.50"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $1,000.00, r = 5%, T = 2.",
+        "FV = $1,000.00 × (1+0.05)^2 = $1,102.50."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q012",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Gửi $2,500.00 hôm nay với lãi suất 8%/năm, ghép lãi hàng năm. Giá trị tương lai sau 3 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,149.28"
+      },
+      {
+        "id": "B",
+        "text": "$3,306.74"
+      },
+      {
+        "id": "C",
+        "text": "$2,916.00"
+      },
+      {
+        "id": "D",
+        "text": "$3,100.00"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $2,500.00, r = 8%, T = 3.",
+        "FV = $2,500.00 × (1+0.08)^3 = $3,149.28."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q013",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $500.00 hôm nay với lãi suất 7%/năm, ghép lãi hàng năm. Giá trị tương lai sau 4 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$688.17"
+      },
+      {
+        "id": "B",
+        "text": "$612.52"
+      },
+      {
+        "id": "C",
+        "text": "$640.00"
+      },
+      {
+        "id": "D",
+        "text": "$655.40"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $500.00, r = 7%, T = 4.",
+        "FV = $500.00 × (1+0.07)^4 = $655.40."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q014",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Gửi $12,000.00 hôm nay với lãi suất 10%/năm, ghép lãi hàng năm. Giá trị tương lai sau 2 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14,400.00"
+      },
+      {
+        "id": "B",
+        "text": "$14,520.00"
+      },
+      {
+        "id": "C",
+        "text": "$13,200.00"
+      },
+      {
+        "id": "D",
+        "text": "$15,246.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $12,000.00, r = 10%, T = 2.",
+        "FV = $12,000.00 × (1+0.1)^2 = $14,520.00."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q015",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $800.00 hôm nay với lãi suất 6%/năm, ghép lãi hàng năm. Giá trị tương lai sau 5 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,009.98"
+      },
+      {
+        "id": "B",
+        "text": "$1,070.58"
+      },
+      {
+        "id": "C",
+        "text": "$1,040.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,124.11"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $800.00, r = 6%, T = 5.",
+        "FV = $800.00 × (1+0.06)^5 = $1,070.58."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q016",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Gửi $3,000.00 hôm nay với lãi suất 9%/năm, ghép lãi hàng năm. Giá trị tương lai sau 3 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,564.30"
+      },
+      {
+        "id": "B",
+        "text": "$3,885.09"
+      },
+      {
+        "id": "C",
+        "text": "$4,079.34"
+      },
+      {
+        "id": "D",
+        "text": "$3,810.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $3,000.00, r = 9%, T = 3.",
+        "FV = $3,000.00 × (1+0.09)^3 = $3,885.09."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q017",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $1,500.00 hôm nay với lãi suất 4%/năm, ghép lãi hàng năm. Giá trị tương lai sau 6 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,897.98"
+      },
+      {
+        "id": "B",
+        "text": "$1,992.88"
+      },
+      {
+        "id": "C",
+        "text": "$1,860.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,824.98"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $1,500.00, r = 4%, T = 6.",
+        "FV = $1,500.00 × (1+0.04)^6 = $1,897.98."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q018",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Gửi $7,500.00 hôm nay với lãi suất 12%/năm, ghép lãi hàng năm. Giá trị tương lai sau 2 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8,400.00"
+      },
+      {
+        "id": "B",
+        "text": "$9,300.00"
+      },
+      {
+        "id": "C",
+        "text": "$9,408.00"
+      },
+      {
+        "id": "D",
+        "text": "$9,878.40"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $7,500.00, r = 12%, T = 2.",
+        "FV = $7,500.00 × (1+0.12)^2 = $9,408.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q019",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $4,200.00 hôm nay với lãi suất 11%/năm, ghép lãi hàng năm. Giá trị tương lai sau 4 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6,375.90"
+      },
+      {
+        "id": "B",
+        "text": "$6,048.00"
+      },
+      {
+        "id": "C",
+        "text": "$6,694.69"
+      },
+      {
+        "id": "D",
+        "text": "$5,744.05"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $4,200.00, r = 11%, T = 4.",
+        "FV = $4,200.00 × (1+0.11)^4 = $6,375.90."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q020",
+    "chapter": 4,
+    "topic": "Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $2,000.00 hôm nay với lãi suất 3%/năm, ghép lãi hàng năm. Giá trị tương lai sau 5 năm là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2,434.48"
+      },
+      {
+        "id": "B",
+        "text": "$2,318.55"
+      },
+      {
+        "id": "C",
+        "text": "$2,251.02"
+      },
+      {
+        "id": "D",
+        "text": "$2,300.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của một khoản đầu tư tăng theo lãi kép.",
+      "formula": "FV = C0 × (1+r)^T",
+      "solution": [
+        "C0 = $2,000.00, r = 3%, T = 5.",
+        "FV = $2,000.00 × (1+0.03)^5 = $2,318.55."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q021",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $5,000.00 sau 3 năm. Nếu lãi suất chiết khấu là 5%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4,751.11"
+      },
+      {
+        "id": "B",
+        "text": "$4,761.90"
+      },
+      {
+        "id": "C",
+        "text": "$5,788.13"
+      },
+      {
+        "id": "D",
+        "text": "$4,319.19"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $5,000.00, r = 5%, T = 3.",
+        "PV = $5,000.00 / (1+0.05)^3 = $4,319.19."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q022",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $10,000.00 sau 3 năm. Nếu lãi suất chiết khấu là 8%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8,732.15"
+      },
+      {
+        "id": "B",
+        "text": "$9,259.26"
+      },
+      {
+        "id": "C",
+        "text": "$7,938.32"
+      },
+      {
+        "id": "D",
+        "text": "$12,597.12"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $10,000.00, r = 8%, T = 3.",
+        "PV = $10,000.00 / (1+0.08)^3 = $7,938.32."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q023",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $2,500.00 sau 4 năm. Nếu lãi suất chiết khấu là 6%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,156.19"
+      },
+      {
+        "id": "B",
+        "text": "$1,980.23"
+      },
+      {
+        "id": "C",
+        "text": "$2,358.49"
+      },
+      {
+        "id": "D",
+        "text": "$2,178.26"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $2,500.00, r = 6%, T = 4.",
+        "PV = $2,500.00 / (1+0.06)^4 = $1,980.23."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q024",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $12,000.00 sau 2 năm. Nếu lãi suất chiết khấu là 10%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10,909.09"
+      },
+      {
+        "id": "B",
+        "text": "$9,917.36"
+      },
+      {
+        "id": "C",
+        "text": "Phương án không phù hợp"
+      },
+      {
+        "id": "D",
+        "text": "$14,520.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $12,000.00, r = 10%, T = 2.",
+        "PV = $12,000.00 / (1+0.1)^2 = $9,917.36."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q025",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $900.00 sau 5 năm. Nếu lãi suất chiết khấu là 7%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$641.69"
+      },
+      {
+        "id": "B",
+        "text": "$1,262.30"
+      },
+      {
+        "id": "C",
+        "text": "$705.86"
+      },
+      {
+        "id": "D",
+        "text": "$841.12"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $900.00, r = 7%, T = 5.",
+        "PV = $900.00 / (1+0.07)^5 = $641.69."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q026",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $8,000.00 sau 4 năm. Nếu lãi suất chiết khấu là 9%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6,234.14"
+      },
+      {
+        "id": "B",
+        "text": "$7,339.45"
+      },
+      {
+        "id": "C",
+        "text": "$11,292.65"
+      },
+      {
+        "id": "D",
+        "text": "$5,667.40"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $8,000.00, r = 9%, T = 4.",
+        "PV = $8,000.00 / (1+0.09)^4 = $5,667.40."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q027",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $3,000.00 sau 6 năm. Nếu lãi suất chiết khấu là 4%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2,884.62"
+      },
+      {
+        "id": "B",
+        "text": "$2,608.04"
+      },
+      {
+        "id": "C",
+        "text": "$3,795.96"
+      },
+      {
+        "id": "D",
+        "text": "$2,370.94"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $3,000.00, r = 4%, T = 6.",
+        "PV = $3,000.00 / (1+0.04)^6 = $2,370.94."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q028",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $15,000.00 sau 2 năm. Nếu lãi suất chiết khấu là 12%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11,957.91"
+      },
+      {
+        "id": "B",
+        "text": "$13,153.70"
+      },
+      {
+        "id": "C",
+        "text": "$13,392.86"
+      },
+      {
+        "id": "D",
+        "text": "$18,816.00"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $15,000.00, r = 12%, T = 2.",
+        "PV = $15,000.00 / (1+0.12)^2 = $11,957.91."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q029",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $4,200.00 sau 3 năm. Nếu lãi suất chiết khấu là 11%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,071.00"
+      },
+      {
+        "id": "B",
+        "text": "$3,783.78"
+      },
+      {
+        "id": "C",
+        "text": "$5,744.05"
+      },
+      {
+        "id": "D",
+        "text": "$3,378.10"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $4,200.00, r = 11%, T = 3.",
+        "PV = $4,200.00 / (1+0.11)^3 = $3,071.00."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q030",
+    "chapter": 4,
+    "topic": "Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Sẽ nhận được $2,000.00 sau 5 năm. Nếu lãi suất chiết khấu là 3%/năm, giá trị hiện tại của khoản tiền là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,941.75"
+      },
+      {
+        "id": "B",
+        "text": "$1,725.22"
+      },
+      {
+        "id": "C",
+        "text": "$2,318.55"
+      },
+      {
+        "id": "D",
+        "text": "$1,897.74"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Chiết khấu một dòng tiền tương lai về hiện tại.",
+      "formula": "PV = C_T / (1+r)^T",
+      "solution": [
+        "C_T = $2,000.00, r = 3%, T = 5.",
+        "PV = $2,000.00 / (1+0.03)^5 = $1,725.22."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q031",
+    "chapter": 4,
+    "topic": "Net Present Value",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dự án cần đầu tư ban đầu $50,000.00 và tạo dòng tiền cuối mỗi năm lần lượt là $25,000, $20,000, $15,000 trong 3 năm. Với lãi suất chiết khấu 7%, NPV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$53,077.73"
+      },
+      {
+        "id": "B",
+        "text": "$3,077.73"
+      },
+      {
+        "id": "C",
+        "text": "$-3,077.73"
+      },
+      {
+        "id": "D",
+        "text": "Phương án không phù hợp"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "NPV bằng tổng giá trị hiện tại của các dòng tiền tương lai trừ chi phí đầu tư ban đầu.",
+      "formula": "NPV = -I0 + Σ[ C_t/(1+r)^t ]",
+      "solution": [
+        "Chiết khấu từng dòng tiền ở mức 7%.",
+        "Tổng PV = $53,077.73.",
+        "NPV = $53,077.73 - $50,000.00 = $3,077.73."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q032",
+    "chapter": 4,
+    "topic": "Net Present Value",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dự án cần đầu tư ban đầu $10,000.00 và tạo dòng tiền cuối mỗi năm lần lượt là $4,000, $4,500, $5,000 trong 3 năm. Với lãi suất chiết khấu 10%, NPV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1,111.95"
+      },
+      {
+        "id": "B",
+        "text": "$1,111.95"
+      },
+      {
+        "id": "C",
+        "text": "$11,111.95"
+      },
+      {
+        "id": "D",
+        "text": "Phương án không phù hợp"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "NPV bằng tổng giá trị hiện tại của các dòng tiền tương lai trừ chi phí đầu tư ban đầu.",
+      "formula": "NPV = -I0 + Σ[ C_t/(1+r)^t ]",
+      "solution": [
+        "Chiết khấu từng dòng tiền ở mức 10%.",
+        "Tổng PV = $11,111.95.",
+        "NPV = $11,111.95 - $10,000.00 = $1,111.95."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q033",
+    "chapter": 4,
+    "topic": "Net Present Value",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dự án cần đầu tư ban đầu $20,000.00 và tạo dòng tiền cuối mỗi năm lần lượt là $8,000, $9,000, $10,000 trong 3 năm. Với lãi suất chiết khấu 8%, NPV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$23,061.78"
+      },
+      {
+        "id": "B",
+        "text": "$3,061.78"
+      },
+      {
+        "id": "C",
+        "text": "Phương án không phù hợp"
+      },
+      {
+        "id": "D",
+        "text": "$-3,061.78"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "NPV bằng tổng giá trị hiện tại của các dòng tiền tương lai trừ chi phí đầu tư ban đầu.",
+      "formula": "NPV = -I0 + Σ[ C_t/(1+r)^t ]",
+      "solution": [
+        "Chiết khấu từng dòng tiền ở mức 8%.",
+        "Tổng PV = $23,061.78.",
+        "NPV = $23,061.78 - $20,000.00 = $3,061.78."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q034",
+    "chapter": 4,
+    "topic": "Net Present Value",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dự án cần đầu tư ban đầu $15,000.00 và tạo dòng tiền cuối mỗi năm lần lượt là $6,000, $6,000, $6,000 trong 3 năm. Với lãi suất chiết khấu 12%, NPV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14,410.99"
+      },
+      {
+        "id": "B",
+        "text": "Phương án không phù hợp"
+      },
+      {
+        "id": "C",
+        "text": "$-589.01"
+      },
+      {
+        "id": "D",
+        "text": "$589.01"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "NPV bằng tổng giá trị hiện tại của các dòng tiền tương lai trừ chi phí đầu tư ban đầu.",
+      "formula": "NPV = -I0 + Σ[ C_t/(1+r)^t ]",
+      "solution": [
+        "Chiết khấu từng dòng tiền ở mức 12%.",
+        "Tổng PV = $14,410.99.",
+        "NPV = $14,410.99 - $15,000.00 = $-589.01."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q035",
+    "chapter": 4,
+    "topic": "Net Present Value",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dự án cần đầu tư ban đầu $30,000.00 và tạo dòng tiền cuối mỗi năm lần lượt là $12,000, $12,000, $12,000 trong 3 năm. Với lãi suất chiết khấu 9%, NPV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30,375.54"
+      },
+      {
+        "id": "B",
+        "text": "Phương án không phù hợp"
+      },
+      {
+        "id": "C",
+        "text": "$375.54"
+      },
+      {
+        "id": "D",
+        "text": "$-375.54"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "NPV bằng tổng giá trị hiện tại của các dòng tiền tương lai trừ chi phí đầu tư ban đầu.",
+      "formula": "NPV = -I0 + Σ[ C_t/(1+r)^t ]",
+      "solution": [
+        "Chiết khấu từng dòng tiền ở mức 9%.",
+        "Tổng PV = $30,375.54.",
+        "NPV = $30,375.54 - $30,000.00 = $375.54."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q036",
+    "chapter": 4,
+    "topic": "Periodic Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đầu tư $1,000.00 trong 1 năm với lãi suất công bố 12%/năm, ghép lãi 12 lần/năm. Giá trị cuối năm xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,120.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,136.83"
+      },
+      {
+        "id": "C",
+        "text": "$1,010.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,126.83"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Khi ghép lãi m lần mỗi năm, lãi suất mỗi kỳ là APR/m.",
+      "formula": "FV = C0 × (1 + r/m)^m",
+      "solution": [
+        "C0 = $1,000.00, APR = 12%, m = 12.",
+        "FV = $1,000.00 × (1+0.12/12)^12 = $1,126.83."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q037",
+    "chapter": 4,
+    "topic": "Effective Annual Rate",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Lãi suất công bố là 12%/năm, ghép lãi 12 lần/năm. EAR xấp xỉ bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.00%"
+      },
+      {
+        "id": "B",
+        "text": "12.68%"
+      },
+      {
+        "id": "C",
+        "text": "12.00%"
+      },
+      {
+        "id": "D",
+        "text": "10.80%"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "EAR phản ánh tỷ suất sinh lợi thực tế trong một năm sau khi tính đến tần suất ghép lãi.",
+      "formula": "EAR = (1 + APR/m)^m - 1",
+      "solution": [
+        "APR = 12%, m = 12.",
+        "EAR = (1 + 0.12/12)^12 - 1 = 12.6825%."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q038",
+    "chapter": 4,
+    "topic": "Periodic Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đầu tư $5,000.00 trong 1 năm với lãi suất công bố 10%/năm, ghép lãi 2 lần/năm. Giá trị cuối năm xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,562.50"
+      },
+      {
+        "id": "B",
+        "text": "$5,512.50"
+      },
+      {
+        "id": "C",
+        "text": "$5,500.00"
+      },
+      {
+        "id": "D",
+        "text": "$5,250.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Khi ghép lãi m lần mỗi năm, lãi suất mỗi kỳ là APR/m.",
+      "formula": "FV = C0 × (1 + r/m)^m",
+      "solution": [
+        "C0 = $5,000.00, APR = 10%, m = 2.",
+        "FV = $5,000.00 × (1+0.1/2)^2 = $5,512.50."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q039",
+    "chapter": 4,
+    "topic": "Effective Annual Rate",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Lãi suất công bố là 10%/năm, ghép lãi 2 lần/năm. EAR xấp xỉ bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10.25%"
+      },
+      {
+        "id": "B",
+        "text": "5.00%"
+      },
+      {
+        "id": "C",
+        "text": "9.00%"
+      },
+      {
+        "id": "D",
+        "text": "10.00%"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "EAR phản ánh tỷ suất sinh lợi thực tế trong một năm sau khi tính đến tần suất ghép lãi.",
+      "formula": "EAR = (1 + APR/m)^m - 1",
+      "solution": [
+        "APR = 10%, m = 2.",
+        "EAR = (1 + 0.1/2)^2 - 1 = 10.2500%."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q040",
+    "chapter": 4,
+    "topic": "Periodic Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đầu tư $2,000.00 trong 1 năm với lãi suất công bố 8%/năm, ghép lãi 4 lần/năm. Giá trị cuối năm xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2,184.86"
+      },
+      {
+        "id": "B",
+        "text": "$2,040.00"
+      },
+      {
+        "id": "C",
+        "text": "$2,160.00"
+      },
+      {
+        "id": "D",
+        "text": "$2,164.86"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Khi ghép lãi m lần mỗi năm, lãi suất mỗi kỳ là APR/m.",
+      "formula": "FV = C0 × (1 + r/m)^m",
+      "solution": [
+        "C0 = $2,000.00, APR = 8%, m = 4.",
+        "FV = $2,000.00 × (1+0.08/4)^4 = $2,164.86."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q041",
+    "chapter": 4,
+    "topic": "Effective Annual Rate",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Lãi suất công bố là 8%/năm, ghép lãi 4 lần/năm. EAR xấp xỉ bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7.20%"
+      },
+      {
+        "id": "B",
+        "text": "8.00%"
+      },
+      {
+        "id": "C",
+        "text": "8.24%"
+      },
+      {
+        "id": "D",
+        "text": "2.00%"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "EAR phản ánh tỷ suất sinh lợi thực tế trong một năm sau khi tính đến tần suất ghép lãi.",
+      "formula": "EAR = (1 + APR/m)^m - 1",
+      "solution": [
+        "APR = 8%, m = 4.",
+        "EAR = (1 + 0.08/4)^4 - 1 = 8.2432%."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q042",
+    "chapter": 4,
+    "topic": "Periodic Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đầu tư $1,500.00 trong 1 năm với lãi suất công bố 24%/năm, ghép lãi 12 lần/năm. Giá trị cuối năm xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,860.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,917.36"
+      },
+      {
+        "id": "C",
+        "text": "$1,530.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,902.36"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Khi ghép lãi m lần mỗi năm, lãi suất mỗi kỳ là APR/m.",
+      "formula": "FV = C0 × (1 + r/m)^m",
+      "solution": [
+        "C0 = $1,500.00, APR = 24%, m = 12.",
+        "FV = $1,500.00 × (1+0.24/12)^12 = $1,902.36."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q043",
+    "chapter": 4,
+    "topic": "Effective Annual Rate",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Lãi suất công bố là 24%/năm, ghép lãi 12 lần/năm. EAR xấp xỉ bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "26.82%"
+      },
+      {
+        "id": "B",
+        "text": "24.00%"
+      },
+      {
+        "id": "C",
+        "text": "2.00%"
+      },
+      {
+        "id": "D",
+        "text": "21.60%"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "EAR phản ánh tỷ suất sinh lợi thực tế trong một năm sau khi tính đến tần suất ghép lãi.",
+      "formula": "EAR = (1 + APR/m)^m - 1",
+      "solution": [
+        "APR = 24%, m = 12.",
+        "EAR = (1 + 0.24/12)^12 - 1 = 26.8242%."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q044",
+    "chapter": 4,
+    "topic": "Periodic Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đầu tư $3,000.00 trong 1 năm với lãi suất công bố 6%/năm, ghép lãi 4 lần/năm. Giá trị cuối năm xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,184.09"
+      },
+      {
+        "id": "B",
+        "text": "$3,180.00"
+      },
+      {
+        "id": "C",
+        "text": "$3,045.00"
+      },
+      {
+        "id": "D",
+        "text": "$3,214.09"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Khi ghép lãi m lần mỗi năm, lãi suất mỗi kỳ là APR/m.",
+      "formula": "FV = C0 × (1 + r/m)^m",
+      "solution": [
+        "C0 = $3,000.00, APR = 6%, m = 4.",
+        "FV = $3,000.00 × (1+0.06/4)^4 = $3,184.09."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q045",
+    "chapter": 4,
+    "topic": "Effective Annual Rate",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Lãi suất công bố là 6%/năm, ghép lãi 4 lần/năm. EAR xấp xỉ bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.50%"
+      },
+      {
+        "id": "B",
+        "text": "5.40%"
+      },
+      {
+        "id": "C",
+        "text": "6.00%"
+      },
+      {
+        "id": "D",
+        "text": "6.14%"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "EAR phản ánh tỷ suất sinh lợi thực tế trong một năm sau khi tính đến tần suất ghép lãi.",
+      "formula": "EAR = (1 + APR/m)^m - 1",
+      "solution": [
+        "APR = 6%, m = 4.",
+        "EAR = (1 + 0.06/4)^4 - 1 = 6.1364%."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q046",
+    "chapter": 4,
+    "topic": "Periodic Compounding",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Đầu tư $10,000.00 trong 1 năm với lãi suất công bố 10%/năm, ghép lãi 2 lần/năm. Giá trị cuối năm xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11,125.00"
+      },
+      {
+        "id": "B",
+        "text": "$11,025.00"
+      },
+      {
+        "id": "C",
+        "text": "$10,500.00"
+      },
+      {
+        "id": "D",
+        "text": "$11,000.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Khi ghép lãi m lần mỗi năm, lãi suất mỗi kỳ là APR/m.",
+      "formula": "FV = C0 × (1 + r/m)^m",
+      "solution": [
+        "C0 = $10,000.00, APR = 10%, m = 2.",
+        "FV = $10,000.00 × (1+0.1/2)^2 = $11,025.00."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q047",
+    "chapter": 4,
+    "topic": "Effective Annual Rate",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Lãi suất công bố là 10%/năm, ghép lãi 2 lần/năm. EAR xấp xỉ bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10.00%"
+      },
+      {
+        "id": "B",
+        "text": "10.25%"
+      },
+      {
+        "id": "C",
+        "text": "5.00%"
+      },
+      {
+        "id": "D",
+        "text": "9.00%"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "EAR phản ánh tỷ suất sinh lợi thực tế trong một năm sau khi tính đến tần suất ghép lãi.",
+      "formula": "EAR = (1 + APR/m)^m - 1",
+      "solution": [
+        "APR = 10%, m = 2.",
+        "EAR = (1 + 0.1/2)^2 - 1 = 10.2500%."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q048",
+    "chapter": 4,
+    "topic": "Continuous Compounding",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Đầu tư $1,000.00 với lãi suất 10%/năm ghép lãi liên tục trong 1 năm. Giá trị tương lai xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,100.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,105.17"
+      },
+      {
+        "id": "C",
+        "text": "$1,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,160.43"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ghép lãi liên tục sử dụng hàm mũ e.",
+      "formula": "FV = C0 × e^(rT)",
+      "solution": [
+        "C0 = $1,000.00, r = 10%, T = 1.",
+        "FV = $1,000.00 × e^(0.1×1) = $1,105.17."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q049",
+    "chapter": 4,
+    "topic": "Continuous Compounding",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Đầu tư $2,500.00 với lãi suất 8%/năm ghép lãi liên tục trong 2 năm. Giá trị tương lai xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2,708.22"
+      },
+      {
+        "id": "B",
+        "text": "$2,933.78"
+      },
+      {
+        "id": "C",
+        "text": "$2,916.00"
+      },
+      {
+        "id": "D",
+        "text": "$3,080.47"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ghép lãi liên tục sử dụng hàm mũ e.",
+      "formula": "FV = C0 × e^(rT)",
+      "solution": [
+        "C0 = $2,500.00, r = 8%, T = 2.",
+        "FV = $2,500.00 × e^(0.08×2) = $2,933.78."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q050",
+    "chapter": 4,
+    "topic": "Continuous Compounding",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Đầu tư $5,000.00 với lãi suất 6%/năm ghép lãi liên tục trong 3 năm. Giá trị tương lai xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,986.09"
+      },
+      {
+        "id": "B",
+        "text": "$5,637.48"
+      },
+      {
+        "id": "C",
+        "text": "$5,955.08"
+      },
+      {
+        "id": "D",
+        "text": "$6,285.39"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Ghép lãi liên tục sử dụng hàm mũ e.",
+      "formula": "FV = C0 × e^(rT)",
+      "solution": [
+        "C0 = $5,000.00, r = 6%, T = 3.",
+        "FV = $5,000.00 × e^(0.06×3) = $5,986.09."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q051",
+    "chapter": 4,
+    "topic": "Continuous Compounding",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Đầu tư $1,200.00 với lãi suất 12%/năm ghép lãi liên tục trong 2 năm. Giá trị tương lai xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,353.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,601.77"
+      },
+      {
+        "id": "C",
+        "text": "$1,505.28"
+      },
+      {
+        "id": "D",
+        "text": "$1,525.50"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Ghép lãi liên tục sử dụng hàm mũ e.",
+      "formula": "FV = C0 × e^(rT)",
+      "solution": [
+        "C0 = $1,200.00, r = 12%, T = 2.",
+        "FV = $1,200.00 × e^(0.12×2) = $1,525.50."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q052",
+    "chapter": 4,
+    "topic": "Continuous Discounting",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Nhận $1,000.00 sau 2 năm. Với lãi suất chiết khấu ghép liên tục 8%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$852.14"
+      },
+      {
+        "id": "B",
+        "text": "$894.75"
+      },
+      {
+        "id": "C",
+        "text": "$1,173.51"
+      },
+      {
+        "id": "D",
+        "text": "$857.34"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Chiết khấu liên tục là dạng hiện tại hóa tương ứng với ghép lãi liên tục.",
+      "formula": "PV = C_T × e^(-rT)",
+      "solution": [
+        "C_T = $1,000.00, r = 8%, T = 2.",
+        "PV = $1,000.00 × e^(-0.08×2) = $852.14."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q053",
+    "chapter": 4,
+    "topic": "Continuous Discounting",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Nhận $5,000.00 sau 4 năm. Với lãi suất chiết khấu ghép liên tục 6%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6,356.25"
+      },
+      {
+        "id": "B",
+        "text": "$4,129.80"
+      },
+      {
+        "id": "C",
+        "text": "$3,960.47"
+      },
+      {
+        "id": "D",
+        "text": "$3,933.14"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Chiết khấu liên tục là dạng hiện tại hóa tương ứng với ghép lãi liên tục.",
+      "formula": "PV = C_T × e^(-rT)",
+      "solution": [
+        "C_T = $5,000.00, r = 6%, T = 4.",
+        "PV = $5,000.00 × e^(-0.06×4) = $3,933.14."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q054",
+    "chapter": 4,
+    "topic": "Continuous Discounting",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Nhận $2,500.00 sau 3 năm. Với lãi suất chiết khấu ghép liên tục 10%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,878.29"
+      },
+      {
+        "id": "B",
+        "text": "$3,374.65"
+      },
+      {
+        "id": "C",
+        "text": "$1,944.65"
+      },
+      {
+        "id": "D",
+        "text": "$1,852.05"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Chiết khấu liên tục là dạng hiện tại hóa tương ứng với ghép lãi liên tục.",
+      "formula": "PV = C_T × e^(-rT)",
+      "solution": [
+        "C_T = $2,500.00, r = 10%, T = 3.",
+        "PV = $2,500.00 × e^(-0.1×3) = $1,852.05."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q055",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một dòng tiền đều vô hạn trả $100 vào cuối mỗi năm. Nếu lãi suất phù hợp là 8%, giá trị hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$108.00"
+      },
+      {
+        "id": "B",
+        "text": "$100.00"
+      },
+      {
+        "id": "C",
+        "text": "$92.59"
+      },
+      {
+        "id": "D",
+        "text": "$1,250.00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "C = $100, r = 8%.",
+        "PV = $100 / 0.08 = $1,250.00."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q056",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một dòng tiền đều vô hạn trả $240 vào cuối mỗi năm. Nếu lãi suất phù hợp là 6%, giá trị hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$226.42"
+      },
+      {
+        "id": "B",
+        "text": "$4,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$240.00"
+      },
+      {
+        "id": "D",
+        "text": "$254.40"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "C = $240, r = 6%.",
+        "PV = $240 / 0.06 = $4,000.00."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q057",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một dòng tiền đều vô hạn trả $500 vào cuối mỗi năm. Nếu lãi suất phù hợp là 10%, giá trị hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$500.00"
+      },
+      {
+        "id": "B",
+        "text": "$550.00"
+      },
+      {
+        "id": "C",
+        "text": "$454.55"
+      },
+      {
+        "id": "D",
+        "text": "$5,000.00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "C = $500, r = 10%.",
+        "PV = $500 / 0.1 = $5,000.00."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q058",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một dòng tiền đều vô hạn trả $1,200 vào cuối mỗi năm. Nếu lãi suất phù hợp là 12%, giá trị hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,071.43"
+      },
+      {
+        "id": "C",
+        "text": "$1,344.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,200.00"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "C = $1,200, r = 12%.",
+        "PV = $1,200 / 0.12 = $10,000.00."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q059",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một dòng tiền đều vô hạn trả $75 vào cuối mỗi năm. Nếu lãi suất phù hợp là 5%, giá trị hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$78.75"
+      },
+      {
+        "id": "B",
+        "text": "$71.43"
+      },
+      {
+        "id": "C",
+        "text": "$75.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,500.00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "C = $75, r = 5%.",
+        "PV = $75 / 0.05 = $1,500.00."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q060",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Một dòng tiền đều vô hạn trả $360 vào cuối mỗi năm. Nếu lãi suất phù hợp là 9%, giá trị hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$330.28"
+      },
+      {
+        "id": "B",
+        "text": "$392.40"
+      },
+      {
+        "id": "C",
+        "text": "$4,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$360.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "C = $360, r = 9%.",
+        "PV = $360 / 0.09 = $4,000.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q061",
+    "chapter": 4,
+    "topic": "Growing Perpetuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền năm tới là $100,000 và tăng trưởng ổn định 5%/năm vô hạn. Nếu lãi suất chiết khấu là 11%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,750,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$625,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$1,666,666.67"
+      },
+      {
+        "id": "D",
+        "text": "$909,090.91"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Growing perpetuity giả định dòng tiền tăng trưởng đều vô hạn; cần r lớn hơn g.",
+      "formula": "PV = C1/(r-g)",
+      "solution": [
+        "C1 = $100,000, r = 11%, g = 5%; r > g.",
+        "PV = $100,000 / (0.11-0.05) = $1,666,666.67."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q062",
+    "chapter": 4,
+    "topic": "Growing Perpetuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền năm tới là $500 và tăng trưởng ổn định 3%/năm vô hạn. Nếu lãi suất chiết khấu là 10%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$3,846.15"
+      },
+      {
+        "id": "C",
+        "text": "$7,357.14"
+      },
+      {
+        "id": "D",
+        "text": "$7,142.86"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Growing perpetuity giả định dòng tiền tăng trưởng đều vô hạn; cần r lớn hơn g.",
+      "formula": "PV = C1/(r-g)",
+      "solution": [
+        "C1 = $500, r = 10%, g = 3%; r > g.",
+        "PV = $500 / (0.1-0.03) = $7,142.86."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q063",
+    "chapter": 4,
+    "topic": "Growing Perpetuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền năm tới là $2,000 và tăng trưởng ổn định 4%/năm vô hạn. Nếu lãi suất chiết khấu là 12%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$26,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$25,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$16,666.67"
+      },
+      {
+        "id": "D",
+        "text": "$12,500.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Growing perpetuity giả định dòng tiền tăng trưởng đều vô hạn; cần r lớn hơn g.",
+      "formula": "PV = C1/(r-g)",
+      "solution": [
+        "C1 = $2,000, r = 12%, g = 4%; r > g.",
+        "PV = $2,000 / (0.12-0.04) = $25,000.00."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q064",
+    "chapter": 4,
+    "topic": "Growing Perpetuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền năm tới là $800 và tăng trưởng ổn định 2%/năm vô hạn. Nếu lãi suất chiết khấu là 9%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11,657.14"
+      },
+      {
+        "id": "B",
+        "text": "$7,272.73"
+      },
+      {
+        "id": "C",
+        "text": "$8,888.89"
+      },
+      {
+        "id": "D",
+        "text": "$11,428.57"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Growing perpetuity giả định dòng tiền tăng trưởng đều vô hạn; cần r lớn hơn g.",
+      "formula": "PV = C1/(r-g)",
+      "solution": [
+        "C1 = $800, r = 9%, g = 2%; r > g.",
+        "PV = $800 / (0.09-0.02) = $11,428.57."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q065",
+    "chapter": 4,
+    "topic": "Growing Perpetuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền năm tới là $1,500 và tăng trưởng ổn định 6%/năm vô hạn. Nếu lãi suất chiết khấu là 10%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$37,500.00"
+      },
+      {
+        "id": "B",
+        "text": "$9,375.00"
+      },
+      {
+        "id": "C",
+        "text": "$15,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$39,750.00"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Growing perpetuity giả định dòng tiền tăng trưởng đều vô hạn; cần r lớn hơn g.",
+      "formula": "PV = C1/(r-g)",
+      "solution": [
+        "C1 = $1,500, r = 10%, g = 6%; r > g.",
+        "PV = $1,500 / (0.1-0.06) = $37,500.00."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q066",
+    "chapter": 4,
+    "topic": "Growing Perpetuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền năm tới là $300 và tăng trưởng ổn định 3%/năm vô hạn. Nếu lãi suất chiết khấu là 8%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,750.00"
+      },
+      {
+        "id": "B",
+        "text": "$6,180.00"
+      },
+      {
+        "id": "C",
+        "text": "$2,727.27"
+      },
+      {
+        "id": "D",
+        "text": "$6,000.00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Growing perpetuity giả định dòng tiền tăng trưởng đều vô hạn; cần r lớn hơn g.",
+      "formula": "PV = C1/(r-g)",
+      "solution": [
+        "C1 = $300, r = 8%, g = 3%; r > g.",
+        "PV = $300 / (0.08-0.03) = $6,000.00."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q067",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $500 vào cuối mỗi năm trong 5 năm, khoản đầu tiên sau 1 năm. Với lãi suất 8%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$734.66"
+      },
+      {
+        "id": "B",
+        "text": "$2,500.00"
+      },
+      {
+        "id": "C",
+        "text": "$2,156.06"
+      },
+      {
+        "id": "D",
+        "text": "$1,996.36"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $500, r = 8%, T = 5.",
+        "PV = $500 × [1-(1+0.08)^(-5)]/0.08 = $1,996.36."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q068",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $1,000 vào cuối mỗi năm trong 10 năm, khoản đầu tiên sau 1 năm. Với lãi suất 6%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7,360.09"
+      },
+      {
+        "id": "B",
+        "text": "$1,790.85"
+      },
+      {
+        "id": "C",
+        "text": "$7,801.69"
+      },
+      {
+        "id": "D",
+        "text": "$10,000.00"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $1,000, r = 6%, T = 10.",
+        "PV = $1,000 × [1-(1+0.06)^(-10)]/0.06 = $7,360.09."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q069",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $250 vào cuối mỗi năm trong 4 năm, khoản đầu tiên sau 1 năm. Với lãi suất 10%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$366.03"
+      },
+      {
+        "id": "B",
+        "text": "$871.71"
+      },
+      {
+        "id": "C",
+        "text": "$1,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$792.47"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $250, r = 10%, T = 4.",
+        "PV = $250 × [1-(1+0.1)^(-4)]/0.1 = $792.47."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q070",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $2,000 vào cuối mỗi năm trong 6 năm, khoản đầu tiên sau 1 năm. Với lãi suất 7%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10,200.39"
+      },
+      {
+        "id": "B",
+        "text": "$12,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$3,001.46"
+      },
+      {
+        "id": "D",
+        "text": "$9,533.08"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $2,000, r = 7%, T = 6.",
+        "PV = $2,000 × [1-(1+0.07)^(-6)]/0.07 = $9,533.08."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q071",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $750 vào cuối mỗi năm trong 8 năm, khoản đầu tiên sau 1 năm. Với lãi suất 5%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$1,108.09"
+      },
+      {
+        "id": "C",
+        "text": "$5,089.78"
+      },
+      {
+        "id": "D",
+        "text": "$4,847.41"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $750, r = 5%, T = 8.",
+        "PV = $750 × [1-(1+0.05)^(-8)]/0.05 = $4,847.41."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q072",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $1,200 vào cuối mỗi năm trong 5 năm, khoản đầu tiên sau 1 năm. Với lãi suất 9%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,846.35"
+      },
+      {
+        "id": "B",
+        "text": "$4,667.58"
+      },
+      {
+        "id": "C",
+        "text": "$6,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$5,087.66"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $1,200, r = 9%, T = 5.",
+        "PV = $1,200 × [1-(1+0.09)^(-5)]/0.09 = $4,667.58."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q073",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $300 vào cuối mỗi năm trong 3 năm, khoản đầu tiên sau 1 năm. Với lãi suất 12%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$720.55"
+      },
+      {
+        "id": "B",
+        "text": "$421.48"
+      },
+      {
+        "id": "C",
+        "text": "$900.00"
+      },
+      {
+        "id": "D",
+        "text": "$807.02"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $300, r = 12%, T = 3.",
+        "PV = $300 × [1-(1+0.12)^(-3)]/0.12 = $720.55."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q074",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $1,500 vào cuối mỗi năm trong 12 năm, khoản đầu tiên sau 1 năm. Với lãi suất 4%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14,640.72"
+      },
+      {
+        "id": "B",
+        "text": "$2,401.55"
+      },
+      {
+        "id": "C",
+        "text": "$18,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$14,077.61"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $1,500, r = 4%, T = 12.",
+        "PV = $1,500 × [1-(1+0.04)^(-12)]/0.04 = $14,077.61."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q075",
+    "chapter": 4,
+    "topic": "Annuity Present Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Nhận $900 vào cuối mỗi năm trong 7 năm, khoản đầu tiên sau 1 năm. Với lãi suất 8%/năm, PV là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,060.59"
+      },
+      {
+        "id": "B",
+        "text": "$6,300.00"
+      },
+      {
+        "id": "C",
+        "text": "$1,542.44"
+      },
+      {
+        "id": "D",
+        "text": "$4,685.73"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Annuity là chuỗi khoản thanh toán bằng nhau trong số kỳ cố định; đây là niên kim thông thường vì trả cuối kỳ.",
+      "formula": "PV = C × [1 - 1/(1+r)^T] / r",
+      "solution": [
+        "C = $900, r = 8%, T = 7.",
+        "PV = $900 × [1-(1+0.08)^(-7)]/0.08 = $4,685.73."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q076",
+    "chapter": 4,
+    "topic": "Annuity Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $300 vào cuối mỗi năm trong 10 năm, lãi suất 6%/năm. Giá trị tích lũy cuối năm thứ 10 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,730.41"
+      },
+      {
+        "id": "B",
+        "text": "$3,954.24"
+      },
+      {
+        "id": "C",
+        "text": "$537.25"
+      },
+      {
+        "id": "D",
+        "text": "$3,000.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của dòng tiền đều cuối kỳ là tổng giá trị tích lũy của từng khoản gửi.",
+      "formula": "FV = C × [(1+r)^T - 1] / r",
+      "solution": [
+        "C = $300, r = 6%, T = 10.",
+        "FV = $300 × [(1+0.06)^10-1]/0.06 = $3,954.24."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q077",
+    "chapter": 4,
+    "topic": "Annuity Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $1,000 vào cuối mỗi năm trong 5 năm, lãi suất 8%/năm. Giá trị tích lũy cuối năm thứ 5 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,432.04"
+      },
+      {
+        "id": "B",
+        "text": "$5,866.60"
+      },
+      {
+        "id": "C",
+        "text": "$5,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,469.33"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của dòng tiền đều cuối kỳ là tổng giá trị tích lũy của từng khoản gửi.",
+      "formula": "FV = C × [(1+r)^T - 1] / r",
+      "solution": [
+        "C = $1,000, r = 8%, T = 5.",
+        "FV = $1,000 × [(1+0.08)^5-1]/0.08 = $5,866.60."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q078",
+    "chapter": 4,
+    "topic": "Annuity Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $500 vào cuối mỗi năm trong 6 năm, lãi suất 10%/năm. Giá trị tích lũy cuối năm thứ 6 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,507.10"
+      },
+      {
+        "id": "B",
+        "text": "$3,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$885.78"
+      },
+      {
+        "id": "D",
+        "text": "$3,857.81"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Giá trị tương lai của dòng tiền đều cuối kỳ là tổng giá trị tích lũy của từng khoản gửi.",
+      "formula": "FV = C × [(1+r)^T - 1] / r",
+      "solution": [
+        "C = $500, r = 10%, T = 6.",
+        "FV = $500 × [(1+0.1)^6-1]/0.1 = $3,857.81."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q079",
+    "chapter": 4,
+    "topic": "Annuity Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $2,000 vào cuối mỗi năm trong 8 năm, lãi suất 5%/năm. Giá trị tích lũy cuối năm thứ 8 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18,188.78"
+      },
+      {
+        "id": "B",
+        "text": "$2,954.91"
+      },
+      {
+        "id": "C",
+        "text": "$19,098.22"
+      },
+      {
+        "id": "D",
+        "text": "$16,000.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Giá trị tương lai của dòng tiền đều cuối kỳ là tổng giá trị tích lũy của từng khoản gửi.",
+      "formula": "FV = C × [(1+r)^T - 1] / r",
+      "solution": [
+        "C = $2,000, r = 5%, T = 8.",
+        "FV = $2,000 × [(1+0.05)^8-1]/0.05 = $19,098.22."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q080",
+    "chapter": 4,
+    "topic": "Annuity Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $750 vào cuối mỗi năm trong 12 năm, lãi suất 7%/năm. Giá trị tích lũy cuối năm thứ 12 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13,416.34"
+      },
+      {
+        "id": "B",
+        "text": "$1,689.14"
+      },
+      {
+        "id": "C",
+        "text": "$9,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$12,538.63"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Giá trị tương lai của dòng tiền đều cuối kỳ là tổng giá trị tích lũy của từng khoản gửi.",
+      "formula": "FV = C × [(1+r)^T - 1] / r",
+      "solution": [
+        "C = $750, r = 7%, T = 12.",
+        "FV = $750 × [(1+0.07)^12-1]/0.07 = $13,416.34."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q081",
+    "chapter": 4,
+    "topic": "Annuity Future Value",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Gửi $1,200 vào cuối mỗi năm trong 4 năm, lãi suất 9%/năm. Giá trị tích lũy cuối năm thứ 4 là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,034.64"
+      },
+      {
+        "id": "B",
+        "text": "$5,487.75"
+      },
+      {
+        "id": "C",
+        "text": "$4,800.00"
+      },
+      {
+        "id": "D",
+        "text": "$1,693.90"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tương lai của dòng tiền đều cuối kỳ là tổng giá trị tích lũy của từng khoản gửi.",
+      "formula": "FV = C × [(1+r)^T - 1] / r",
+      "solution": [
+        "C = $1,200, r = 9%, T = 4.",
+        "FV = $1,200 × [(1+0.09)^4-1]/0.09 = $5,487.75."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q082",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $80,000, tăng 9%/năm trong 10 năm. Với lãi suất chiết khấu 20%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$489,633.98"
+      },
+      {
+        "id": "B",
+        "text": "$449,205.49"
+      },
+      {
+        "id": "C",
+        "text": "$727,272.73"
+      },
+      {
+        "id": "D",
+        "text": "$335,397.77"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $80,000, r = 20%, g = 9%, T = 10.",
+        "PV = [$80,000/(0.2-0.09)] × [1-((1.09)/(1.20))^10] = $449,205.49."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q083",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $1,000, tăng 4%/năm trong 5 năm. Với lãi suất chiết khấu 12%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3,604.78"
+      },
+      {
+        "id": "B",
+        "text": "$3,870.48"
+      },
+      {
+        "id": "C",
+        "text": "$12,500.00"
+      },
+      {
+        "id": "D",
+        "text": "$4,025.30"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $1,000, r = 12%, g = 4%, T = 5.",
+        "PV = [$1,000/(0.12-0.04)] × [1-((1.04)/(1.12))^5] = $3,870.48."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q084",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $2,500, tăng 3%/năm trong 8 năm. Với lãi suất chiết khấu 10%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15,046.92"
+      },
+      {
+        "id": "B",
+        "text": "$14,608.66"
+      },
+      {
+        "id": "C",
+        "text": "$35,714.29"
+      },
+      {
+        "id": "D",
+        "text": "$13,337.32"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $2,500, r = 10%, g = 3%, T = 8.",
+        "PV = [$2,500/(0.1-0.03)] × [1-((1.03)/(1.10))^8] = $14,608.66."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q085",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $500, tăng 2%/năm trong 6 năm. Với lãi suất chiết khấu 9%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7,142.86"
+      },
+      {
+        "id": "B",
+        "text": "$2,242.96"
+      },
+      {
+        "id": "C",
+        "text": "$2,346.47"
+      },
+      {
+        "id": "D",
+        "text": "$2,393.40"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $500, r = 9%, g = 2%, T = 6.",
+        "PV = [$500/(0.09-0.02)] × [1-((1.02)/(1.09))^6] = $2,346.47."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q086",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $3,000, tăng 5%/năm trong 7 năm. Với lãi suất chiết khấu 15%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14,837.09"
+      },
+      {
+        "id": "B",
+        "text": "$12,481.26"
+      },
+      {
+        "id": "C",
+        "text": "$30,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$14,130.56"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $3,000, r = 15%, g = 5%, T = 7.",
+        "PV = [$3,000/(0.15-0.05)] × [1-((1.05)/(1.15))^7] = $14,130.56."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q087",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $1,200, tăng 3%/năm trong 10 năm. Với lãi suất chiết khấu 8%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9,331.97"
+      },
+      {
+        "id": "B",
+        "text": "$8,052.10"
+      },
+      {
+        "id": "C",
+        "text": "$9,060.16"
+      },
+      {
+        "id": "D",
+        "text": "$24,000.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $1,200, r = 8%, g = 3%, T = 10.",
+        "PV = [$1,200/(0.08-0.03)] × [1-((1.03)/(1.08))^10] = $9,060.16."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q088",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $4,000, tăng 6%/năm trong 5 năm. Với lãi suất chiết khấu 14%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$13,732.32"
+      },
+      {
+        "id": "C",
+        "text": "$16,163.28"
+      },
+      {
+        "id": "D",
+        "text": "$15,248.38"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $4,000, r = 14%, g = 6%, T = 5.",
+        "PV = [$4,000/(0.14-0.06)] × [1-((1.06)/(1.14))^5] = $15,248.38."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q089",
+    "chapter": 4,
+    "topic": "Growing Annuity",
+    "difficulty": "HARD",
+    "type": "CALCULATION",
+    "question": "Dòng tiền cuối năm đầu là $900, tăng 4%/năm trong 9 năm. Với lãi suất chiết khấu 11%, PV xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5,703.33"
+      },
+      {
+        "id": "B",
+        "text": "$5,931.46"
+      },
+      {
+        "id": "C",
+        "text": "$12,857.14"
+      },
+      {
+        "id": "D",
+        "text": "$4,983.34"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Growing annuity là dòng tiền tăng trưởng ổn định trong số kỳ hữu hạn.",
+      "formula": "PV = [C1/(r-g)] × [1 - ((1+g)/(1+r))^T]",
+      "solution": [
+        "C1 = $900, r = 11%, g = 4%, T = 9.",
+        "PV = [$900/(0.11-0.04)] × [1-((1.04)/(1.11))^9] = $5,703.33."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q090",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Doanh nghiệp vay $5,000. Hợp đồng quy định lãi suất 9%/năm tính trên dư nợ gốc đầu năm và trả đều vốn gốc $1,000 mỗi năm. Tiền lãi năm thứ nhất là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$90.00"
+      },
+      {
+        "id": "C",
+        "text": "$450.00"
+      },
+      {
+        "id": "D",
+        "text": "$5,450.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Lãi vay mỗi kỳ được tính trên số dư nợ gốc đầu kỳ.",
+      "formula": "Interest_t = Beginning Balance_t × r",
+      "solution": [
+        "Dư nợ đầu năm 1 = $5,000.",
+        "Lãi năm 1 = $5,000 × 9% = $450.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q091",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Khoản vay $5,000 được hoàn trả vốn gốc đều trong 5 năm. Sau khi trả vốn gốc cuối năm thứ 2, dư nợ gốc còn lại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$3,333.33"
+      },
+      {
+        "id": "C",
+        "text": "$3,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$5,000.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Với phương thức trả đều vốn gốc, dư nợ giảm một lượng bằng nhau mỗi năm.",
+      "formula": "Principal repayment = Loan principal / Number of years",
+      "solution": [
+        "Vốn gốc trả mỗi năm = $5,000 / 5 = $1,000.00.",
+        "Dư nợ sau 2 năm = $5,000 - 2 × $1,000.00 = $3,000.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q092",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Doanh nghiệp vay $10,000. Hợp đồng quy định lãi suất 8%/năm tính trên dư nợ gốc đầu năm và trả đều vốn gốc $2,500 mỗi năm. Tiền lãi năm thứ nhất là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10,800.00"
+      },
+      {
+        "id": "B",
+        "text": "$200.00"
+      },
+      {
+        "id": "C",
+        "text": "$800.00"
+      },
+      {
+        "id": "D",
+        "text": "$2,500.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Lãi vay mỗi kỳ được tính trên số dư nợ gốc đầu kỳ.",
+      "formula": "Interest_t = Beginning Balance_t × r",
+      "solution": [
+        "Dư nợ đầu năm 1 = $10,000.",
+        "Lãi năm 1 = $10,000 × 8% = $800.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q093",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Khoản vay $10,000 được hoàn trả vốn gốc đều trong 4 năm. Sau khi trả vốn gốc cuối năm thứ 2, dư nợ gốc còn lại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$7,500.00"
+      },
+      {
+        "id": "C",
+        "text": "$5,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$10,000.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Với phương thức trả đều vốn gốc, dư nợ giảm một lượng bằng nhau mỗi năm.",
+      "formula": "Principal repayment = Loan principal / Number of years",
+      "solution": [
+        "Vốn gốc trả mỗi năm = $10,000 / 4 = $2,500.00.",
+        "Dư nợ sau 2 năm = $10,000 - 2 × $2,500.00 = $5,000.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q094",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Doanh nghiệp vay $8,000. Hợp đồng quy định lãi suất 10%/năm tính trên dư nợ gốc đầu năm và trả đều vốn gốc $2,000 mỗi năm. Tiền lãi năm thứ nhất là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$800.00"
+      },
+      {
+        "id": "B",
+        "text": "$8,800.00"
+      },
+      {
+        "id": "C",
+        "text": "$2,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$200.00"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Lãi vay mỗi kỳ được tính trên số dư nợ gốc đầu kỳ.",
+      "formula": "Interest_t = Beginning Balance_t × r",
+      "solution": [
+        "Dư nợ đầu năm 1 = $8,000.",
+        "Lãi năm 1 = $8,000 × 10% = $800.00."
+      ],
+      "conclusion": "Chọn A."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q095",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Khoản vay $8,000 được hoàn trả vốn gốc đều trong 4 năm. Sau khi trả vốn gốc cuối năm thứ 2, dư nợ gốc còn lại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$4,800.00"
+      },
+      {
+        "id": "C",
+        "text": "$4,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$8,000.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Với phương thức trả đều vốn gốc, dư nợ giảm một lượng bằng nhau mỗi năm.",
+      "formula": "Principal repayment = Loan principal / Number of years",
+      "solution": [
+        "Vốn gốc trả mỗi năm = $8,000 / 4 = $2,000.00.",
+        "Dư nợ sau 2 năm = $8,000 - 2 × $2,000.00 = $4,000.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q096",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Doanh nghiệp vay $12,000. Hợp đồng quy định lãi suất 6%/năm tính trên dư nợ gốc đầu năm và trả đều vốn gốc $2,000 mỗi năm. Tiền lãi năm thứ nhất là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12,720.00"
+      },
+      {
+        "id": "B",
+        "text": "$2,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$120.00"
+      },
+      {
+        "id": "D",
+        "text": "$720.00"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Lãi vay mỗi kỳ được tính trên số dư nợ gốc đầu kỳ.",
+      "formula": "Interest_t = Beginning Balance_t × r",
+      "solution": [
+        "Dư nợ đầu năm 1 = $12,000.",
+        "Lãi năm 1 = $12,000 × 6% = $720.00."
+      ],
+      "conclusion": "Chọn D."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q097",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Khoản vay $12,000 được hoàn trả vốn gốc đều trong 6 năm. Sau khi trả vốn gốc cuối năm thứ 2, dư nợ gốc còn lại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$8,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$12,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$8,571.43"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Với phương thức trả đều vốn gốc, dư nợ giảm một lượng bằng nhau mỗi năm.",
+      "formula": "Principal repayment = Loan principal / Number of years",
+      "solution": [
+        "Vốn gốc trả mỗi năm = $12,000 / 6 = $2,000.00.",
+        "Dư nợ sau 2 năm = $12,000 - 2 × $2,000.00 = $8,000.00."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q098",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "EASY",
+    "type": "CALCULATION",
+    "question": "Doanh nghiệp vay $6,000. Hợp đồng quy định lãi suất 12%/năm tính trên dư nợ gốc đầu năm và trả đều vốn gốc $2,000 mỗi năm. Tiền lãi năm thứ nhất là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$240.00"
+      },
+      {
+        "id": "C",
+        "text": "$720.00"
+      },
+      {
+        "id": "D",
+        "text": "$6,720.00"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Lãi vay mỗi kỳ được tính trên số dư nợ gốc đầu kỳ.",
+      "formula": "Interest_t = Beginning Balance_t × r",
+      "solution": [
+        "Dư nợ đầu năm 1 = $6,000.",
+        "Lãi năm 1 = $6,000 × 12% = $720.00."
+      ],
+      "conclusion": "Chọn C."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q099",
+    "chapter": 4,
+    "topic": "Amortized Loan",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Khoản vay $6,000 được hoàn trả vốn gốc đều trong 3 năm. Sau khi trả vốn gốc cuối năm thứ 2, dư nợ gốc còn lại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4,000.00"
+      },
+      {
+        "id": "B",
+        "text": "$2,000.00"
+      },
+      {
+        "id": "C",
+        "text": "$3,000.00"
+      },
+      {
+        "id": "D",
+        "text": "$6,000.00"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Với phương thức trả đều vốn gốc, dư nợ giảm một lượng bằng nhau mỗi năm.",
+      "formula": "Principal repayment = Loan principal / Number of years",
+      "solution": [
+        "Vốn gốc trả mỗi năm = $6,000 / 3 = $2,000.00.",
+        "Dư nợ sau 2 năm = $6,000 - 2 × $2,000.00 = $2,000.00."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH04_Q100",
+    "chapter": 4,
+    "topic": "Perpetuity",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đặc điểm nhận diện của dòng tiền đều vô hạn (perpetuity) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Các khoản thanh toán tăng trưởng trong số kỳ hữu hạn"
+      },
+      {
+        "id": "B",
+        "text": "Các khoản thanh toán bằng nhau và không có điểm kết thúc"
+      },
+      {
+        "id": "C",
+        "text": "Các khoản thanh toán giảm dần và kết thúc sau một năm"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ có một khoản thanh toán duy nhất"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Perpetuity là chuỗi dòng tiền bằng nhau không có điểm kết thúc.",
+      "formula": "PV = C/r",
+      "solution": [
+        "Đối chiếu định nghĩa ở mục 4.4.1."
+      ],
+      "conclusion": "Chọn B."
+    },
+    "source": {
+      "chapter": 4,
+      "pages": [
+        30
+      ]
+    }
+  }
+]

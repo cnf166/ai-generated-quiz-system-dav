@@ -5,7 +5,7 @@
   <meta name="theme-color" content="#07111b"><title>QTTCDN — Ôn tập & Thi thử</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <div class="app-shell">
@@ -46,7 +46,7 @@
       <section class="view" id="view-tearsheet"><div class="page-heading"><p class="eyebrow">FORMULA REFERENCE</p><h1>Tear sheet</h1><p class="subhead">Bảng tra cứu công thức nhanh. Tìm kiếm theo tên, ký hiệu hoặc chủ đề.</p></div><div class="filter-row"><label class="searchbox">⌕ <input id="formulaSearch" placeholder="Tìm công thức, ví dụ: ROE, NPV, EAR..."></label><select id="formulaChapter"><option value="all">Tất cả chương</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></div><div class="formula-grid" id="formulaGrid"></div></section>
 
       <section class="view" id="view-quiz"><div class="page-heading compact-heading"><div><p class="eyebrow">PRACTICE MODE <span>04 / 06</span></p><h1>Luyện trắc nghiệm</h1><p class="subhead">Chọn đáp án và xác nhận để xem kết quả cùng lời giải.</p></div><div class="quiz-summary"><b id="quizAnswered">0 / 20</b><small>ĐÃ TRẢ LỜI</small></div></div>
-        <div class="quiz-toolbar"><div class="filter-group"><label>Bộ câu hỏi<select id="setFilter"><option value="all">Tất cả câu hỏi</option><option value="core">Kiến thức trọng tâm</option><option value="calculation">Bài tập tính toán</option></select></label><label>Chương<select id="chapterFilter"><option value="all">Tất cả chương</option><option value="1">Chương 1</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></label><label>Mức độ<select id="difficultyFilter"><option value="all">Tất cả</option><option value="Dễ">Dễ</option><option value="Trung bình">Trung bình</option><option value="Khó">Khó</option></select></label><label>Trạng thái<select id="statusFilter"><option value="all">Tất cả</option><option value="unanswered">Chưa làm</option><option value="correct">Đã trả lời đúng</option><option value="wrong">Cần ôn lại</option></select></label></div><button class="text-btn" id="resetFilters">Đặt lại bộ lọc ↺</button></div>
+        <div class="quiz-toolbar"><div class="filter-group"><label>Bộ câu hỏi<select id="setFilter"><option value="all">Tất cả câu hỏi</option><option value="core">Kiến thức trọng tâm</option><option value="calculation">Bài tập tính toán</option></select></label><label>Chương<select id="chapterFilter"><option value="all">Tất cả chương</option><option value="1">Chương 1</option><option value="2">Chương 2</option><option value="3">Chương 3</option><option value="4">Chương 4</option><option value="5">Chương 5</option></select></label><label>Mức độ<select id="difficultyFilter"><option value="all">Tất cả</option><option value="Dễ">Dễ</option><option value="Trung bình">Trung bình</option><option value="Khó">Khó</option></select></label><label>Trạng thái<select id="statusFilter"><option value="all">Tất cả</option><option value="unanswered">Chưa làm</option><option value="correct">Đã trả lời đúng</option><option value="wrong">Cần ôn lại</option></select></label></div><div class="quiz-toolbar-actions"><button type="button" class="text-btn" id="resetFilters">Đặt lại bộ lọc ↺</button><button type="button" class="secondary-btn" id="clearFilteredAnswers">↺ Làm sạch câu đang lọc</button><button type="button" class="danger-btn" id="clearAllAnswers">✕ Xóa tất cả đáp án</button></div></div>
         <div class="quiz-progress-line"><div><span id="quizProgressText">Tiến độ 0%</span><span id="quizScoreText">Đúng 0 · Sai 0</span></div><div class="progress-track"><span id="quizProgressBar"></span></div></div>
         <div id="questionList" class="question-list"></div><div id="emptyQuestions" class="empty-state hidden">Không có câu hỏi phù hợp với bộ lọc hiện tại.</div>
       </section>
@@ -132,5 +132,5 @@
     <footer><span>QTTCDN <b>·</b> STUDY SPACE</span><span>Frontend demo · Dữ liệu lưu trong trình duyệt</span></footer>
   </div>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body></html>

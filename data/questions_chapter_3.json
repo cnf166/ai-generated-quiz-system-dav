@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "CH03_Q001",
+    "chapter": 3,
+    "topic": "Chuẩn hóa BCTC",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Vì sao cần chuẩn hóa báo cáo tài chính trước khi so sánh hai doanh nghiệp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì chuẩn hóa loại bỏ hoàn toàn rủi ro"
+      },
+      {
+        "id": "B",
+        "text": "Vì mọi doanh nghiệp có cùng quy mô"
+      },
+      {
+        "id": "C",
+        "text": "Do khác biệt về quy mô và đơn vị tiền tệ có thể khiến so sánh số tuyệt đối thiếu ý nghĩa"
+      },
+      {
+        "id": "D",
+        "text": "Vì báo cáo gốc không có số liệu"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Chuẩn hóa BCTC",
+      "formula": "",
+      "solution": [
+        "Slide 3 nêu khác biệt quy mô và tiền tệ gây khó so sánh trực tiếp."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q002",
+    "chapter": 3,
+    "topic": "Common-size statements",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Báo cáo tài chính theo tỷ trọng (common-size statements) chuyển số liệu sang dạng nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ lệ tăng trưởng GDP"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ lệ phần trăm trên một cơ sở chung"
+      },
+      {
+        "id": "C",
+        "text": "Số tiền tuyệt đối theo USD"
+      },
+      {
+        "id": "D",
+        "text": "Số lượng cổ phiếu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Common-size statements",
+      "formula": "",
+      "solution": [
+        "Chuẩn hóa thường chuyển các khoản mục thành tỷ lệ % để dễ so sánh."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q003",
+    "chapter": 3,
+    "topic": "Common-size income statement",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong báo cáo thu nhập theo tỷ trọng, mỗi khoản mục thường được biểu diễn theo tỷ lệ của đại lượng nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vốn chủ sở hữu"
+      },
+      {
+        "id": "B",
+        "text": "Tổng doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Tổng tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Tổng nợ phải trả"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Common-size income statement",
+      "formula": "",
+      "solution": [
+        "Slide 4: mỗi khoản mục trên income statement là phần trăm của tổng doanh thu."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q004",
+    "chapter": 3,
+    "topic": "Common-size balance sheet",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong bảng cân đối kế toán theo tỷ trọng, mỗi khoản mục được biểu diễn theo tỷ lệ của đại lượng nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EBITDA"
+      },
+      {
+        "id": "B",
+        "text": "Lợi nhuận ròng"
+      },
+      {
+        "id": "C",
+        "text": "Tổng tài sản hoặc tổng nguồn vốn"
+      },
+      {
+        "id": "D",
+        "text": "Doanh thu thuần"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Common-size balance sheet",
+      "formula": "",
+      "solution": [
+        "Slide 4: khoản mục trên balance sheet là % tổng tài sản hoặc tổng nguồn vốn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q005",
+    "chapter": 3,
+    "topic": "Mục đích common-size",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một nhà phân tích muốn so sánh cơ cấu chi phí của hai công ty có doanh thu rất khác nhau. Công cụ phù hợp là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảng cân đối kế toán theo giá gốc"
+      },
+      {
+        "id": "B",
+        "text": "Báo cáo lưu chuyển tiền tệ chỉ bằng số tuyệt đối"
+      },
+      {
+        "id": "C",
+        "text": "Báo cáo thu nhập theo tỷ trọng"
+      },
+      {
+        "id": "D",
+        "text": "Danh sách cổ đông"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Mục đích common-size",
+      "formula": "",
+      "solution": [
+        "Common-size income statement đặt các khoản chi phí trên cùng cơ sở doanh thu."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q006",
+    "chapter": 3,
+    "topic": "Xu hướng tài chính",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Khi dùng common-size statements cho nhiều năm của cùng doanh nghiệp, nhà phân tích chủ yếu có thể đánh giá điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xu hướng thay đổi cơ cấu tài chính qua thời gian"
+      },
+      {
+        "id": "B",
+        "text": "Số lượng khách hàng cụ thể"
+      },
+      {
+        "id": "C",
+        "text": "Mức lương của từng nhân viên"
+      },
+      {
+        "id": "D",
+        "text": "Chính xác giá thị trường cổ phiếu ngày mai"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Xu hướng tài chính",
+      "formula": "",
+      "solution": [
+        "Slide 5 nêu đánh giá xu hướng tài chính là một mục đích của common-size statements."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q007",
+    "chapter": 3,
+    "topic": "Thu nhập ròng",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, thu nhập ròng được xác định bằng cách nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng tài sản trừ tổng nợ"
+      },
+      {
+        "id": "B",
+        "text": "Tổng doanh thu trừ tổng chi phí"
+      },
+      {
+        "id": "C",
+        "text": "EBIT cộng lãi vay"
+      },
+      {
+        "id": "D",
+        "text": "Doanh thu cộng cổ tức"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thu nhập ròng",
+      "formula": "",
+      "solution": [
+        "Slide 9 nêu NI = RE − EX."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q008",
+    "chapter": 3,
+    "topic": "Lợi nhuận giữ lại",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Công thức lợi nhuận giữ lại trong slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thu nhập ròng trừ cổ tức"
+      },
+      {
+        "id": "B",
+        "text": "Doanh thu trừ tổng tài sản"
+      },
+      {
+        "id": "C",
+        "text": "Thu nhập ròng cộng cổ tức"
+      },
+      {
+        "id": "D",
+        "text": "EBIT trừ khấu hao"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Lợi nhuận giữ lại",
+      "formula": "",
+      "solution": [
+        "Slide 9: RE (retained earnings) = NI − DIV."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q009",
+    "chapter": 3,
+    "topic": "EPS",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "EPS đo lường điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cổ tức trên mỗi đồng tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Doanh thu trên mỗi nhân viên"
+      },
+      {
+        "id": "C",
+        "text": "Giá thị trường trên giá trị sổ sách"
+      },
+      {
+        "id": "D",
+        "text": "Thu nhập ròng phân bổ trên mỗi cổ phần đang lưu hành"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "EPS",
+      "formula": "",
+      "solution": [
+        "Slide 9 trình bày EPS = NI / shares outstanding."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        9
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q010",
+    "chapter": 3,
+    "topic": "EBIT",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "EBIT thường được gọi là gì trong báo cáo thu nhập?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thu nhập từ hoạt động kinh doanh trước lãi vay và thuế"
+      },
+      {
+        "id": "B",
+        "text": "Dòng tiền tự do"
+      },
+      {
+        "id": "C",
+        "text": "Thu nhập ròng sau thuế"
+      },
+      {
+        "id": "D",
+        "text": "Tổng doanh thu trước giá vốn"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "EBIT",
+      "formula": "",
+      "solution": [
+        "Slide 10 giải thích EBIT là operating income trước lãi vay và thuế."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q011",
+    "chapter": 3,
+    "topic": "EBITDA",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Công thức EBITDA trong bài giảng là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EBIT trừ khấu hao"
+      },
+      {
+        "id": "B",
+        "text": "EBIT cộng khấu hao và chi phí trừ dần"
+      },
+      {
+        "id": "C",
+        "text": "Doanh thu trừ nợ vay"
+      },
+      {
+        "id": "D",
+        "text": "Thu nhập ròng trừ thuế"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "EBITDA",
+      "formula": "",
+      "solution": [
+        "Slide 10 nêu EBITDA = EBIT + depreciation + amortization."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q012",
+    "chapter": 3,
+    "topic": "EBITDA limitation",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Vì sao EBITDA không nên được đồng nhất hoàn toàn với dòng tiền thực tế?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì chỉ tiêu này chưa phản ánh đầy đủ thuế, vốn lưu động và chi tiêu vốn"
+      },
+      {
+        "id": "B",
+        "text": "Vì EBITDA đã trừ mọi khoản chi tiền"
+      },
+      {
+        "id": "C",
+        "text": "Vì EBITDA luôn âm"
+      },
+      {
+        "id": "D",
+        "text": "Vì EBITDA chỉ là số lượng cổ phiếu"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "EBITDA limitation",
+      "formula": "",
+      "solution": [
+        "EBITDA là chỉ tiêu trước thuế và chưa phản ánh các nhu cầu tiền mặt như capex và NWC."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q013",
+    "chapter": 3,
+    "topic": "Phân tích tỷ số",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao các nguồn khác nhau có thể đưa ra tỷ số tài chính khác nhau cho cùng doanh nghiệp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Do cách định nghĩa và tính toán tỷ số có thể không thống nhất"
+      },
+      {
+        "id": "B",
+        "text": "Do báo cáo tài chính không có số liệu"
+      },
+      {
+        "id": "C",
+        "text": "Do mọi tỷ số đều là ước tính ngẫu nhiên"
+      },
+      {
+        "id": "D",
+        "text": "Do phép chia thay đổi theo người tính"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Phân tích tỷ số",
+      "formula": "",
+      "solution": [
+        "Slide 12 cảnh báo các nguồn/người khác nhau có thể tính tỷ số không hoàn toàn giống nhau."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q014",
+    "chapter": 3,
+    "topic": "Đọc tỷ số",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Khi phân tích một tỷ số, câu hỏi nào cần được đặt ra trước tiên?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ số có tên tiếng Anh dài bao nhiêu?"
+      },
+      {
+        "id": "B",
+        "text": "Giá cổ phiếu ngày mai là bao nhiêu?"
+      },
+      {
+        "id": "C",
+        "text": "Tỷ số được tính như thế nào và đo lường điều gì?"
+      },
+      {
+        "id": "D",
+        "text": "Công ty có bao nhiêu nhân viên?"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Đọc tỷ số",
+      "formula": "",
+      "solution": [
+        "Slide 12 đưa ra bộ câu hỏi về cách tính, mục đích, đơn vị, diễn giải và cách cải thiện."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q015",
+    "chapter": 3,
+    "topic": "Nhóm tỷ số",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Tỷ số thanh toán hiện hành và tỷ số thanh toán nhanh thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ số quản trị tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ số sinh lợi"
+      },
+      {
+        "id": "C",
+        "text": "Tỷ số giá trị thị trường"
+      },
+      {
+        "id": "D",
+        "text": "Tỷ số thanh khoản/ngắn hạn"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Nhóm tỷ số",
+      "formula": "",
+      "solution": [
+        "Slide 13 phân nhóm liquidity ratios là short-term solvency ratios."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q016",
+    "chapter": 3,
+    "topic": "Nhóm tỷ số",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Debt ratio và times interest earned chủ yếu thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ số thanh toán dài hạn/đòn bẩy tài chính"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ số thanh khoản"
+      },
+      {
+        "id": "C",
+        "text": "Tỷ số vòng quay hàng tồn kho"
+      },
+      {
+        "id": "D",
+        "text": "Tỷ số giá trị thị trường"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Nhóm tỷ số",
+      "formula": "",
+      "solution": [
+        "Nhóm long-term solvency đo khả năng đáp ứng nghĩa vụ nợ dài hạn và đòn bẩy."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q017",
+    "chapter": 3,
+    "topic": "Nhóm tỷ số",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Inventory turnover và total asset turnover thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ số thanh khoản"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ số quản trị tài sản/vòng quay"
+      },
+      {
+        "id": "C",
+        "text": "Tỷ số thị trường"
+      },
+      {
+        "id": "D",
+        "text": "Tỷ số thuế"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Nhóm tỷ số",
+      "formula": "",
+      "solution": [
+        "Slide 26 gọi đây là asset management hoặc turnover measures."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q018",
+    "chapter": 3,
+    "topic": "Nhóm tỷ số",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "ROA và ROE thuộc nhóm chỉ tiêu nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quản trị hàng tồn kho"
+      },
+      {
+        "id": "B",
+        "text": "Giá trị thị trường"
+      },
+      {
+        "id": "C",
+        "text": "Khả năng sinh lợi"
+      },
+      {
+        "id": "D",
+        "text": "Khả năng thanh toán ngắn hạn"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nhóm tỷ số",
+      "formula": "",
+      "solution": [
+        "Slide 33-34 trình bày ROA và ROE trong profitability measures."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q019",
+    "chapter": 3,
+    "topic": "Nhóm tỷ số",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "P/E và market-to-book thuộc nhóm chỉ tiêu nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vòng quay tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Đòn bẩy tài chính"
+      },
+      {
+        "id": "C",
+        "text": "Giá trị thị trường"
+      },
+      {
+        "id": "D",
+        "text": "Thanh khoản"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nhóm tỷ số",
+      "formula": "",
+      "solution": [
+        "Slide 35-37 là nhóm market value measures."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        35
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q020",
+    "chapter": 3,
+    "topic": "Current ratio",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Công thức current ratio là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tài sản ngắn hạn chia nợ ngắn hạn"
+      },
+      {
+        "id": "B",
+        "text": "Doanh thu chia hàng tồn kho"
+      },
+      {
+        "id": "C",
+        "text": "Tài sản cố định chia tổng nợ"
+      },
+      {
+        "id": "D",
+        "text": "Tiền mặt chia nợ dài hạn"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Current ratio",
+      "formula": "",
+      "solution": [
+        "Slide 16: CR = CA/CL."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q021",
+    "chapter": 3,
+    "topic": "Current ratio interpretation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Current ratio bằng 1,31 có nghĩa gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh nghiệp có 1,31 đồng tài sản ngắn hạn cho mỗi 1 đồng nợ ngắn hạn"
+      },
+      {
+        "id": "B",
+        "text": "Mỗi đồng tài sản tạo 1,31 đồng doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Nợ dài hạn bằng 1,31 lần vốn chủ"
+      },
+      {
+        "id": "D",
+        "text": "Doanh nghiệp có 1,31 đồng lợi nhuận trên mỗi cổ phần"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Current ratio interpretation",
+      "formula": "",
+      "solution": [
+        "Slide 16 diễn giải trực tiếp tỷ số 1,31 lần."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q022",
+    "chapter": 3,
+    "topic": "Current ratio benchmark",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide, ngoài một số trường hợp đặc biệt, current ratio thường được kỳ vọng tối thiểu ở mức nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0,25"
+      },
+      {
+        "id": "B",
+        "text": "0"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "1"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Current ratio benchmark",
+      "formula": "",
+      "solution": [
+        "Slide 16 cho biết CR thường được kỳ vọng ít nhất bằng 1."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q023",
+    "chapter": 3,
+    "topic": "Current ratio below one",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nếu current ratio nhỏ hơn 1, điều gì có thể suy ra trực tiếp từ định nghĩa NWC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng tài sản nhỏ hơn nợ dài hạn"
+      },
+      {
+        "id": "B",
+        "text": "Vốn chủ sở hữu âm chắc chắn"
+      },
+      {
+        "id": "C",
+        "text": "Doanh nghiệp có lợi nhuận ròng âm"
+      },
+      {
+        "id": "D",
+        "text": "Vốn luân chuyển ròng âm"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Current ratio below one",
+      "formula": "",
+      "solution": [
+        "Nếu CA/CL < 1 thì CA < CL, do đó NWC = CA − CL < 0."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q024",
+    "chapter": 3,
+    "topic": "Quick ratio",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Công thức quick ratio theo slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiền mặt chia doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "(Tài sản ngắn hạn − Hàng tồn kho) chia nợ ngắn hạn"
+      },
+      {
+        "id": "C",
+        "text": "Tổng tài sản chia tổng nợ"
+      },
+      {
+        "id": "D",
+        "text": "Hàng tồn kho chia nợ dài hạn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Quick ratio",
+      "formula": "",
+      "solution": [
+        "Slide 18 định nghĩa QR = (CA − Inventory)/CL."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q025",
+    "chapter": 3,
+    "topic": "Quick ratio rationale",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao quick ratio loại hàng tồn kho khỏi tài sản ngắn hạn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hàng tồn kho luôn có giá trị bằng 0"
+      },
+      {
+        "id": "B",
+        "text": "Hàng tồn kho không được ghi nhận kế toán"
+      },
+      {
+        "id": "C",
+        "text": "Hàng tồn kho thường là tài sản ngắn hạn kém thanh khoản nhất"
+      },
+      {
+        "id": "D",
+        "text": "Hàng tồn kho là nợ phải trả"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Quick ratio rationale",
+      "formula": "",
+      "solution": [
+        "Slide 18 giải thích hàng tồn kho khó chuyển thành tiền và giá trị thị trường khó chắc chắn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q026",
+    "chapter": 3,
+    "topic": "Current vs quick ratio",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Doanh nghiệp dùng tiền mặt mua hàng tồn kho, giả sử các yếu tố khác không đổi. Tác động nào phù hợp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cả hai tỷ số đều không đổi"
+      },
+      {
+        "id": "B",
+        "text": "Cả hai tỷ số đều tăng"
+      },
+      {
+        "id": "C",
+        "text": "Current ratio giảm nhưng quick ratio không đổi"
+      },
+      {
+        "id": "D",
+        "text": "Current ratio không đổi nhưng quick ratio giảm"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Current vs quick ratio",
+      "formula": "",
+      "solution": [
+        "CA không đổi vì tiền chuyển thành inventory; QR loại inventory nên phần quick assets giảm."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q027",
+    "chapter": 3,
+    "topic": "Cash ratio",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Cash ratio được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tiền mặt chia nợ ngắn hạn"
+      },
+      {
+        "id": "B",
+        "text": "Tổng tài sản chia nợ dài hạn"
+      },
+      {
+        "id": "C",
+        "text": "Hàng tồn kho chia nợ ngắn hạn"
+      },
+      {
+        "id": "D",
+        "text": "EBIT chia chi phí lãi vay"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Cash ratio",
+      "formula": "",
+      "solution": [
+        "Slide 20: cash ratio = cash/CL."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q028",
+    "chapter": 3,
+    "topic": "Cash ratio use",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nhóm nào có thể đặc biệt quan tâm đến cash ratio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cổ đông chỉ quan tâm tăng trưởng dài hạn"
+      },
+      {
+        "id": "B",
+        "text": "Đối thủ cạnh tranh"
+      },
+      {
+        "id": "C",
+        "text": "Nhà cung cấp tín dụng ngắn hạn"
+      },
+      {
+        "id": "D",
+        "text": "Khách hàng mua lẻ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Cash ratio use",
+      "formula": "",
+      "solution": [
+        "Slide 20 nêu nhà cung cấp tín dụng ngắn hạn có thể quan tâm cash ratio."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q029",
+    "chapter": 3,
+    "topic": "Long-term solvency",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Các tỷ số thanh toán dài hạn chủ yếu đo lường điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ lệ chi phí marketing"
+      },
+      {
+        "id": "B",
+        "text": "Khả năng bán hàng tồn kho trong ngày"
+      },
+      {
+        "id": "C",
+        "text": "Mức cổ tức mỗi cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "Khả năng đáp ứng nghĩa vụ nợ dài hạn và mức độ đòn bẩy tài chính"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Long-term solvency",
+      "formula": "",
+      "solution": [
+        "Slide 21 mô tả mục đích của long-term solvency measures."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q030",
+    "chapter": 3,
+    "topic": "Total debt ratio",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Cách tính total debt ratio theo định nghĩa trên slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EBIT chia lãi vay"
+      },
+      {
+        "id": "B",
+        "text": "Nợ ngắn hạn chia hàng tồn kho"
+      },
+      {
+        "id": "C",
+        "text": "(Tổng tài sản − Tổng vốn cổ phần) chia tổng tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Tổng vốn cổ phần chia doanh thu"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Total debt ratio",
+      "formula": "",
+      "solution": [
+        "Slide 22 đưa công thức (Assets − Equity)/Assets."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q031",
+    "chapter": 3,
+    "topic": "Debt-equity ratio",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Debt-equity ratio được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lợi nhuận ròng chia vốn cổ phần"
+      },
+      {
+        "id": "B",
+        "text": "Tổng tài sản chia doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Tổng nợ chia tổng vốn cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "Tổng vốn cổ phần chia tổng nợ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Debt-equity ratio",
+      "formula": "",
+      "solution": [
+        "Slide 23 định nghĩa debt-equity ratio = total debt/total equity."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q032",
+    "chapter": 3,
+    "topic": "Equity multiplier",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Equity multiplier là tỷ số nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng nợ chia doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "EBITDA chia tổng tài sản"
+      },
+      {
+        "id": "C",
+        "text": "Tổng tài sản chia tổng vốn cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "Tổng vốn cổ phần chia tổng tài sản"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Equity multiplier",
+      "formula": "",
+      "solution": [
+        "Slide 23 định nghĩa equity multiplier = assets/equity."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q033",
+    "chapter": 3,
+    "topic": "TIE",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Times interest earned đo lường điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khả năng trả cổ tức bằng tiền"
+      },
+      {
+        "id": "B",
+        "text": "Tốc độ thu hồi khoản phải thu"
+      },
+      {
+        "id": "C",
+        "text": "Mức độ EBIT có thể đảm bảo chi trả chi phí lãi vay"
+      },
+      {
+        "id": "D",
+        "text": "Mức sinh lời trên tài sản"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "TIE",
+      "formula": "",
+      "solution": [
+        "Slide 24 mô tả TIE là khả năng đảm bảo chi trả lãi vay."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q034",
+    "chapter": 3,
+    "topic": "Cash coverage",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Cash coverage ratio trong slide dùng EBITDA so với đại lượng nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "Tổng tài sản"
+      },
+      {
+        "id": "C",
+        "text": "Cổ tức"
+      },
+      {
+        "id": "D",
+        "text": "Chi phí lãi vay"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Cash coverage",
+      "formula": "",
+      "solution": [
+        "Slide 25: cash coverage = EBITDA/interest."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        25
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q035",
+    "chapter": 3,
+    "topic": "Asset turnover",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Mục tiêu của nhóm asset management ratios là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đo thuế suất biên"
+      },
+      {
+        "id": "B",
+        "text": "Đo khả năng trả cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Đánh giá mức độ hiệu quả doanh nghiệp sử dụng tài sản để tạo doanh thu"
+      },
+      {
+        "id": "D",
+        "text": "Đo giá cổ phiếu so với EPS"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Asset turnover",
+      "formula": "",
+      "solution": [
+        "Slide 26 nói các tỷ số này mô tả doanh nghiệp sử dụng tài sản hiệu quả/thâm dụng thế nào để tạo doanh thu."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        26
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q036",
+    "chapter": 3,
+    "topic": "Inventory turnover",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Công thức inventory turnover là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh thu chia hàng tồn kho cuối kỳ"
+      },
+      {
+        "id": "B",
+        "text": "Giá vốn hàng bán chia hàng tồn kho bình quân"
+      },
+      {
+        "id": "C",
+        "text": "Hàng tồn kho bình quân chia giá vốn"
+      },
+      {
+        "id": "D",
+        "text": "Lợi nhuận ròng chia hàng tồn kho"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Inventory turnover",
+      "formula": "",
+      "solution": [
+        "Slide 28 đưa công thức COGS/average inventory."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q037",
+    "chapter": 3,
+    "topic": "Days sales in inventory",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Days sales in inventory được tính bằng cách nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "365 nhân hàng tồn kho"
+      },
+      {
+        "id": "B",
+        "text": "Doanh thu chia 365"
+      },
+      {
+        "id": "C",
+        "text": "Inventory turnover chia 365"
+      },
+      {
+        "id": "D",
+        "text": "365 ngày chia inventory turnover"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Days sales in inventory",
+      "formula": "",
+      "solution": [
+        "Slide 28: days sales in inventory = 365/inventory turnover."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q038",
+    "chapter": 3,
+    "topic": "Receivables turnover",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Receivables turnover được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khoản phải thu bình quân chia doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "Doanh thu chia khoản phải thu bình quân"
+      },
+      {
+        "id": "C",
+        "text": "Giá vốn chia khoản phải trả"
+      },
+      {
+        "id": "D",
+        "text": "Lợi nhuận ròng chia tổng tài sản"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Receivables turnover",
+      "formula": "",
+      "solution": [
+        "Slide 29 nêu receivables turnover = sales/average receivables."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q039",
+    "chapter": 3,
+    "topic": "Days sales in receivables",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Số ngày thu khoản phải thu được tính bằng công thức nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh thu chia khoản phải thu"
+      },
+      {
+        "id": "B",
+        "text": "365 trừ receivables turnover"
+      },
+      {
+        "id": "C",
+        "text": "Receivables turnover chia 365"
+      },
+      {
+        "id": "D",
+        "text": "365 ngày chia receivables turnover"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Days sales in receivables",
+      "formula": "",
+      "solution": [
+        "Slide 29 đưa công thức 365/receivables turnover."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q040",
+    "chapter": 3,
+    "topic": "Payables turnover example",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ slide 30, giá vốn 1.344 và khoản phải trả 344 cho vòng quay phải trả xấp xỉ bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "94 lần"
+      },
+      {
+        "id": "B",
+        "text": "3,9 lần"
+      },
+      {
+        "id": "C",
+        "text": "0,26 lần"
+      },
+      {
+        "id": "D",
+        "text": "1.688 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Payables turnover example",
+      "formula": "",
+      "solution": [
+        "1.344/344 xấp xỉ 3,9 lần."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q041",
+    "chapter": 3,
+    "topic": "Total asset turnover",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Total asset turnover cho biết điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mỗi đồng tài sản bình quân tạo ra bao nhiêu đồng doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "Mỗi đồng doanh thu tạo ra bao nhiêu cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Mỗi đồng nợ tạo ra bao nhiêu tiền mặt"
+      },
+      {
+        "id": "D",
+        "text": "Mỗi cổ phần có bao nhiêu tài sản"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Total asset turnover",
+      "formula": "",
+      "solution": [
+        "Slide 31 diễn giải doanh thu trên mỗi đồng tổng tài sản bình quân."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        31
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q042",
+    "chapter": 3,
+    "topic": "Profit margin",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Profit margin được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EBIT chia vốn chủ sở hữu"
+      },
+      {
+        "id": "B",
+        "text": "Lợi nhuận ròng chia doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Doanh thu chia tổng tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Cổ tức chia giá cổ phiếu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Profit margin",
+      "formula": "",
+      "solution": [
+        "Slide 33: profit margin = NI/sales."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q043",
+    "chapter": 3,
+    "topic": "EBITDA margin",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "EBITDA margin được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh thu chia EBITDA"
+      },
+      {
+        "id": "B",
+        "text": "EBITDA chia tổng nợ"
+      },
+      {
+        "id": "C",
+        "text": "Lợi nhuận ròng chia tài sản"
+      },
+      {
+        "id": "D",
+        "text": "EBITDA chia doanh thu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "EBITDA margin",
+      "formula": "",
+      "solution": [
+        "Slide 33 trình bày EBITDA margin = EBITDA/sales."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q044",
+    "chapter": 3,
+    "topic": "ROA",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "ROA được tính bằng gì theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cổ tức chia tổng tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Lợi nhuận ròng chia doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Lợi nhuận ròng chia tổng tài sản bình quân"
+      },
+      {
+        "id": "D",
+        "text": "EBIT chia nợ ngắn hạn"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "ROA",
+      "formula": "",
+      "solution": [
+        "Slide 34 định nghĩa ROA = NI/average total assets."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q045",
+    "chapter": 3,
+    "topic": "ROE",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "ROE được tính bằng gì theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lợi nhuận ròng chia tổng tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Lợi nhuận ròng chia tổng vốn chủ sở hữu bình quân"
+      },
+      {
+        "id": "C",
+        "text": "Doanh thu chia tổng vốn chủ sở hữu"
+      },
+      {
+        "id": "D",
+        "text": "EBITDA chia nợ dài hạn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "ROE",
+      "formula": "",
+      "solution": [
+        "Slide 34 định nghĩa ROE = NI/average equity."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q046",
+    "chapter": 3,
+    "topic": "P/E",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "P/E ratio được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh thu chia lợi nhuận ròng"
+      },
+      {
+        "id": "B",
+        "text": "EPS chia giá mỗi cổ phần"
+      },
+      {
+        "id": "C",
+        "text": "Giá cổ phần chia giá trị sổ sách tổng tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Giá mỗi cổ phần chia EPS"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "P/E",
+      "formula": "",
+      "solution": [
+        "Slide 36: PE = price per share/EPS."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q047",
+    "chapter": 3,
+    "topic": "P/E interpretation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "P/E bằng 8 lần có nghĩa gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giá trị sổ sách gấp 8 lần thị giá"
+      },
+      {
+        "id": "B",
+        "text": "Doanh nghiệp có 8 đồng tiền mặt cho mỗi đồng nợ"
+      },
+      {
+        "id": "C",
+        "text": "Nhà đầu tư đang trả 8 đồng giá cổ phiếu cho mỗi 1 đồng thu nhập hiện hành trên cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "EPS bằng 8% giá cổ phiếu"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "P/E interpretation",
+      "formula": "",
+      "solution": [
+        "Slide 36 diễn giải cổ phần được giao dịch ở mức gấp 8 lần thu nhập."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        36
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q048",
+    "chapter": 3,
+    "topic": "Market-to-book",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Market-to-book ratio so sánh hai đại lượng nào trên mỗi cổ phần?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giá trị thị trường và giá trị sổ sách"
+      },
+      {
+        "id": "B",
+        "text": "Nợ ngắn hạn và tài sản ngắn hạn"
+      },
+      {
+        "id": "C",
+        "text": "EBIT và EBITDA"
+      },
+      {
+        "id": "D",
+        "text": "Doanh thu và lợi nhuận"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Market-to-book",
+      "formula": "",
+      "solution": [
+        "Slide 37 định nghĩa market-to-book là market value per share/book value per share."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q049",
+    "chapter": 3,
+    "topic": "Market-to-book below one",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Market-to-book nhỏ hơn 1 có thể hàm ý điều gì theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh nghiệp không có tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Cổ phiếu chắc chắn bị định giá thấp"
+      },
+      {
+        "id": "C",
+        "text": "Doanh nghiệp có thể chưa thành công trong việc tạo giá trị cho cổ đông"
+      },
+      {
+        "id": "D",
+        "text": "Doanh nghiệp chắc chắn không có nợ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Market-to-book below one",
+      "formula": "",
+      "solution": [
+        "Slide 37 nói giá trị dưới 1 có thể hàm ý doanh nghiệp không thành công trong tạo giá trị cổ đông."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q050",
+    "chapter": 3,
+    "topic": "Market capitalization",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Vốn hóa thị trường được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh thu chia số cổ phần"
+      },
+      {
+        "id": "B",
+        "text": "EPS nhân tổng tài sản"
+      },
+      {
+        "id": "C",
+        "text": "Nợ dài hạn cộng hàng tồn kho"
+      },
+      {
+        "id": "D",
+        "text": "Giá một cổ phần nhân số cổ phần đang lưu hành"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Market capitalization",
+      "formula": "",
+      "solution": [
+        "Slide 38: market capitalization = price per share × shares outstanding."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q051",
+    "chapter": 3,
+    "topic": "Enterprise value",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo công thức slide, enterprise value được xác định bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng tài sản trừ hàng tồn kho"
+      },
+      {
+        "id": "B",
+        "text": "Vốn hóa thị trường trừ nợ cộng tiền mặt"
+      },
+      {
+        "id": "C",
+        "text": "Doanh thu cộng tiền mặt"
+      },
+      {
+        "id": "D",
+        "text": "Vốn hóa thị trường cộng nợ chịu lãi trừ tiền mặt"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Enterprise value",
+      "formula": "",
+      "solution": [
+        "Slide 38: EV = market cap + interest-bearing debt − cash."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        38
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q052",
+    "chapter": 3,
+    "topic": "EV/EBITDA",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Vì sao EV/EBITDA hữu ích khi so sánh doanh nghiệp có cấu trúc vốn khác nhau?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì EV không liên quan đến giá trị doanh nghiệp"
+      },
+      {
+        "id": "B",
+        "text": "EV/EBITDA giảm ảnh hưởng của khác biệt về chi phí lãi vay và cho phép so sánh hoạt động tương đối"
+      },
+      {
+        "id": "C",
+        "text": "Vì EBITDA luôn bằng dòng tiền tự do"
+      },
+      {
+        "id": "D",
+        "text": "Vì chỉ tiêu này loại bỏ mọi khác biệt kinh doanh"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "EV/EBITDA",
+      "formula": "",
+      "solution": [
+        "Slide 39 nêu bội số này hữu ích khi doanh nghiệp khác cấu trúc vốn, lãi vay, thuế hoặc capex."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        39
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q053",
+    "chapter": 3,
+    "topic": "DuPont",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đồng nhất thức DuPont ba nhân tố phân rã ROE thành những thành phần nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "EPS × P/E × Market-to-book"
+      },
+      {
+        "id": "B",
+        "text": "EBIT × Thuế suất × Cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Current ratio × Quick ratio × Cash ratio"
+      },
+      {
+        "id": "D",
+        "text": "Biên lợi nhuận × Vòng quay tổng tài sản × Bội số vốn cổ phần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "DuPont",
+      "formula": "",
+      "solution": [
+        "Slide 40 trình bày ROE = profit margin × total asset turnover × equity multiplier."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        40
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q054",
+    "chapter": 3,
+    "topic": "DuPont leverage",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong đồng nhất thức DuPont, equity multiplier đại diện cho yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tốc độ thu khoản phải thu"
+      },
+      {
+        "id": "B",
+        "text": "Đòn bẩy tài chính"
+      },
+      {
+        "id": "C",
+        "text": "Hiệu quả quản lý hàng tồn kho"
+      },
+      {
+        "id": "D",
+        "text": "Biên lợi nhuận hoạt động"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "DuPont leverage",
+      "formula": "",
+      "solution": [
+        "Slide 41 liên hệ equity multiplier với financial leverage."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q055",
+    "chapter": 3,
+    "topic": "DuPont analysis",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nếu ROE thấp, DuPont giúp nhà phân tích làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Xác định liệu vấn đề nằm ở biên lợi nhuận, hiệu quả sử dụng tài sản hay đòn bẩy"
+      },
+      {
+        "id": "B",
+        "text": "Bỏ qua báo cáo thu nhập"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ xem giá cổ phiếu"
+      },
+      {
+        "id": "D",
+        "text": "Kết luận ngay doanh nghiệp phá sản"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "DuPont analysis",
+      "formula": "",
+      "solution": [
+        "DuPont tách ROE thành các thành phần để tìm nguyên nhân."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q056",
+    "chapter": 3,
+    "topic": "DuPont five factors",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Mô hình DuPont năm nhân tố bổ sung các yếu tố nào khi phân rã ROE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gánh nặng thuế, gánh nặng lãi suất và biên EBIT"
+      },
+      {
+        "id": "B",
+        "text": "Vòng quay tồn kho, vòng quay phải thu và phải trả"
+      },
+      {
+        "id": "C",
+        "text": "EPS, P/E và market-to-book"
+      },
+      {
+        "id": "D",
+        "text": "Current ratio, quick ratio và cash ratio"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "DuPont five factors",
+      "formula": "",
+      "solution": [
+        "Slide 42 trình bày thêm tax burden, interest burden và EBIT margin."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        42
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q057",
+    "chapter": 3,
+    "topic": "Pro forma",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Báo cáo tài chính dự phóng (pro forma) thể hiện điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ số liệu thuế đã nộp"
+      },
+      {
+        "id": "B",
+        "text": "Giá thị trường hiện tại của cổ phiếu"
+      },
+      {
+        "id": "C",
+        "text": "Tình trạng tài chính dự kiến của doanh nghiệp trong tương lai"
+      },
+      {
+        "id": "D",
+        "text": "Tình trạng tài chính đã kiểm toán của quá khứ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Pro forma",
+      "formula": "",
+      "solution": [
+        "Slide 43 định nghĩa pro forma statements là bản tóm lược tình trạng tài chính dự kiến."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        43
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q058",
+    "chapter": 3,
+    "topic": "Simple planning model",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Giả định chính của mô hình lập kế hoạch tài chính đơn giản trong slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ nợ dài hạn thay đổi theo doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "Lợi nhuận luôn tăng nhanh gấp đôi doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Tất cả các hạng mục tăng cùng tỷ lệ với tăng trưởng doanh thu"
+      },
+      {
+        "id": "D",
+        "text": "Mọi khoản mục giữ nguyên tuyệt đối"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Simple planning model",
+      "formula": "",
+      "solution": [
+        "Slide 44 nêu giả định đơn giản mọi hạng mục tăng cùng tỷ lệ với sales growth."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q059",
+    "chapter": 3,
+    "topic": "Simple model limitation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao giả định mọi khoản mục cùng tăng tỷ lệ với doanh thu có thể không thực tế?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì tất cả khoản mục đều là tiền mặt"
+      },
+      {
+        "id": "B",
+        "text": "Vì doanh thu không thể tăng"
+      },
+      {
+        "id": "C",
+        "text": "Một số khoản mục như nợ vay dài hạn không nhất thiết biến động trực tiếp theo doanh thu"
+      },
+      {
+        "id": "D",
+        "text": "Vì bảng cân đối không có nợ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Simple model limitation",
+      "formula": "",
+      "solution": [
+        "Slide 48 chỉ ra có khoản mục không thay đổi trực tiếp theo doanh số, ví dụ nợ vay dài hạn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        48
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q060",
+    "chapter": 3,
+    "topic": "Percentage of sales",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Phương pháp percentage of sales chia các khoản mục thành nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhóm tiền mặt và nhóm cổ tức"
+      },
+      {
+        "id": "B",
+        "text": "Nhóm tài sản và nhóm nhân viên"
+      },
+      {
+        "id": "C",
+        "text": "Nhóm thay đổi trực tiếp theo doanh thu và nhóm không thay đổi trực tiếp theo doanh thu"
+      },
+      {
+        "id": "D",
+        "text": "Nhóm ngắn hạn và nhóm dài hạn בלבד"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Percentage of sales",
+      "formula": "",
+      "solution": [
+        "Slide 48 mô tả phân loại khoản mục theo quan hệ trực tiếp với doanh thu."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        48
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q061",
+    "chapter": 3,
+    "topic": "Dividend payout",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Dividend payout ratio được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lợi nhuận giữ lại chia cổ tức"
+      },
+      {
+        "id": "B",
+        "text": "Cổ tức chia lợi nhuận ròng"
+      },
+      {
+        "id": "C",
+        "text": "Doanh thu chia tổng tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Lợi nhuận ròng chia doanh thu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Dividend payout",
+      "formula": "",
+      "solution": [
+        "Slide 50: payout ratio = dividends/net income."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        50
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q062",
+    "chapter": 3,
+    "topic": "Retention ratio",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Retention ratio có quan hệ thế nào với dividend payout ratio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bằng dividend payout ratio cộng 1"
+      },
+      {
+        "id": "B",
+        "text": "Bằng tỷ lệ nợ trên vốn chủ"
+      },
+      {
+        "id": "C",
+        "text": "Luôn bằng 0"
+      },
+      {
+        "id": "D",
+        "text": "Bằng 1 trừ dividend payout ratio"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Retention ratio",
+      "formula": "",
+      "solution": [
+        "Slide 50 ghi retention ratio = 1 − payout ratio."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        50
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q063",
+    "chapter": 3,
+    "topic": "Capital intensity",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Capital intensity ratio được tính bằng gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng tài sản chia doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "Nợ chia doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Lợi nhuận ròng chia tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Doanh thu chia tổng tài sản"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Capital intensity",
+      "formula": "",
+      "solution": [
+        "Slide 52: capital intensity = assets/sales."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        52
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q064",
+    "chapter": 3,
+    "topic": "Capital intensity interpretation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Capital intensity ratio càng cao thường cho biết điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh nghiệp không cần đầu tư tài sản"
+      },
+      {
+        "id": "B",
+        "text": "Doanh nghiệp có biên lợi nhuận cao hơn chắc chắn"
+      },
+      {
+        "id": "C",
+        "text": "Doanh nghiệp có tỷ lệ chi trả cổ tức cao"
+      },
+      {
+        "id": "D",
+        "text": "Doanh nghiệp cần nhiều tài sản hơn để tạo ra một đồng doanh thu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Capital intensity interpretation",
+      "formula": "",
+      "solution": [
+        "Slide 52 nói tỷ số càng cao thì mức độ thâm dụng vốn càng cao."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        52
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q065",
+    "chapter": 3,
+    "topic": "EFN",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "External financing needed (EFN) là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tổng doanh thu dự phóng"
+      },
+      {
+        "id": "B",
+        "text": "Phần nhu cầu tài trợ còn thiếu sau khi tính các nguồn tài trợ nội bộ và nguồn đã dự phóng"
+      },
+      {
+        "id": "C",
+        "text": "Tổng lợi nhuận ròng"
+      },
+      {
+        "id": "D",
+        "text": "Tổng cổ tức đã chi trả"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "EFN",
+      "formula": "",
+      "solution": [
+        "Slide 55 tính EFN bằng chênh lệch tổng tài sản dự phóng và tổng nợ/vốn chủ dự phóng."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        55
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q066",
+    "chapter": 3,
+    "topic": "EFN sources",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ba nguồn có thể dùng để đáp ứng EFN được nêu trong slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng giá bán, giảm nhân viên và tăng tồn kho"
+      },
+      {
+        "id": "B",
+        "text": "Khấu hao, thuế hoãn lại và cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Bán hàng tồn kho, tăng phải thu và giảm tiền mặt"
+      },
+      {
+        "id": "D",
+        "text": "Vay ngắn hạn, vay dài hạn và phát hành cổ phiếu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "EFN sources",
+      "formula": "",
+      "solution": [
+        "Slide 56 liệt kê ba nguồn tài trợ bên ngoài."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        56
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q067",
+    "chapter": 3,
+    "topic": "Growth and EFN",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nếu các yếu tố khác không đổi, tốc độ tăng trưởng doanh thu hoặc tài sản càng cao thì EFN thường thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Càng cao"
+      },
+      {
+        "id": "B",
+        "text": "Càng thấp"
+      },
+      {
+        "id": "C",
+        "text": "Luôn bằng 0"
+      },
+      {
+        "id": "D",
+        "text": "Không có quan hệ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Growth and EFN",
+      "formula": "",
+      "solution": [
+        "Slide 58 nêu tăng trưởng doanh thu/tài sản cao hơn thường làm nhu cầu tài trợ bên ngoài cao hơn."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        58
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q068",
+    "chapter": 3,
+    "topic": "Internal growth rate",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Tỷ lệ tăng trưởng nội tại được định nghĩa thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tốc độ tăng trưởng tối đa không cần sử dụng bất kỳ nguồn tài trợ bên ngoài nào"
+      },
+      {
+        "id": "B",
+        "text": "Tốc độ tăng trưởng khi nợ/vốn chủ tăng vô hạn"
+      },
+      {
+        "id": "C",
+        "text": "Tốc độ tăng trưởng tối đa khi phát hành cổ phiếu mới liên tục"
+      },
+      {
+        "id": "D",
+        "text": "Tốc độ tăng doanh thu tối thiểu để hòa vốn"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Internal growth rate",
+      "formula": "",
+      "solution": [
+        "Slide 59 định nghĩa internal growth rate."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        59
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q069",
+    "chapter": 3,
+    "topic": "Sustainable growth rate",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Tỷ lệ tăng trưởng ổn định được định nghĩa thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tốc độ tăng trưởng không giới hạn vay nợ"
+      },
+      {
+        "id": "B",
+        "text": "Tốc độ tăng trưởng của tổng tài sản bằng 0"
+      },
+      {
+        "id": "C",
+        "text": "Tốc độ tăng trưởng khi không dùng cả vốn nội bộ"
+      },
+      {
+        "id": "D",
+        "text": "Tốc độ tăng trưởng tối đa không cần phát hành thêm vốn cổ phần bên ngoài khi duy trì tỷ số nợ/vốn chủ không đổi"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Sustainable growth rate",
+      "formula": "",
+      "solution": [
+        "Slide 62 định nghĩa sustainable growth rate với debt-equity không đổi và không phát hành equity mới."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        62
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q070",
+    "chapter": 3,
+    "topic": "Growth rate drivers",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide, giảm tỷ lệ chi trả cổ tức tác động thế nào đến sustainable growth rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Làm giảm lợi nhuận giữ lại"
+      },
+      {
+        "id": "B",
+        "text": "Làm tỷ lệ nợ tự động bằng 0"
+      },
+      {
+        "id": "C",
+        "text": "Làm tăng tỷ lệ lợi nhuận giữ lại và có thể tăng sustainable growth rate"
+      },
+      {
+        "id": "D",
+        "text": "Không ảnh hưởng đến vốn nội bộ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Growth rate drivers",
+      "formula": "",
+      "solution": [
+        "Slide 64: giảm payout tăng retention, tạo thêm vốn cổ phần nội bộ."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        64
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q071",
+    "chapter": 3,
+    "topic": "Growth rate drivers",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Theo DuPont, tăng vòng quay tổng tài sản có thể hỗ trợ tăng trưởng ổn định bằng cách nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Làm tăng nhu cầu tài sản nhanh hơn doanh thu"
+      },
+      {
+        "id": "B",
+        "text": "Bắt buộc tăng cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Tạo thêm doanh thu trên mỗi đồng tài sản, giảm nhu cầu đầu tư tài sản mới"
+      },
+      {
+        "id": "D",
+        "text": "Làm giảm doanh thu trên mỗi đồng tài sản"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Growth rate drivers",
+      "formula": "",
+      "solution": [
+        "Slide 65 giải thích asset turnover cao hơn giúp giảm nhu cầu mua thêm tài sản khi doanh thu tăng."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        65
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q072",
+    "chapter": 3,
+    "topic": "Common-size income statement",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Chi phí là 240, doanh thu 1200 triệu. Chi phí chiếm bao nhiêu % doanh thu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "80.0%"
+      },
+      {
+        "id": "B",
+        "text": "0.20%"
+      },
+      {
+        "id": "C",
+        "text": "500.0%"
+      },
+      {
+        "id": "D",
+        "text": "20.0%"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Common-size income statement",
+      "formula": "Khoản mục / Doanh thu × 100",
+      "solution": [
+        "240/1200 × 100 = 20.0%."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q073",
+    "chapter": 3,
+    "topic": "Common-size income statement",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Chi phí là 180, doanh thu 900 triệu. Chi phí chiếm bao nhiêu % doanh thu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.20%"
+      },
+      {
+        "id": "B",
+        "text": "80.0%"
+      },
+      {
+        "id": "C",
+        "text": "500.0%"
+      },
+      {
+        "id": "D",
+        "text": "20.0%"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Common-size income statement",
+      "formula": "Khoản mục / Doanh thu × 100",
+      "solution": [
+        "180/900 × 100 = 20.0%."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q074",
+    "chapter": 3,
+    "topic": "Common-size income statement",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Chi phí là 315, doanh thu 1500 triệu. Chi phí chiếm bao nhiêu % doanh thu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "21.0%"
+      },
+      {
+        "id": "B",
+        "text": "79.0%"
+      },
+      {
+        "id": "C",
+        "text": "0.21%"
+      },
+      {
+        "id": "D",
+        "text": "476.2%"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Common-size income statement",
+      "formula": "Khoản mục / Doanh thu × 100",
+      "solution": [
+        "315/1500 × 100 = 21.0%."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q075",
+    "chapter": 3,
+    "topic": "Current ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 900, CL = 600. Current ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.50 lần"
+      },
+      {
+        "id": "B",
+        "text": "0.67 lần"
+      },
+      {
+        "id": "C",
+        "text": "300 lần"
+      },
+      {
+        "id": "D",
+        "text": "1500 lần"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Current ratio",
+      "formula": "CR = CA / CL",
+      "solution": [
+        "CR = CA/CL = 900/600 = 1.50."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q076",
+    "chapter": 3,
+    "topic": "Current ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 720, CL = 480. Current ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "240 lần"
+      },
+      {
+        "id": "B",
+        "text": "1.50 lần"
+      },
+      {
+        "id": "C",
+        "text": "1200 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.67 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Current ratio",
+      "formula": "CR = CA / CL",
+      "solution": [
+        "CR = CA/CL = 720/480 = 1.50."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q077",
+    "chapter": 3,
+    "topic": "Current ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 1100, CL = 550. Current ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.50 lần"
+      },
+      {
+        "id": "B",
+        "text": "550 lần"
+      },
+      {
+        "id": "C",
+        "text": "1650 lần"
+      },
+      {
+        "id": "D",
+        "text": "2.00 lần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Current ratio",
+      "formula": "CR = CA / CL",
+      "solution": [
+        "CR = CA/CL = 1100/550 = 2.00."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q078",
+    "chapter": 3,
+    "topic": "Current ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 840, CL = 600. Current ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1440 lần"
+      },
+      {
+        "id": "B",
+        "text": "1.40 lần"
+      },
+      {
+        "id": "C",
+        "text": "240 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.71 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Current ratio",
+      "formula": "CR = CA / CL",
+      "solution": [
+        "CR = CA/CL = 840/600 = 1.40."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q079",
+    "chapter": 3,
+    "topic": "Quick ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 900, tồn kho = 300, CL = 600. Quick ratio là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.50 lần"
+      },
+      {
+        "id": "B",
+        "text": "1.50 lần"
+      },
+      {
+        "id": "C",
+        "text": "1.00 lần"
+      },
+      {
+        "id": "D",
+        "text": "2.00 lần"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Quick ratio",
+      "formula": "QR = (CA − Inventory) / CL",
+      "solution": [
+        "QR = (CA − Inventory)/CL = (900 − 300)/600 = 1.00."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q080",
+    "chapter": 3,
+    "topic": "Quick ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 720, tồn kho = 180, CL = 480. Quick ratio là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.50 lần"
+      },
+      {
+        "id": "B",
+        "text": "0.38 lần"
+      },
+      {
+        "id": "C",
+        "text": "1.88 lần"
+      },
+      {
+        "id": "D",
+        "text": "1.12 lần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Quick ratio",
+      "formula": "QR = (CA − Inventory) / CL",
+      "solution": [
+        "QR = (CA − Inventory)/CL = (720 − 180)/480 = 1.12."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q081",
+    "chapter": 3,
+    "topic": "Quick ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 1100, tồn kho = 500, CL = 550. Quick ratio là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.00 lần"
+      },
+      {
+        "id": "B",
+        "text": "1.09 lần"
+      },
+      {
+        "id": "C",
+        "text": "2.91 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.91 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Quick ratio",
+      "formula": "QR = (CA − Inventory) / CL",
+      "solution": [
+        "QR = (CA − Inventory)/CL = (1100 − 500)/550 = 1.09."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q082",
+    "chapter": 3,
+    "topic": "Quick ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "CA = 840, tồn kho = 240, CL = 600. Quick ratio là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.40 lần"
+      },
+      {
+        "id": "B",
+        "text": "1.80 lần"
+      },
+      {
+        "id": "C",
+        "text": "0.40 lần"
+      },
+      {
+        "id": "D",
+        "text": "1.00 lần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Quick ratio",
+      "formula": "QR = (CA − Inventory) / CL",
+      "solution": [
+        "QR = (CA − Inventory)/CL = (840 − 240)/600 = 1.00."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        18
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q083",
+    "chapter": 3,
+    "topic": "Cash ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tiền mặt 150, CL 600 triệu. Cash ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "750 lần"
+      },
+      {
+        "id": "B",
+        "text": "0.25 lần"
+      },
+      {
+        "id": "C",
+        "text": "4.00 lần"
+      },
+      {
+        "id": "D",
+        "text": "25.0%"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cash ratio",
+      "formula": "Cash / CL",
+      "solution": [
+        "Cash ratio = 150/600 = 0.25."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q084",
+    "chapter": 3,
+    "topic": "Cash ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tiền mặt 240, CL 800 triệu. Cash ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30.0%"
+      },
+      {
+        "id": "B",
+        "text": "1040 lần"
+      },
+      {
+        "id": "C",
+        "text": "3.33 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.30 lần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Cash ratio",
+      "formula": "Cash / CL",
+      "solution": [
+        "Cash ratio = 240/800 = 0.30."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q085",
+    "chapter": 3,
+    "topic": "Cash ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tiền mặt 90, CL 450 triệu. Cash ratio bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.20 lần"
+      },
+      {
+        "id": "B",
+        "text": "540 lần"
+      },
+      {
+        "id": "C",
+        "text": "20.0%"
+      },
+      {
+        "id": "D",
+        "text": "5.00 lần"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Cash ratio",
+      "formula": "Cash / CL",
+      "solution": [
+        "Cash ratio = 90/450 = 0.20."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q086",
+    "chapter": 3,
+    "topic": "Total debt ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng tài sản 2000, vốn cổ phần 1400 triệu. Total debt ratio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.30"
+      },
+      {
+        "id": "B",
+        "text": "0.43"
+      },
+      {
+        "id": "C",
+        "text": "0.70"
+      },
+      {
+        "id": "D",
+        "text": "1.43"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Total debt ratio",
+      "formula": "(Assets − Equity) / Assets",
+      "solution": [
+        "(Assets − Equity)/Assets = (2000 − 1400)/2000 = 0.30."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q087",
+    "chapter": 3,
+    "topic": "Total debt ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng tài sản 3500, vốn cổ phần 2450 triệu. Total debt ratio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.43"
+      },
+      {
+        "id": "B",
+        "text": "0.43"
+      },
+      {
+        "id": "C",
+        "text": "0.70"
+      },
+      {
+        "id": "D",
+        "text": "0.30"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Total debt ratio",
+      "formula": "(Assets − Equity) / Assets",
+      "solution": [
+        "(Assets − Equity)/Assets = (3500 − 2450)/3500 = 0.30."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q088",
+    "chapter": 3,
+    "topic": "Total debt ratio",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Tổng tài sản 1800, vốn cổ phần 1080 triệu. Total debt ratio?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.40"
+      },
+      {
+        "id": "B",
+        "text": "1.67"
+      },
+      {
+        "id": "C",
+        "text": "0.60"
+      },
+      {
+        "id": "D",
+        "text": "0.67"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Total debt ratio",
+      "formula": "(Assets − Equity) / Assets",
+      "solution": [
+        "(Assets − Equity)/Assets = (1800 − 1080)/1800 = 0.40."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q089",
+    "chapter": 3,
+    "topic": "Times interest earned",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "EBIT 800, lãi vay 160. TIE bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "960 lần"
+      },
+      {
+        "id": "B",
+        "text": "5.0 lần"
+      },
+      {
+        "id": "C",
+        "text": "640 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.2 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Times interest earned",
+      "formula": "EBIT / Interest",
+      "solution": [
+        "TIE = EBIT/Interest = 800/160 = 5.0."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q090",
+    "chapter": 3,
+    "topic": "Times interest earned",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "EBIT 540, lãi vay 90. TIE bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "450 lần"
+      },
+      {
+        "id": "B",
+        "text": "6.0 lần"
+      },
+      {
+        "id": "C",
+        "text": "630 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.2 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Times interest earned",
+      "formula": "EBIT / Interest",
+      "solution": [
+        "TIE = EBIT/Interest = 540/90 = 6.0."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q091",
+    "chapter": 3,
+    "topic": "Times interest earned",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "EBIT 720, lãi vay 120. TIE bằng bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.2 lần"
+      },
+      {
+        "id": "B",
+        "text": "6.0 lần"
+      },
+      {
+        "id": "C",
+        "text": "600 lần"
+      },
+      {
+        "id": "D",
+        "text": "840 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Times interest earned",
+      "formula": "EBIT / Interest",
+      "solution": [
+        "TIE = EBIT/Interest = 720/120 = 6.0."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q092",
+    "chapter": 3,
+    "topic": "Inventory turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "COGS 1200, tồn kho bình quân 200. Vòng quay tồn kho?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1400 lần"
+      },
+      {
+        "id": "B",
+        "text": "60.8 ngày"
+      },
+      {
+        "id": "C",
+        "text": "0.17 lần"
+      },
+      {
+        "id": "D",
+        "text": "6.0 lần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Inventory turnover",
+      "formula": "COGS / Average Inventory",
+      "solution": [
+        "1200/200 = 6.0 lần."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q093",
+    "chapter": 3,
+    "topic": "Inventory turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "COGS 1500, tồn kho bình quân 300. Vòng quay tồn kho?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1800 lần"
+      },
+      {
+        "id": "B",
+        "text": "5.0 lần"
+      },
+      {
+        "id": "C",
+        "text": "0.20 lần"
+      },
+      {
+        "id": "D",
+        "text": "73.0 ngày"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Inventory turnover",
+      "formula": "COGS / Average Inventory",
+      "solution": [
+        "1500/300 = 5.0 lần."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q094",
+    "chapter": 3,
+    "topic": "Inventory turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "COGS 960, tồn kho bình quân 160. Vòng quay tồn kho?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6.0 lần"
+      },
+      {
+        "id": "B",
+        "text": "60.8 ngày"
+      },
+      {
+        "id": "C",
+        "text": "1120 lần"
+      },
+      {
+        "id": "D",
+        "text": "0.17 lần"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Inventory turnover",
+      "formula": "COGS / Average Inventory",
+      "solution": [
+        "960/160 = 6.0 lần."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q095",
+    "chapter": 3,
+    "topic": "Receivables turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Doanh thu 1800, mẫu số bình quân 300 triệu. Tỷ số vòng quay là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0.17 lần"
+      },
+      {
+        "id": "B",
+        "text": "6.00 lần"
+      },
+      {
+        "id": "C",
+        "text": "600%"
+      },
+      {
+        "id": "D",
+        "text": "1500 triệu"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Receivables turnover",
+      "formula": "Sales / Average Receivables",
+      "solution": [
+        "1800/300 = 6.00 lần."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q096",
+    "chapter": 3,
+    "topic": "Receivables turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Doanh thu 2400, mẫu số bình quân 400 triệu. Tỷ số vòng quay là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "600%"
+      },
+      {
+        "id": "B",
+        "text": "6.00 lần"
+      },
+      {
+        "id": "C",
+        "text": "2000 triệu"
+      },
+      {
+        "id": "D",
+        "text": "0.17 lần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Receivables turnover",
+      "formula": "Sales / Average Receivables",
+      "solution": [
+        "2400/400 = 6.00 lần."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q097",
+    "chapter": 3,
+    "topic": "Total asset turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Doanh thu 2400, mẫu số bình quân 1200 triệu. Tỷ số vòng quay là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1200 triệu"
+      },
+      {
+        "id": "B",
+        "text": "0.50 lần"
+      },
+      {
+        "id": "C",
+        "text": "200%"
+      },
+      {
+        "id": "D",
+        "text": "2.00 lần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Total asset turnover",
+      "formula": "Sales / Average Assets",
+      "solution": [
+        "2400/1200 = 2.00 lần."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        31
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q098",
+    "chapter": 3,
+    "topic": "Total asset turnover",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Doanh thu 3000, mẫu số bình quân 2000 triệu. Tỷ số vòng quay là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.50 lần"
+      },
+      {
+        "id": "B",
+        "text": "1000 triệu"
+      },
+      {
+        "id": "C",
+        "text": "150%"
+      },
+      {
+        "id": "D",
+        "text": "0.67 lần"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Total asset turnover",
+      "formula": "Sales / Average Assets",
+      "solution": [
+        "3000/2000 = 1.50 lần."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        31
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q099",
+    "chapter": 3,
+    "topic": "Profit margin",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Thu nhập ròng 180, mẫu số 1200 triệu. Profit margin là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15.0%"
+      },
+      {
+        "id": "B",
+        "text": "85.0%"
+      },
+      {
+        "id": "C",
+        "text": "6.7%"
+      },
+      {
+        "id": "D",
+        "text": "1.5%"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Profit margin",
+      "formula": "Net income / relevant denominator × 100",
+      "solution": [
+        "180/1200 × 100 = 15.0%."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH03_Q100",
+    "chapter": 3,
+    "topic": "Profit margin",
+    "difficulty": "MEDIUM",
+    "type": "CALCULATION",
+    "question": "Thu nhập ròng 96, mẫu số 800 triệu. Profit margin là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.2%"
+      },
+      {
+        "id": "B",
+        "text": "88.0%"
+      },
+      {
+        "id": "C",
+        "text": "8.3%"
+      },
+      {
+        "id": "D",
+        "text": "12.0%"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Profit margin",
+      "formula": "Net income / relevant denominator × 100",
+      "solution": [
+        "96/800 × 100 = 12.0%."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 3,
+      "pages": [
+        33
+      ]
+    }
+  }
+]
