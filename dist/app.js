@@ -1644,7 +1644,8 @@
     const chNum = Math.max(1, Number($("#migChapterNum")?.value) || 1);
     const chTitle = ($("#migChapterTitle")?.value || "").trim() || "[T\xCAN CH\u01AF\u01A0NG]";
     const count = Math.max(5, Math.min(150, Number($("#migCount")?.value) || 50));
-    const startIdx = Math.max(1, Number($("#migStartIdx")?.value) || 1);
+    const existingInCh = targetMeta.id === app.activeSubjectId ? app.questions.filter((q) => q.ch === chNum).length : 0;
+    const startIdx = app.promptMode === "continue" && existingInCh > 0 ? existingInCh + 1 : 1;
     const endIdx = startIdx + count - 1;
     const typeMode = $("#migTypeMode")?.value || "concept";
     const chCode = padNum(chNum, 2);
@@ -2136,7 +2137,7 @@ M\u1EABu m\u1ED7i c\xE2u:
       }
       renderPromptPreview();
     });
-    ["migTargetSubject", "migChapterTitle", "migChapterNum", "migCount", "migStartIdx", "migTypeMode"].forEach(
+    ["migTargetSubject", "migChapterTitle", "migChapterNum", "migCount", "migTypeMode"].forEach(
       (id) => {
         const el = $(`#${id}`);
         if (!el) return;

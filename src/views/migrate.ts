@@ -135,7 +135,11 @@ function buildPromptText(): string {
   const chNum = Math.max(1, Number($<HTMLInputElement>('#migChapterNum')?.value) || 1);
   const chTitle = ($<HTMLInputElement>('#migChapterTitle')?.value || '').trim() || '[TÊN CHƯƠNG]';
   const count = Math.max(5, Math.min(150, Number($<HTMLInputElement>('#migCount')?.value) || 50));
-  const startIdx = Math.max(1, Number($<HTMLInputElement>('#migStartIdx')?.value) || 1);
+  const existingInCh =
+    targetMeta.id === app.activeSubjectId
+      ? app.questions.filter((q) => q.ch === chNum).length
+      : 0;
+  const startIdx = app.promptMode === 'continue' && existingInCh > 0 ? existingInCh + 1 : 1;
   const endIdx = startIdx + count - 1;
   const typeMode = $<HTMLSelectElement>('#migTypeMode')?.value || 'concept';
 
@@ -742,7 +746,7 @@ export function bindMigrateEvents(deps: MigrateDeps): void {
     renderPromptPreview();
   });
 
-  ['migTargetSubject', 'migChapterTitle', 'migChapterNum', 'migCount', 'migStartIdx', 'migTypeMode'].forEach(
+  ['migTargetSubject', 'migChapterTitle', 'migChapterNum', 'migCount', 'migTypeMode'].forEach(
     (id) => {
       const el = $(`#${id}`);
       if (!el) return;
