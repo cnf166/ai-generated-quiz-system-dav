@@ -26,8 +26,14 @@ Web cần Python để chạy `start.bat` hoặc `start.sh`. Máy đã có sẵn
 
 ## Cách mở
 
-- Windows: bấm đúp file `start.bat`. Trình duyệt sẽ tự mở trang web.
-- macOS hoặc Linux: mở Terminal tại thư mục dự án rồi gõ `./start.sh`.
+- **Windows:** bấm chuột phải vào file `start.bat`, chọn **Run as administrator** (Chạy với quyền quản trị). Nếu hiện hộp thoại hỏi quyền thì bấm **Yes**. Trình duyệt sẽ tự mở trang web. (Máy nào không bị chặn quyền thì bấm đúp thẳng `start.bat` cũng được.)
+
+  ![Hướng dẫn chạy start.bat bằng Run as administrator trên Windows](assets/window.jpeg)
+
+- **macOS hoặc Linux:** (sẽ có hướng dẫn trong video)
+  1. Mở ứng dụng **Terminal**.
+  2. Gõ `cd ` (có một dấu cách ở sau), rồi kéo thả nguyên thư mục dự án vào cửa sổ Terminal để tự điền đường dẫn, sau đó bấm **Enter**.
+  3. Gõ `./start.sh` và bấm **Enter** để chạy. (Nếu lần đầu báo lỗi không có quyền chạy, gõ `chmod +x start.sh` rồi chạy lại `./start.sh`.)
 
 Nhớ mở bằng `start.bat` hoặc `start.sh` để web lưu được môn mới và câu hỏi trực tiếp vào thư mục `data/`.
 
