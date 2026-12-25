@@ -1,0 +1,4102 @@
+[
+  {
+    "id": "CH01_Q001",
+    "chapter": 1,
+    "topic": "Phạm vi tài chính doanh nghiệp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo nội dung bài giảng, tiêu chí nào khiến một quyết định thuộc phạm vi tài chính doanh nghiệp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyết định đó chỉ do giám đốc tài chính đưa ra"
+      },
+      {
+        "id": "B",
+        "text": "Quyết định đó phải liên quan đến phát hành cổ phiếu"
+      },
+      {
+        "id": "C",
+        "text": "Quyết định đó chỉ được ghi nhận trong báo cáo thuế"
+      },
+      {
+        "id": "D",
+        "text": "Quyết định đó có liên quan đến việc sử dụng tiền hoặc tạo ra tác động tài chính"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Phạm vi tài chính doanh nghiệp",
+      "formula": "",
+      "solution": [
+        "Bài giảng định nghĩa rộng: bất kỳ quyết định nào liên quan đến sử dụng tiền đều có thể thuộc tài chính doanh nghiệp."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q002",
+    "chapter": 1,
+    "topic": "Phạm vi tài chính doanh nghiệp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Vì sao quyết định của bộ phận marketing vẫn có thể là vấn đề tài chính doanh nghiệp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì marketing có quyền phát hành cổ phiếu"
+      },
+      {
+        "id": "B",
+        "text": "Vì marketing thay thế chức năng kế toán"
+      },
+      {
+        "id": "C",
+        "text": "Vì mọi quyết định marketing đều làm tăng nợ dài hạn"
+      },
+      {
+        "id": "D",
+        "text": "Vì ngân sách marketing và hiệu quả chiến dịch ảnh hưởng đến dòng tiền, chi phí và giá trị doanh nghiệp"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Phạm vi tài chính doanh nghiệp",
+      "formula": "",
+      "solution": [
+        "Slide nêu marketing, kế toán và vận hành đều có thể tạo ra tác động tài chính; phạm vi tài chính không chỉ nằm trong phòng tài chính."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        3
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q003",
+    "chapter": 1,
+    "topic": "Mục tiêu tạo giá trị",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ Minh muốn lập doanh nghiệp sản xuất bóng quần vợt, mục tiêu căn bản của doanh nghiệp được nêu là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tối đa hóa số lao động"
+      },
+      {
+        "id": "B",
+        "text": "Tạo ra giá trị cho chủ sở hữu doanh nghiệp"
+      },
+      {
+        "id": "C",
+        "text": "Tối đa hóa số lượng máy móc"
+      },
+      {
+        "id": "D",
+        "text": "Tối đa hóa số lượng sản phẩm bất kể chi phí"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Mục tiêu tạo giá trị",
+      "formula": "",
+      "solution": [
+        "Slide 4 nêu rõ mục tiêu của doanh nghiệp là tạo ra giá trị cho chủ sở hữu."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        4
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q004",
+    "chapter": 1,
+    "topic": "Bảng cân đối kế toán",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trên bảng cân đối kế toán, tài sản của doanh nghiệp được trình bày ở phía nào trong sơ đồ bài giảng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không được trình bày trên bảng cân đối"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ ở phần thuyết minh"
+      },
+      {
+        "id": "C",
+        "text": "Phía tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Phía nguồn vốn"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Bảng cân đối kế toán",
+      "formula": "",
+      "solution": [
+        "Sơ đồ ở trang 5 phân biệt phía tài sản và phía nguồn vốn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        5
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q005",
+    "chapter": 1,
+    "topic": "Nguồn vốn",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, các dạng nguồn tài trợ doanh nghiệp huy động được được trình bày ở đâu trên bảng cân đối kế toán?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bên phải, thuộc phía nguồn vốn"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ trong báo cáo lưu chuyển tiền tệ"
+      },
+      {
+        "id": "C",
+        "text": "Ngoài báo cáo tài chính"
+      },
+      {
+        "id": "D",
+        "text": "Bên trái, cùng tài sản"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Nguồn vốn",
+      "formula": "",
+      "solution": [
+        "Slide 6 giải thích nguồn tài trợ được trình bày ở bên phải bảng cân đối kế toán."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q006",
+    "chapter": 1,
+    "topic": "Nợ ngắn hạn",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo cách phân loại trong bài giảng, khoản nợ nào được xem là nợ ngắn hạn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khoản phải trả trong vòng một năm"
+      },
+      {
+        "id": "B",
+        "text": "Khoản phải trả sau hơn một năm"
+      },
+      {
+        "id": "C",
+        "text": "Khoản vốn góp của cổ đông"
+      },
+      {
+        "id": "D",
+        "text": "Khoản không có ngày đáo hạn"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Nợ ngắn hạn",
+      "formula": "",
+      "solution": [
+        "Slide 6 định nghĩa nợ ngắn hạn là khoản phải trả trong vòng một năm."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q007",
+    "chapter": 1,
+    "topic": "Nợ dài hạn",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Một khoản vay có thời hạn hoàn trả vượt quá một năm thuộc nhóm nào theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nợ dài hạn"
+      },
+      {
+        "id": "B",
+        "text": "Tài sản ngắn hạn"
+      },
+      {
+        "id": "C",
+        "text": "Nợ ngắn hạn"
+      },
+      {
+        "id": "D",
+        "text": "Vốn cổ phần"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Nợ dài hạn",
+      "formula": "",
+      "solution": [
+        "Slide 6 phân biệt nợ ngắn hạn và nợ dài hạn theo mốc một năm."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q008",
+    "chapter": 1,
+    "topic": "Vốn cổ phần",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo bài giảng, vốn cổ phần của chủ sở hữu được xác định như thế nào từ bảng cân đối kế toán?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bằng tổng tài sản cộng tổng nợ"
+      },
+      {
+        "id": "B",
+        "text": "Bằng tổng tài sản trừ tổng nợ"
+      },
+      {
+        "id": "C",
+        "text": "Bằng nợ ngắn hạn trừ tài sản cố định"
+      },
+      {
+        "id": "D",
+        "text": "Bằng doanh thu trừ chi phí"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Vốn cổ phần",
+      "formula": "",
+      "solution": [
+        "Slide 6 nêu vốn cổ phần là phần chênh lệch giữa giá trị tổng tài sản và tổng nợ."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q009",
+    "chapter": 1,
+    "topic": "Ba quyết định tài chính",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Câu hỏi 'Doanh nghiệp nên đầu tư vào loại tài sản dài hạn nào?' tương ứng với quyết định nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyết định đầu tư"
+      },
+      {
+        "id": "B",
+        "text": "Quyết định phân phối cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Quyết định quản lý vốn lưu động"
+      },
+      {
+        "id": "D",
+        "text": "Quyết định tài trợ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Ba quyết định tài chính",
+      "formula": "",
+      "solution": [
+        "Slide 7 đặt câu hỏi lựa chọn tài sản dài hạn trong nhóm quyết định đầu tư."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q010",
+    "chapter": 1,
+    "topic": "Ba quyết định tài chính",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Câu hỏi 'Doanh nghiệp huy động tiền từ nguồn nào để tài trợ đầu tư?' thuộc quyết định nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyết định quản lý vốn lưu động"
+      },
+      {
+        "id": "B",
+        "text": "Quyết định tài trợ"
+      },
+      {
+        "id": "C",
+        "text": "Quyết định đầu tư"
+      },
+      {
+        "id": "D",
+        "text": "Quyết định định giá sản phẩm"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ba quyết định tài chính",
+      "formula": "",
+      "solution": [
+        "Đây là câu hỏi về cách huy động vốn, tương ứng với financing decision."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q011",
+    "chapter": 1,
+    "topic": "Ba quyết định tài chính",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Việc quản lý dòng tiền hoạt động trong ngắn hạn thuộc nhóm quyết định nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyết định phát hành cổ phiếu"
+      },
+      {
+        "id": "B",
+        "text": "Quyết định đầu tư tài sản dài hạn"
+      },
+      {
+        "id": "C",
+        "text": "Quyết định thâu tóm"
+      },
+      {
+        "id": "D",
+        "text": "Quản lý vốn lưu động"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Ba quyết định tài chính",
+      "formula": "",
+      "solution": [
+        "Câu hỏi thứ ba ở trang 7 tập trung vào quản lý dòng tiền hoạt động ngắn hạn."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        7
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q012",
+    "chapter": 1,
+    "topic": "Tài sản hiện hữu",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Assets in Place được hiểu là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giá trị kỳ vọng từ các dự án chưa thực hiện"
+      },
+      {
+        "id": "B",
+        "text": "Các khoản đầu tư hiện có đang tạo ra dòng tiền"
+      },
+      {
+        "id": "C",
+        "text": "Giá trị cổ tức dự kiến"
+      },
+      {
+        "id": "D",
+        "text": "Các khoản nợ phải trả trong tương lai"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tài sản hiện hữu",
+      "formula": "",
+      "solution": [
+        "Slide 8 mô tả tài sản hiện hữu là các khoản đầu tư hiện có, tạo ra dòng tiền ngay từ bây giờ."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q013",
+    "chapter": 1,
+    "topic": "Tài sản tăng trưởng",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Growth Assets phản ánh loại giá trị nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giá trị kỳ vọng được tạo ra từ các khoản đầu tư trong tương lai"
+      },
+      {
+        "id": "B",
+        "text": "Dòng tiền đã thu được từ tài sản hiện hữu"
+      },
+      {
+        "id": "C",
+        "text": "Vốn cổ phần đã phát hành trong quá khứ"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị các khoản nợ ngắn hạn"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Tài sản tăng trưởng",
+      "formula": "",
+      "solution": [
+        "Slide 8 phân biệt tài sản tăng trưởng với tài sản hiện hữu: giá trị đến từ đầu tư tương lai."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q014",
+    "chapter": 1,
+    "topic": "Đặc điểm nợ",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Đặc điểm nào sau đây phù hợp với quyền lợi của chủ nợ theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Được hưởng toàn bộ giá trị tăng thêm của cổ phần"
+      },
+      {
+        "id": "B",
+        "text": "Có quyền lợi cố định trên dòng tiền và kỳ hạn xác định"
+      },
+      {
+        "id": "C",
+        "text": "Không có thời hạn thanh toán"
+      },
+      {
+        "id": "D",
+        "text": "Có quyền lợi còn lại trên dòng tiền và quyền quản lý"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Đặc điểm nợ",
+      "formula": "",
+      "solution": [
+        "Slide 8 mô tả nợ có quyền lợi cố định, ít hoặc không có vai trò quản lý và có kỳ hạn cố định."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q015",
+    "chapter": 1,
+    "topic": "Đặc điểm vốn cổ phần",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Quyền lợi của cổ đông đối với dòng tiền doanh nghiệp được mô tả như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Là khoản nợ có kỳ hạn cố định"
+      },
+      {
+        "id": "B",
+        "text": "Là quyền lợi cố định được thanh toán trước chủ nợ"
+      },
+      {
+        "id": "C",
+        "text": "Là quyền lợi còn lại sau khi đáp ứng các nghĩa vụ ưu tiên"
+      },
+      {
+        "id": "D",
+        "text": "Là khoản phải trả trong vòng một năm"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Đặc điểm vốn cổ phần",
+      "formula": "",
+      "solution": [
+        "Slide 8 mô tả equity là residual claim, tức quyền lợi còn lại trên dòng tiền."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        8
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q016",
+    "chapter": 1,
+    "topic": "Nguyên lý đầu tư",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Mục tiêu của nguyên lý đầu tư trong tài chính doanh nghiệp là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyết định cơ cấu nhân sự"
+      },
+      {
+        "id": "B",
+        "text": "Xác định cách chia cổ tức cho cổ đông"
+      },
+      {
+        "id": "C",
+        "text": "Giúp doanh nghiệp quyết định nên đầu tư nguồn lực vào đâu"
+      },
+      {
+        "id": "D",
+        "text": "Chọn cách ghi nhận doanh thu kế toán"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nguyên lý đầu tư",
+      "formula": "",
+      "solution": [
+        "Slide 10 xác định mục tiêu của investment principle là lựa chọn nơi phân bổ nguồn lực đầu tư."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        10
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q017",
+    "chapter": 1,
+    "topic": "Tỷ lệ ngưỡng",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Hurdle rate được định nghĩa là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ suất sinh lời tối thiểu mà khoản đầu tư cần đạt"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ lệ tăng trưởng doanh thu tối đa"
+      },
+      {
+        "id": "C",
+        "text": "Lãi suất tiền gửi không rủi ro trong mọi trường hợp"
+      },
+      {
+        "id": "D",
+        "text": "Tỷ lệ cổ tức trên mệnh giá"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Tỷ lệ ngưỡng",
+      "formula": "",
+      "solution": [
+        "Slide 11 giải thích hurdle rate là tỷ suất sinh lời tối thiểu cần đạt để chấp nhận khoản đầu tư."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q018",
+    "chapter": 1,
+    "topic": "Tỷ lệ ngưỡng và rủi ro",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Hai dự án có mức rủi ro khác nhau. Theo nguyên lý đầu tư, dự án rủi ro hơn cần hurdle rate như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không cần hurdle rate"
+      },
+      {
+        "id": "B",
+        "text": "Cao hơn"
+      },
+      {
+        "id": "C",
+        "text": "Bằng 0"
+      },
+      {
+        "id": "D",
+        "text": "Thấp hơn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Tỷ lệ ngưỡng và rủi ro",
+      "formula": "",
+      "solution": [
+        "Slide 11 nêu tỷ lệ ngưỡng cần cao hơn đối với dự án rủi ro hơn."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q019",
+    "chapter": 1,
+    "topic": "Đo lường tỷ suất sinh lời",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide, tỷ suất sinh lời của dự án nên được đo lường dựa trên yếu tố nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ doanh thu dự kiến"
+      },
+      {
+        "id": "B",
+        "text": "Số lượng tài sản cố định"
+      },
+      {
+        "id": "C",
+        "text": "Dòng tiền tạo ra và thời điểm phát sinh dòng tiền"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ lợi nhuận kế toán cuối năm"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Đo lường tỷ suất sinh lời",
+      "formula": "",
+      "solution": [
+        "Slide 11 nhấn mạnh đo lường dựa trên dòng tiền và thời điểm dòng tiền phát sinh."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q020",
+    "chapter": 1,
+    "topic": "Rủi ro và tài trợ",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Ngoài rủi ro của dự án, hurdle rate cần phản ánh yếu tố nào liên quan đến nguồn vốn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Số lượng nhân viên"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ lệ hàng tồn kho"
+      },
+      {
+        "id": "C",
+        "text": "Tỷ lệ chi phí marketing"
+      },
+      {
+        "id": "D",
+        "text": "Tỷ lệ kết hợp các nguồn tài trợ được sử dụng (D/E)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Rủi ro và tài trợ",
+      "formula": "",
+      "solution": [
+        "Slide 11 yêu cầu hurdle rate phản ánh tỷ lệ kết hợp nguồn tài trợ D/E."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q021",
+    "chapter": 1,
+    "topic": "Nguyên lý tài trợ",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Mục tiêu của nguyên lý tài trợ là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tối đa hóa số lượng tài sản cố định"
+      },
+      {
+        "id": "B",
+        "text": "Tối đa hóa lượng tiền mặt nhàn rỗi"
+      },
+      {
+        "id": "C",
+        "text": "Tối thiểu hóa số cổ đông"
+      },
+      {
+        "id": "D",
+        "text": "Tối ưu hóa các nguồn vốn"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Nguyên lý tài trợ",
+      "formula": "",
+      "solution": [
+        "Slide 12 ghi mục tiêu của financing principle là tối ưu hóa các nguồn vốn."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q022",
+    "chapter": 1,
+    "topic": "Nguyên lý tài trợ",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Nguyên lý tài trợ đặt ra câu hỏi cốt lõi nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doanh nghiệp nên huy động bao nhiêu vốn và từ nguồn nào?"
+      },
+      {
+        "id": "B",
+        "text": "Doanh nghiệp nên bán sản phẩm với giá nào?"
+      },
+      {
+        "id": "C",
+        "text": "Doanh nghiệp nên khấu hao tài sản theo phương pháp nào?"
+      },
+      {
+        "id": "D",
+        "text": "Doanh nghiệp nên mở bao nhiêu cửa hàng?"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Nguyên lý tài trợ",
+      "formula": "",
+      "solution": [
+        "Slide 12 đặt hai vấn đề: lượng vốn cần huy động và nguồn huy động."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        12
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q023",
+    "chapter": 1,
+    "topic": "Cơ cấu vốn",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Khi đánh giá cơ cấu vốn, doanh nghiệp cần kiểm tra điều gì theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ lệ tiền mặt/doanh thu luôn bằng 100% hay chưa"
+      },
+      {
+        "id": "B",
+        "text": "Tỷ lệ doanh thu/nhân viên đã tối ưu hay chưa"
+      },
+      {
+        "id": "C",
+        "text": "Số lượng sản phẩm đã tối ưu hay chưa"
+      },
+      {
+        "id": "D",
+        "text": "Tỷ lệ nợ/vốn cổ phần đã tối ưu hay chưa"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Cơ cấu vốn",
+      "formula": "",
+      "solution": [
+        "Slide 13 yêu cầu kiểm tra tỷ lệ nợ/vốn cổ phần có tối ưu hay chưa."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q024",
+    "chapter": 1,
+    "topic": "Đánh đổi khi sử dụng nợ",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Slide 13 nêu sự đánh đổi chủ yếu nào khi doanh nghiệp sử dụng nợ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tốc độ tăng trưởng và số lượng nhân viên"
+      },
+      {
+        "id": "B",
+        "text": "Doanh thu và chi phí quảng cáo"
+      },
+      {
+        "id": "C",
+        "text": "Lá chắn thuế và rủi ro kiệt quệ tài chính"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị sổ sách và số lượng cổ phiếu"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Đánh đổi khi sử dụng nợ",
+      "formula": "",
+      "solution": [
+        "Nợ có thể đem lại lợi ích lá chắn thuế nhưng làm tăng rủi ro kiệt quệ tài chính."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q025",
+    "chapter": 1,
+    "topic": "Khớp kỳ hạn tài trợ",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một nhà máy dự kiến hoạt động 20 năm. Theo ví dụ trong bài giảng, loại vốn vay nào phù hợp hơn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ dùng khoản phải trả người bán"
+      },
+      {
+        "id": "B",
+        "text": "Vay qua đêm"
+      },
+      {
+        "id": "C",
+        "text": "Vay ngắn hạn rồi liên tục đảo nợ"
+      },
+      {
+        "id": "D",
+        "text": "Vay dài hạn có kỳ hạn tương ứng"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Khớp kỳ hạn tài trợ",
+      "formula": "",
+      "solution": [
+        "Slide 13 minh họa nguyên tắc khớp dòng tiền và kỳ hạn tài sản: nhà máy dùng 20 năm nên vay dài hạn."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q026",
+    "chapter": 1,
+    "topic": "Rủi ro đảo nợ",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Vì sao tài trợ nhà máy dài hạn bằng khoản vay ngắn hạn liên tục đảo nợ là lựa chọn không phù hợp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì vay ngắn hạn luôn có lãi suất bằng 0"
+      },
+      {
+        "id": "B",
+        "text": "Doanh nghiệp phải đối mặt với rủi ro không thể gia hạn khoản vay khi đến hạn"
+      },
+      {
+        "id": "C",
+        "text": "Vì khoản vay ngắn hạn tự động chuyển thành vốn cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "Vì nhà máy không tạo ra dòng tiền"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Rủi ro đảo nợ",
+      "formula": "",
+      "solution": [
+        "Nguyên tắc trong slide là khớp kỳ hạn nguồn vốn với tài sản; lệch kỳ hạn tạo rủi ro tái cấp vốn."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        13
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q027",
+    "chapter": 1,
+    "topic": "Nguyên lý cổ tức",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Nguyên lý cổ tức trả lời câu hỏi phân bổ lợi nhuận giữa hai mục đích nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trả nợ ngắn hạn và mua hàng tồn kho"
+      },
+      {
+        "id": "B",
+        "text": "Mua tài sản cố định và bán tài sản cố định"
+      },
+      {
+        "id": "C",
+        "text": "Tái đầu tư vào doanh nghiệp và hoàn trả cho chủ sở hữu"
+      },
+      {
+        "id": "D",
+        "text": "Trả lương và trả thuế"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nguyên lý cổ tức",
+      "formula": "",
+      "solution": [
+        "Slide 14 nêu vấn đề bao nhiêu lợi nhuận nên tái đầu tư và bao nhiêu nên hoàn trả cho chủ sở hữu."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q028",
+    "chapter": 1,
+    "topic": "Hình thức hoàn trả",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, hai hình thức hoàn trả tiền cho chủ sở hữu được đặt lên bàn cân là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trả lương và thưởng"
+      },
+      {
+        "id": "B",
+        "text": "Vay ngắn hạn và vay dài hạn"
+      },
+      {
+        "id": "C",
+        "text": "Trả cổ tức tiền mặt và mua lại cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "Phát hành trái phiếu và phát hành cổ phiếu"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Hình thức hoàn trả",
+      "formula": "",
+      "solution": [
+        "Slide 14 trực tiếp so sánh dividend và share buyback."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q029",
+    "chapter": 1,
+    "topic": "Thị trường vốn hoàn hảo",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Trong giả định thị trường vốn hoàn hảo của slide, chính sách cổ tức tiền mặt và mua lại cổ phần có quan hệ thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hai hình thức luôn tạo ra mức thuế giống nhau"
+      },
+      {
+        "id": "B",
+        "text": "Tương đương về mặt giá trị doanh nghiệp"
+      },
+      {
+        "id": "C",
+        "text": "Mua lại cổ phần luôn làm giá trị doanh nghiệp bằng 0"
+      },
+      {
+        "id": "D",
+        "text": "Trả cổ tức luôn tạo giá trị cao hơn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thị trường vốn hoàn hảo",
+      "formula": "",
+      "solution": [
+        "Slide 14 nêu dưới các giả định thị trường vốn hoàn hảo và chính sách đầu tư cố định, hai hình thức chi trả tương đương."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q030",
+    "chapter": 1,
+    "topic": "Giả định thị trường vốn hoàn hảo",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Yếu tố nào sau đây KHÔNG thuộc các giả định thị trường vốn hoàn hảo được liệt kê trong slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thông tin đối xứng"
+      },
+      {
+        "id": "B",
+        "text": "Có thuế thu nhập doanh nghiệp"
+      },
+      {
+        "id": "C",
+        "text": "Không có thuế"
+      },
+      {
+        "id": "D",
+        "text": "Không có chi phí giao dịch"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giả định thị trường vốn hoàn hảo",
+      "formula": "",
+      "solution": [
+        "Slide 14 liệt kê không thuế, không chi phí giao dịch, không chi phí phát hành, thông tin đối xứng và chính sách đầu tư cố định."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        14
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q031",
+    "chapter": 1,
+    "topic": "Ví dụ cổ tức",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ ở slide 15, tổng số cổ phần đang lưu hành của công ty là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 cổ phần"
+      },
+      {
+        "id": "B",
+        "text": "100.000 cổ phần"
+      },
+      {
+        "id": "C",
+        "text": "1.000 cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "10.000 cổ phần"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Ví dụ cổ tức",
+      "formula": "",
+      "solution": [
+        "Ví dụ trang 15 giả định công ty có 1.000 cổ phần đang lưu hành."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        15
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q032",
+    "chapter": 1,
+    "topic": "Ví dụ cổ tức",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo ví dụ trang 15, giá thị trường mỗi cổ phần hiện tại là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1.000.000 đồng"
+      },
+      {
+        "id": "B",
+        "text": "10.000 đồng"
+      },
+      {
+        "id": "C",
+        "text": "50.000 đồng"
+      },
+      {
+        "id": "D",
+        "text": "100.000 đồng"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Ví dụ cổ tức",
+      "formula": "",
+      "solution": [
+        "Slide 15 đưa dữ kiện 1.000 cổ phần với giá 100.000 đồng/cổ phần."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        15
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q033",
+    "chapter": 1,
+    "topic": "Ví dụ cổ tức",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo dữ kiện ví dụ trang 15, tổng giá trị công ty (EV) được nêu là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 triệu đồng"
+      },
+      {
+        "id": "B",
+        "text": "100 tỷ đồng"
+      },
+      {
+        "id": "C",
+        "text": "10 triệu đồng"
+      },
+      {
+        "id": "D",
+        "text": "1 tỷ đồng"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Ví dụ cổ tức",
+      "formula": "",
+      "solution": [
+        "1.000 cổ phần × 100.000 đồng = 100 triệu đồng theo ví dụ của slide."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        15
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q034",
+    "chapter": 1,
+    "topic": "Ví dụ cổ tức",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Khoản tiền mặt dư thừa mà công ty trong ví dụ trang 15 đang nắm giữ là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 triệu đồng"
+      },
+      {
+        "id": "B",
+        "text": "100 triệu đồng"
+      },
+      {
+        "id": "C",
+        "text": "1 triệu đồng"
+      },
+      {
+        "id": "D",
+        "text": "20 triệu đồng"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Ví dụ cổ tức",
+      "formula": "",
+      "solution": [
+        "Slide 15 nêu công ty có 10 triệu đồng tiền mặt dư thừa và không có dự án tốt để đầu tư."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        15
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q035",
+    "chapter": 1,
+    "topic": "Quy tắc phân phối",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Nếu doanh nghiệp không tìm được khoản đầu tư đạt tỷ suất sinh lời tối thiểu, slide khuyến nghị điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tăng nợ ngắn hạn để tích trữ tiền"
+      },
+      {
+        "id": "B",
+        "text": "Trả cổ tức hoặc mua lại cổ phần"
+      },
+      {
+        "id": "C",
+        "text": "Vẫn đầu tư vào dự án dưới ngưỡng sinh lời"
+      },
+      {
+        "id": "D",
+        "text": "Giữ lại toàn bộ tiền vô thời hạn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Quy tắc phân phối",
+      "formula": "",
+      "solution": [
+        "Slide 16 nêu nếu không có khoản đầu tư đạt tỷ suất sinh lời tối thiểu thì doanh nghiệp cần trả cổ tức hoặc mua lại cổ phần."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q036",
+    "chapter": 1,
+    "topic": "Nhu cầu cổ đông",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo ví dụ trong slide, nhóm cổ đông nào có thể thích nhận cổ tức vì cần dòng tiền ổn định?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhóm không sở hữu cổ phần"
+      },
+      {
+        "id": "B",
+        "text": "Nhóm chỉ quan tâm quyền biểu quyết"
+      },
+      {
+        "id": "C",
+        "text": "Nhóm cần thu nhập đều đặn để chi tiêu hoặc thanh toán nghĩa vụ"
+      },
+      {
+        "id": "D",
+        "text": "Nhóm muốn tránh nhận mọi khoản tiền mặt"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nhu cầu cổ đông",
+      "formula": "",
+      "solution": [
+        "Slide 16 mô tả nhà đầu tư cần dòng tiền đều đặn, dự đoán được có thể thích cổ tức."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        16
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q037",
+    "chapter": 1,
+    "topic": "Ràng buộc pháp lý",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao một số quỹ tín thác có thể ưu tiên cổ tức hơn mua lại cổ phần?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Điều lệ có thể chỉ cho phép chi tiêu phần thu nhập mà không được động đến phần gốc"
+      },
+      {
+        "id": "B",
+        "text": "Vì mua lại cổ phần làm tăng số lượng cổ phần"
+      },
+      {
+        "id": "C",
+        "text": "Vì quỹ không được phép sở hữu cổ phần"
+      },
+      {
+        "id": "D",
+        "text": "Vì cổ tức không bao giờ chịu thuế"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Ràng buộc pháp lý",
+      "formula": "",
+      "solution": [
+        "Slide 17 giải thích một số trust chỉ được chi tiêu income, không được đụng đến principal."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        17
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q038",
+    "chapter": 1,
+    "topic": "Nhạy cảm thuế",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Vì sao nhà đầu tư cá nhân ở khung thuế cao có thể thích buyback hơn cổ tức?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cổ tức không tạo dòng tiền"
+      },
+      {
+        "id": "B",
+        "text": "Buyback bảo đảm giá cổ phiếu tăng"
+      },
+      {
+        "id": "C",
+        "text": "Họ có thể lựa chọn có bán cổ phần hay không và trì hoãn việc hiện thực hóa lãi vốn"
+      },
+      {
+        "id": "D",
+        "text": "Buyback luôn được miễn mọi loại thuế"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nhạy cảm thuế",
+      "formula": "",
+      "solution": [
+        "Slide 17 nêu quyền lựa chọn bán hay không bán trong buyback có thể giúp trì hoãn thời điểm chịu thuế lãi vốn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        17
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q039",
+    "chapter": 1,
+    "topic": "Loại hình doanh nghiệp",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ba loại hình doanh nghiệp cơ bản được liệt kê trong phần đầu slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Công ty hợp danh, hộ gia đình và hợp tác xã"
+      },
+      {
+        "id": "B",
+        "text": "Công ty tư nhân, công ty hợp danh và công ty cổ phần"
+      },
+      {
+        "id": "C",
+        "text": "Công ty tư nhân, doanh nghiệp nhà nước và quỹ đầu tư"
+      },
+      {
+        "id": "D",
+        "text": "Công ty cổ phần, ngân hàng và công ty bảo hiểm"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Loại hình doanh nghiệp",
+      "formula": "",
+      "solution": [
+        "Slide 19 liệt kê sole proprietorship, partnership và corporation; LLC cũng được nhắc đến như một loại hình khác."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        19
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q040",
+    "chapter": 1,
+    "topic": "Công ty tư nhân",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đặc điểm sở hữu cơ bản của sole proprietorship là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ít nhất hai thành viên hợp danh"
+      },
+      {
+        "id": "B",
+        "text": "Cổ phần được sở hữu bởi công chúng"
+      },
+      {
+        "id": "C",
+        "text": "Có tư cách pháp nhân tách biệt với chủ sở hữu"
+      },
+      {
+        "id": "D",
+        "text": "Một cá nhân duy nhất làm chủ"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Công ty tư nhân",
+      "formula": "",
+      "solution": [
+        "Slide 20 định nghĩa sole proprietorship là doanh nghiệp do một cá nhân duy nhất làm chủ."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q041",
+    "chapter": 1,
+    "topic": "Công ty tư nhân",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, ưu điểm về chi phí thành lập của công ty tư nhân là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chi phí thành lập luôn cao hơn corporation"
+      },
+      {
+        "id": "B",
+        "text": "Bắt buộc có điều lệ và quy chế phức tạp"
+      },
+      {
+        "id": "C",
+        "text": "Thường tốn ít chi phí thành lập nhất"
+      },
+      {
+        "id": "D",
+        "text": "Phải phát hành cổ phiếu ra công chúng"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Công ty tư nhân",
+      "formula": "",
+      "solution": [
+        "Slide 20 nêu đây là loại hình tốn ít chi phí thành lập nhất và ít thủ tục chính thức."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q042",
+    "chapter": 1,
+    "topic": "Công ty tư nhân",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo mô tả trong slide, lợi nhuận của công ty tư nhân được đánh thuế như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luôn chịu thuế hai lần như corporation"
+      },
+      {
+        "id": "B",
+        "text": "Được đánh thuế như cổ tức của cổ đông đại chúng"
+      },
+      {
+        "id": "C",
+        "text": "Không bao giờ chịu thuế"
+      },
+      {
+        "id": "D",
+        "text": "Được xem là thu nhập cá nhân của chủ sở hữu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Công ty tư nhân",
+      "formula": "",
+      "solution": [
+        "Slide 20 nêu công ty tư nhân không nộp thuế thu nhập doanh nghiệp riêng; lợi nhuận được xem là thu nhập cá nhân của chủ."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q043",
+    "chapter": 1,
+    "topic": "Công ty tư nhân",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trách nhiệm của chủ sở hữu công ty tư nhân đối với các khoản nợ được mô tả thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ chịu trách nhiệm nếu có cổ đông khác"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ giới hạn trong vốn góp"
+      },
+      {
+        "id": "C",
+        "text": "Không chịu trách nhiệm"
+      },
+      {
+        "id": "D",
+        "text": "Trách nhiệm vô hạn"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Công ty tư nhân",
+      "formula": "",
+      "solution": [
+        "Slide 20 nêu chủ sở hữu chịu trách nhiệm vô hạn đối với nợ và nghĩa vụ hoàn trả."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        20
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q044",
+    "chapter": 1,
+    "topic": "Công ty tư nhân",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Đời sống của công ty tư nhân bị giới hạn bởi yếu tố nào theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhiệm kỳ hội đồng quản trị"
+      },
+      {
+        "id": "B",
+        "text": "Tuổi thọ của chủ sở hữu"
+      },
+      {
+        "id": "C",
+        "text": "Thời hạn của cổ phiếu"
+      },
+      {
+        "id": "D",
+        "text": "Thời hạn trái phiếu chính phủ"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Công ty tư nhân",
+      "formula": "",
+      "solution": [
+        "Slide 21 ghi đời sống công ty tư nhân bị giới hạn theo tuổi thọ của chủ sở hữu."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q045",
+    "chapter": 1,
+    "topic": "Công ty tư nhân",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao khả năng huy động vốn của công ty tư nhân bị hạn chế?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nguồn vốn phụ thuộc hoàn toàn vào khả năng tài chính của một chủ sở hữu"
+      },
+      {
+        "id": "B",
+        "text": "Công ty tư nhân bắt buộc chia cổ phần cho công chúng"
+      },
+      {
+        "id": "C",
+        "text": "Công ty tư nhân không được phép vay nợ"
+      },
+      {
+        "id": "D",
+        "text": "Công ty tư nhân không được phép tạo doanh thu"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Công ty tư nhân",
+      "formula": "",
+      "solution": [
+        "Slide 21 giải thích vốn đầu tư phụ thuộc mức độ giàu có của người chủ sở hữu duy nhất."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        21
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q046",
+    "chapter": 1,
+    "topic": "Công ty hợp danh",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, cần tối thiểu bao nhiêu người để thành lập công ty hợp danh?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Một người"
+      },
+      {
+        "id": "B",
+        "text": "Mười người trở lên"
+      },
+      {
+        "id": "C",
+        "text": "Hai người trở lên"
+      },
+      {
+        "id": "D",
+        "text": "Ba người trở lên"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Công ty hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 22 nêu chỉ cần từ hai người trở lên để thành lập partnership."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q047",
+    "chapter": 1,
+    "topic": "Công ty hợp danh",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Hai dạng công ty hợp danh được phân biệt trong bài giảng là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hợp danh cá nhân và hợp danh nhà nước"
+      },
+      {
+        "id": "B",
+        "text": "Hợp danh ngắn hạn và hợp danh dài hạn"
+      },
+      {
+        "id": "C",
+        "text": "Hợp danh thông thường và hợp danh hữu hạn"
+      },
+      {
+        "id": "D",
+        "text": "Hợp danh công khai và hợp danh niêm yết"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Công ty hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 22 phân loại general partnership và limited partnership."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        22
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q048",
+    "chapter": 1,
+    "topic": "Hợp danh thông thường",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong general partnership, các đối tác cùng đóng góp điều gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Công sức và tiền bạc để chia sẻ lợi nhuận hoặc cùng chịu lỗ"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ quyền biểu quyết, không chịu lỗ"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ tài sản vô hình, không chia lợi nhuận"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ vốn, không tham gia bất kỳ hoạt động nào"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Hợp danh thông thường",
+      "formula": "",
+      "solution": [
+        "Slide 23 mô tả các đối tác đóng góp công sức và tiền bạc, cùng chia sẻ lợi nhuận hoặc thua lỗ."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q049",
+    "chapter": 1,
+    "topic": "Hợp danh thông thường",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Trách nhiệm của mỗi general partner đối với nợ của công ty được mô tả thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có thể phải chịu trách nhiệm đối với toàn bộ khoản nợ của công ty"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ chịu trách nhiệm trong phạm vi vốn góp"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ chịu trách nhiệm với khoản nợ do mình trực tiếp ký"
+      },
+      {
+        "id": "D",
+        "text": "Không chịu trách nhiệm với chủ nợ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Hợp danh thông thường",
+      "formula": "",
+      "solution": [
+        "Slide 23 nêu mỗi đối tác thông thường phải chịu trách nhiệm đối với toàn bộ khoản nợ của partnership."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q050",
+    "chapter": 1,
+    "topic": "Thỏa thuận hợp danh",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Partnership agreement có vai trò gì theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bảo đảm công ty không bao giờ thua lỗ"
+      },
+      {
+        "id": "B",
+        "text": "Quy định chi tiết việc phân chia và thỏa thuận giữa các đối tác"
+      },
+      {
+        "id": "C",
+        "text": "Thay thế toàn bộ báo cáo tài chính"
+      },
+      {
+        "id": "D",
+        "text": "Xác định giá cổ phiếu trên sàn"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thỏa thuận hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 23 mô tả partnership agreement là văn bản/thỏa thuận nêu chi tiết cách phân chia và quyền nghĩa vụ."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        23
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q051",
+    "chapter": 1,
+    "topic": "Hợp danh hữu hạn",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đặc điểm nổi bật của limited partnership là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tất cả đối tác đều chịu trách nhiệm vô hạn"
+      },
+      {
+        "id": "B",
+        "text": "Tất cả đối tác đều được miễn mọi nghĩa vụ"
+      },
+      {
+        "id": "C",
+        "text": "Một số đối tác có trách nhiệm hữu hạn trong phạm vi vốn góp"
+      },
+      {
+        "id": "D",
+        "text": "Không có đối tác nào được góp vốn"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Hợp danh hữu hạn",
+      "formula": "",
+      "solution": [
+        "Slide 24 nêu limited partnership cho phép một vài đối tác có trách nhiệm hữu hạn đối với phần vốn góp."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q052",
+    "chapter": 1,
+    "topic": "Hợp danh hữu hạn",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide, limited partnership thường phải có ít nhất một thành viên thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "General partner"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nợ có bảo đảm"
+      },
+      {
+        "id": "C",
+        "text": "Limited partner duy nhất"
+      },
+      {
+        "id": "D",
+        "text": "Cổ đông phổ thông"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Hợp danh hữu hạn",
+      "formula": "",
+      "solution": [
+        "Slide 24 nêu phải có ít nhất một general partner."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q053",
+    "chapter": 1,
+    "topic": "Hợp danh hữu hạn",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Hạn chế quan trọng của limited partner theo slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không được góp vốn"
+      },
+      {
+        "id": "B",
+        "text": "Không được nhận lợi nhuận"
+      },
+      {
+        "id": "C",
+        "text": "Phải chịu trách nhiệm vô hạn"
+      },
+      {
+        "id": "D",
+        "text": "Không được tham gia điều hành công ty"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Hợp danh hữu hạn",
+      "formula": "",
+      "solution": [
+        "Slide 24 nêu limited partners không được tham gia quản lý/điều hành partnership."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        24
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q054",
+    "chapter": 1,
+    "topic": "Công ty hợp danh",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Quyền quản lý công ty hợp danh thường nằm trong tay nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khách hàng lớn nhất"
+      },
+      {
+        "id": "B",
+        "text": "Các general partners"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nợ ngắn hạn"
+      },
+      {
+        "id": "D",
+        "text": "Các limited partners בלבד"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Công ty hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 27 nêu quyền quản lý thuộc về general partners."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        27
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q055",
+    "chapter": 1,
+    "topic": "Công ty hợp danh",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide, thu nhập từ partnership thường bị đánh thuế như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Như thu nhập cá nhân của các đối tác"
+      },
+      {
+        "id": "B",
+        "text": "Không chịu thuế"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ bị đánh thuế khi bán tài sản cố định"
+      },
+      {
+        "id": "D",
+        "text": "Luôn bị đánh thuế hai lần như corporation"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Công ty hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 27 ghi thu nhập từ partnership bị đánh thuế như thu nhập cá nhân đối với các đối tác."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        27
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q056",
+    "chapter": 1,
+    "topic": "Công ty hợp danh",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Bất lợi nào của partnership làm việc chuyển nhượng quyền sở hữu trở nên khó khăn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cổ đông chỉ chịu trách nhiệm hữu hạn"
+      },
+      {
+        "id": "B",
+        "text": "Có đời sống vô hạn"
+      },
+      {
+        "id": "C",
+        "text": "Khó chuyển nhượng quyền sở hữu"
+      },
+      {
+        "id": "D",
+        "text": "Có tư cách pháp nhân riêng biệt"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Công ty hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 28 liệt kê khó chuyển nhượng quyền sở hữu là một bất lợi, gây khó huy động vốn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q057",
+    "chapter": 1,
+    "topic": "Công ty hợp danh",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Vì sao doanh nghiệp quy mô lớn khó tồn tại dưới dạng tư nhân hoặc hợp danh theo kết luận slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không được phép có doanh thu lớn"
+      },
+      {
+        "id": "B",
+        "text": "Không thể sở hữu tài sản cố định"
+      },
+      {
+        "id": "C",
+        "text": "Không được phép thuê nhân viên"
+      },
+      {
+        "id": "D",
+        "text": "Khó huy động lượng vốn lớn do giới hạn về trách nhiệm và chuyển nhượng sở hữu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Công ty hợp danh",
+      "formula": "",
+      "solution": [
+        "Slide 28 kết luận các bất lợi về trách nhiệm, đời sống và chuyển nhượng khiến huy động vốn khó, hạn chế doanh nghiệp lớn."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        28
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q058",
+    "chapter": 1,
+    "topic": "Công ty cổ phần",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Đặc điểm pháp lý quan trọng nhất của corporation được nhấn mạnh trong slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có tư cách pháp nhân riêng biệt với chủ sở hữu"
+      },
+      {
+        "id": "B",
+        "text": "Không thể ký kết hợp đồng"
+      },
+      {
+        "id": "C",
+        "text": "Không có quyền sở hữu tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Là một cá nhân duy nhất về mặt sở hữu"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Công ty cổ phần",
+      "formula": "",
+      "solution": [
+        "Slide 29 nhấn mạnh corporation có tư cách pháp nhân riêng biệt và có nhiều quyền pháp lý."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q059",
+    "chapter": 1,
+    "topic": "Công ty cổ phần",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide, corporation có thể thực hiện hành vi pháp lý nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mua bán bất động sản và tham gia hợp đồng"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ được nhận cổ tức"
+      },
+      {
+        "id": "C",
+        "text": "Không được sở hữu tài sản"
+      },
+      {
+        "id": "D",
+        "text": "Không thể khởi kiện hoặc bị kiện"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Công ty cổ phần",
+      "formula": "",
+      "solution": [
+        "Slide 29 đưa ví dụ corporation có thể mua bán bất động sản, ký hợp đồng, khởi kiện hoặc bị kiện."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        29
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q060",
+    "chapter": 1,
+    "topic": "Thành lập công ty cổ phần",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "So với công ty tư nhân và hợp danh, việc thành lập corporation thường như thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Đơn giản hơn trong mọi trường hợp"
+      },
+      {
+        "id": "B",
+        "text": "Không cần thủ tục nào"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ cần thỏa thuận miệng"
+      },
+      {
+        "id": "D",
+        "text": "Phức tạp hơn"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Thành lập công ty cổ phần",
+      "formula": "",
+      "solution": [
+        "Slide 30 nêu thành lập corporation phức tạp hơn và cần articles of incorporation cùng bylaws."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q061",
+    "chapter": 1,
+    "topic": "Articles of incorporation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Tài liệu nào được những người thành lập corporation lập ra để đăng ký các nội dung cơ bản của công ty?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Articles of incorporation"
+      },
+      {
+        "id": "B",
+        "text": "Biên bản kiểm kê hàng tồn kho"
+      },
+      {
+        "id": "C",
+        "text": "Báo cáo lưu chuyển tiền tệ"
+      },
+      {
+        "id": "D",
+        "text": "Partnership agreement"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Articles of incorporation",
+      "formula": "",
+      "solution": [
+        "Slide 30 gọi bản điều lệ thành lập công ty là articles of incorporation."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        30
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q062",
+    "chapter": 1,
+    "topic": "Bylaws",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Quy chế hoạt động (bylaws) được dùng chủ yếu để làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quy định cách công ty cổ phần được vận hành"
+      },
+      {
+        "id": "B",
+        "text": "Xác định lãi suất vay ngân hàng"
+      },
+      {
+        "id": "C",
+        "text": "Ghi nhận toàn bộ giao dịch tiền mặt hàng ngày"
+      },
+      {
+        "id": "D",
+        "text": "Thay thế điều lệ thành lập"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Bylaws",
+      "formula": "",
+      "solution": [
+        "Slide 32 mô tả bylaws là các quy định công ty sử dụng để vận hành, liên quan cổ đông, HĐQT và nhà quản lý."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        32
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q063",
+    "chapter": 1,
+    "topic": "Cấu trúc quản trị corporation",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Ba nhóm lợi ích riêng biệt trong công ty cổ phần theo slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cơ quan thuế, ngân hàng và kiểm toán"
+      },
+      {
+        "id": "B",
+        "text": "Chủ nợ, khách hàng và nhà cung cấp"
+      },
+      {
+        "id": "C",
+        "text": "Cổ đông, hội đồng quản trị và nhà quản lý"
+      },
+      {
+        "id": "D",
+        "text": "Nhân viên, đối thủ và nhà phân phối"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Cấu trúc quản trị corporation",
+      "formula": "",
+      "solution": [
+        "Slide 33 xác định ba nhóm: shareholders, board of directors và managers."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q064",
+    "chapter": 1,
+    "topic": "Cấu trúc quản trị corporation",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong mô hình quản trị được mô tả, ai bầu ra hội đồng quản trị?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chủ nợ ngắn hạn"
+      },
+      {
+        "id": "B",
+        "text": "Các cổ đông"
+      },
+      {
+        "id": "C",
+        "text": "Các nhà cung cấp"
+      },
+      {
+        "id": "D",
+        "text": "Khách hàng"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Cấu trúc quản trị corporation",
+      "formula": "",
+      "solution": [
+        "Slide 33 nêu cổ đông kiểm soát định hướng và bầu hội đồng quản trị."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q065",
+    "chapter": 1,
+    "topic": "Cấu trúc quản trị corporation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Sau khi được cổ đông bầu, hội đồng quản trị thực hiện vai trò nào được nêu trong slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trực tiếp thu thuế thu nhập cá nhân"
+      },
+      {
+        "id": "B",
+        "text": "Phát hành trái phiếu chính phủ"
+      },
+      {
+        "id": "C",
+        "text": "Bầu ra các cổ đông"
+      },
+      {
+        "id": "D",
+        "text": "Lựa chọn ban quản lý cấp cao"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Cấu trúc quản trị corporation",
+      "formula": "",
+      "solution": [
+        "Slide 33 mô tả cổ đông bầu HĐQT, sau đó HĐQT lựa chọn ban quản lý cấp cao."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        33
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q066",
+    "chapter": 1,
+    "topic": "Tách biệt sở hữu và quản lý",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một lợi thế của việc tách quyền sở hữu và quyền quản lý trong corporation là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quyền sở hữu có thể dễ dàng chuyển nhượng cho chủ sở hữu mới"
+      },
+      {
+        "id": "B",
+        "text": "Mọi khoản nợ tự động bị xóa"
+      },
+      {
+        "id": "C",
+        "text": "Cổ đông phải trực tiếp điều hành mọi hoạt động"
+      },
+      {
+        "id": "D",
+        "text": "Công ty chấm dứt khi một cổ đông rời đi"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Tách biệt sở hữu và quản lý",
+      "formula": "",
+      "solution": [
+        "Slide 34 nêu corporation tồn tại độc lập với chủ sở hữu nên quyền sở hữu dễ chuyển nhượng."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q067",
+    "chapter": 1,
+    "topic": "Trách nhiệm hữu hạn",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong corporation, trách nhiệm của cổ đông đối với nghĩa vụ công ty thường giới hạn ở đâu theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mức doanh thu hàng năm"
+      },
+      {
+        "id": "B",
+        "text": "Toàn bộ tài sản cá nhân không giới hạn"
+      },
+      {
+        "id": "C",
+        "text": "Toàn bộ tài sản của các cổ đông khác"
+      },
+      {
+        "id": "D",
+        "text": "Số vốn họ đầu tư vào cổ phần"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Trách nhiệm hữu hạn",
+      "formula": "",
+      "solution": [
+        "Slide 34-35 nêu cổ đông chỉ chịu trách nhiệm hữu hạn trên số vốn đầu tư vào cổ phần."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q068",
+    "chapter": 1,
+    "topic": "Đời sống corporation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Đặc điểm nào về thời gian tồn tại là lợi thế của corporation so với sole proprietorship và partnership?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Công ty chỉ tồn tại đến khi cổ đông lớn nhất qua đời"
+      },
+      {
+        "id": "B",
+        "text": "Công ty có đời sống vô hạn, độc lập với sự thay đổi chủ sở hữu"
+      },
+      {
+        "id": "C",
+        "text": "Công ty phải giải thể sau một năm"
+      },
+      {
+        "id": "D",
+        "text": "Công ty tồn tại đúng bằng nhiệm kỳ CEO"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Đời sống corporation",
+      "formula": "",
+      "solution": [
+        "Slide 34 nêu corporation có đời sống vô hạn, độc lập với người sở hữu."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q069",
+    "chapter": 1,
+    "topic": "Thuế của corporation",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Bất lợi về thuế của corporation được nêu trong slide là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Không phải nộp thuế thu nhập doanh nghiệp"
+      },
+      {
+        "id": "B",
+        "text": "Có thể chịu thuế hai lần: ở cấp công ty và trên cổ tức của cổ đông"
+      },
+      {
+        "id": "C",
+        "text": "Không được khấu trừ bất kỳ chi phí nào"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ chịu thuế khi bán cổ phần"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thuế của corporation",
+      "formula": "",
+      "solution": [
+        "Slide 35 nêu thu nhập công ty chịu thuế thu nhập doanh nghiệp, cổ tức phân phối tiếp tục có thể chịu thuế thu nhập cá nhân."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        35
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q070",
+    "chapter": 1,
+    "topic": "Dòng tiền",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao dòng tiền của doanh nghiệp không phải lúc nào cũng dễ quan sát trực tiếp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mọi giao dịch đều không được ghi nhận"
+      },
+      {
+        "id": "B",
+        "text": "Thông tin thường được trình bày dưới dạng báo cáo kế toán nên cần phân tích để suy ra dòng tiền"
+      },
+      {
+        "id": "C",
+        "text": "Dòng tiền chỉ xuất hiện khi công ty phá sản"
+      },
+      {
+        "id": "D",
+        "text": "Doanh nghiệp không có dòng tiền"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Dòng tiền",
+      "formula": "",
+      "solution": [
+        "Slide 37 nói dòng tiền không dễ quan sát trực tiếp; nhiều thông tin nằm trong báo cáo kế toán."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q071",
+    "chapter": 1,
+    "topic": "Ví dụ Midland",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ Midland, công ty bán bao nhiêu ounces vàng vào cuối năm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.500 ounces"
+      },
+      {
+        "id": "B",
+        "text": "25.000 ounces"
+      },
+      {
+        "id": "C",
+        "text": "250 ounces"
+      },
+      {
+        "id": "D",
+        "text": "7.080 ounces"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Ví dụ Midland",
+      "formula": "",
+      "solution": [
+        "Slide 37 nêu Midland bán 2.500 ounces vàng, tương đương khoảng 70,8 kg."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q072",
+    "chapter": 1,
+    "topic": "Ví dụ Midland",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ Midland, doanh thu bán vàng được ghi nhận là bao nhiêu?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100.000 USD"
+      },
+      {
+        "id": "B",
+        "text": "2,5 triệu USD"
+      },
+      {
+        "id": "C",
+        "text": "900.000 USD"
+      },
+      {
+        "id": "D",
+        "text": "1 triệu USD"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Ví dụ Midland",
+      "formula": "",
+      "solution": [
+        "Slide 37 nêu công ty bán vàng với giá 1 triệu USD."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q073",
+    "chapter": 1,
+    "topic": "Ví dụ Midland",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Midland mua lượng vàng đã bán với giá bao nhiêu vào đầu năm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 triệu USD"
+      },
+      {
+        "id": "B",
+        "text": "900.000 USD"
+      },
+      {
+        "id": "C",
+        "text": "90.000 USD"
+      },
+      {
+        "id": "D",
+        "text": "1,9 triệu USD"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Ví dụ Midland",
+      "formula": "",
+      "solution": [
+        "Slide 37 cho biết giá mua vàng đầu năm là 900.000 USD."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q074",
+    "chapter": 1,
+    "topic": "Ví dụ Midland",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Tại sao lợi nhuận kế toán của Midland không đồng nghĩa với việc công ty đã thu được tiền từ khách hàng?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì công ty chưa từng mua vàng"
+      },
+      {
+        "id": "B",
+        "text": "Vì doanh thu không được ghi nhận"
+      },
+      {
+        "id": "C",
+        "text": "Vì giá bán thấp hơn giá mua"
+      },
+      {
+        "id": "D",
+        "text": "Vì công ty đã bán hàng nhưng chưa thu tiền từ khách hàng"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Ví dụ Midland",
+      "formula": "",
+      "solution": [
+        "Slide 37 nêu Midland chưa thu được tiền từ khách hàng dù đã ghi nhận việc bán vàng."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q075",
+    "chapter": 1,
+    "topic": "Dòng tiền và ghi nhận kế toán",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ Midland, công ty đã thanh toán tiền mua vàng vào thời điểm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bằng tiền mặt khi mua vào đầu năm"
+      },
+      {
+        "id": "B",
+        "text": "Không phải thanh toán"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ thanh toán sau khi thu tiền bán vàng"
+      },
+      {
+        "id": "D",
+        "text": "Thanh toán bằng cổ phiếu"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Dòng tiền và ghi nhận kế toán",
+      "formula": "",
+      "solution": [
+        "Slide 37 ghi công ty đã chi trả bằng tiền mặt khi mua vàng."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        37
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q076",
+    "chapter": 1,
+    "topic": "Thời điểm dòng tiền",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide, giá trị dự án đầu tư phụ thuộc vào yếu tố thời gian nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ngày thành lập doanh nghiệp"
+      },
+      {
+        "id": "B",
+        "text": "Thời điểm phát sinh các dòng tiền"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ tổng số nhân viên tham gia dự án"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ số lượng sản phẩm bán ra"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Thời điểm dòng tiền",
+      "formula": "",
+      "solution": [
+        "Slide 39 nhấn mạnh giá trị dự án phụ thuộc thời điểm dòng tiền phát sinh."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        39
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q077",
+    "chapter": 1,
+    "topic": "Giá trị tiền theo thời gian",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Thông điệp 'one dollar received today is worth more than one dollar received next year' thể hiện nguyên lý nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lạm phát luôn bằng 0"
+      },
+      {
+        "id": "B",
+        "text": "Một khoản tiền nhận hôm nay có giá trị hơn cùng khoản tiền nhận trong tương lai"
+      },
+      {
+        "id": "C",
+        "text": "Tiền trong tương lai luôn có giá trị cao hơn"
+      },
+      {
+        "id": "D",
+        "text": "Giá trị tiền không phụ thuộc thời gian"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Giá trị tiền theo thời gian",
+      "formula": "",
+      "solution": [
+        "Slide 39 trình bày trực tiếp ý tưởng giá trị thời gian của tiền."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        39
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q078",
+    "chapter": 1,
+    "topic": "So sánh dự án",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Khi hai dự án có cùng chi phí đầu tư ban đầu và cùng thời hạn, vì sao vẫn cần xem xét lịch trình dòng tiền từng năm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì dự án có dòng tiền sớm luôn không có rủi ro"
+      },
+      {
+        "id": "B",
+        "text": "Vì lịch trình dòng tiền chỉ phục vụ kế toán"
+      },
+      {
+        "id": "C",
+        "text": "Vì thời điểm nhận tiền khác nhau làm thay đổi giá trị của dự án"
+      },
+      {
+        "id": "D",
+        "text": "Vì tổng dòng tiền không bao giờ quan trọng"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "So sánh dự án",
+      "formula": "",
+      "solution": [
+        "Slide 40 sử dụng hai dự án A và B để minh họa vai trò của thời điểm phát sinh dòng tiền."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        40
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q079",
+    "chapter": 1,
+    "topic": "Rủi ro dòng tiền",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong ví dụ mở rộng ra nước ngoài của Midland, slide phân biệt các kịch bản dòng tiền nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bi quan, bình thường và lạc quan"
+      },
+      {
+        "id": "B",
+        "text": "Tốt, xấu và không đổi lãi suất"
+      },
+      {
+        "id": "C",
+        "text": "Doanh thu, chi phí và khấu hao"
+      },
+      {
+        "id": "D",
+        "text": "Ngắn hạn, trung hạn và dài hạn"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Rủi ro dòng tiền",
+      "formula": "",
+      "solution": [
+        "Slide 41 yêu cầu ước tính dòng tiền trong ba tình huống bi quan, bình thường và lạc quan."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q080",
+    "chapter": 1,
+    "topic": "Rủi ro dự án",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Nếu hai thị trường có dòng tiền kỳ vọng tương tự nhưng độ bất định khác nhau, yếu tố nào cần được xem xét thêm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mức độ rủi ro của dòng tiền"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ số lượng chi nhánh"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ giá trị sổ sách của máy móc"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ tên quốc gia"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Rủi ro dự án",
+      "formula": "",
+      "solution": [
+        "Ví dụ trang 41 đặt hai thị trường có mức độ an toàn/rủi ro khác nhau để nhấn mạnh rủi ro dòng tiền."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        41
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q081",
+    "chapter": 1,
+    "topic": "Mục tiêu tài chính",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Mục tiêu nào sau đây được liệt kê trong nhóm mục tiêu tài chính có thể có ở slide 42?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tối đa hóa số lượng khoản vay"
+      },
+      {
+        "id": "B",
+        "text": "Tăng số lượng phòng ban bất kể chi phí"
+      },
+      {
+        "id": "C",
+        "text": "Loại bỏ toàn bộ cổ đông"
+      },
+      {
+        "id": "D",
+        "text": "Tránh kiệt quệ tài chính và phá sản"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Mục tiêu tài chính",
+      "formula": "",
+      "solution": [
+        "Slide 42 liệt kê sự tồn tại, tránh kiệt quệ tài chính/phá sản, cạnh tranh, doanh số, giảm chi phí, lợi nhuận và tăng trưởng."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        42
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q082",
+    "chapter": 1,
+    "topic": "Mục tiêu tài chính",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide 43, mục tiêu của nhà quản trị tài chính khi hành động vì lợi ích tốt nhất của cổ đông là gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tối đa hóa giá trị hiện tại của mỗi cổ phần đang lưu hành"
+      },
+      {
+        "id": "B",
+        "text": "Tối đa hóa số lượng nhân viên"
+      },
+      {
+        "id": "C",
+        "text": "Tối đa hóa tài sản kế toán bất kể hiệu quả"
+      },
+      {
+        "id": "D",
+        "text": "Tối đa hóa doanh thu bất kể chi phí"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Mục tiêu tài chính",
+      "formula": "",
+      "solution": [
+        "Slide 43 xác định mục tiêu là tối đa hóa giá trị hiện tại của mỗi cổ phần đang lưu hành."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        43
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q083",
+    "chapter": 1,
+    "topic": "Mục tiêu tài chính",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Mục tiêu tối đa hóa giá trị cổ phần có cho phép nhà quản trị thực hiện hành vi trái pháp luật hoặc phi đạo đức không?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Có, nếu lợi nhuận kế toán tăng"
+      },
+      {
+        "id": "B",
+        "text": "Có, nếu giá cổ phiếu tăng"
+      },
+      {
+        "id": "C",
+        "text": "Có, nếu cổ đông đa số đồng ý"
+      },
+      {
+        "id": "D",
+        "text": "Không"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Mục tiêu tài chính",
+      "formula": "",
+      "solution": [
+        "Slide 43 nói rõ mục tiêu tối đa hóa giá trị không hàm ý thực hiện hành vi phạm pháp hoặc phi đạo đức."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        43
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q084",
+    "chapter": 1,
+    "topic": "Quan hệ đại diện",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong quan hệ đại diện được định nghĩa ở slide 44, cổ đông giữ vai trò nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Người được ủy nhiệm (agent)"
+      },
+      {
+        "id": "B",
+        "text": "Người ủy nhiệm (principal)"
+      },
+      {
+        "id": "C",
+        "text": "Người kiểm toán"
+      },
+      {
+        "id": "D",
+        "text": "Chủ nợ"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Quan hệ đại diện",
+      "formula": "",
+      "solution": [
+        "Slide 44 định nghĩa quan hệ giữa cổ đông (principal) và nhà quản trị (agent)."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q085",
+    "chapter": 1,
+    "topic": "Quan hệ đại diện",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong quan hệ đại diện giữa cổ đông và nhà quản trị, nhà quản trị là ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Người ủy nhiệm (principal)"
+      },
+      {
+        "id": "B",
+        "text": "Khách hàng"
+      },
+      {
+        "id": "C",
+        "text": "Chủ nợ có bảo đảm"
+      },
+      {
+        "id": "D",
+        "text": "Người được ủy nhiệm (agent)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Quan hệ đại diện",
+      "formula": "",
+      "solution": [
+        "Nhà quản trị được cổ đông ủy quyền điều hành doanh nghiệp, nên là agent."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q086",
+    "chapter": 1,
+    "topic": "Vấn đề đại diện",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Agency problem phát sinh từ nguyên nhân cốt lõi nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mâu thuẫn lợi ích giữa người ủy nhiệm và người được ủy nhiệm"
+      },
+      {
+        "id": "B",
+        "text": "Sự khác biệt giữa tài sản ngắn hạn và dài hạn"
+      },
+      {
+        "id": "C",
+        "text": "Việc doanh nghiệp có nhiều chi nhánh"
+      },
+      {
+        "id": "D",
+        "text": "Sự khác biệt giữa doanh thu và lợi nhuận gộp"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Vấn đề đại diện",
+      "formula": "",
+      "solution": [
+        "Slide 44 định nghĩa agency problem là xung đột lợi ích giữa principal và agent."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        44
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q087",
+    "chapter": 1,
+    "topic": "Động lực nhà quản trị",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Theo slide 45, yếu tố nào ảnh hưởng đến việc nhà quản trị có hành động vì lợi ích cổ đông hay không?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tỷ lệ hàng tồn kho"
+      },
+      {
+        "id": "B",
+        "text": "Tuổi đời của tài sản cố định"
+      },
+      {
+        "id": "C",
+        "text": "Mức độ gắn kết giữa mục tiêu nhà quản trị và mục tiêu cổ đông"
+      },
+      {
+        "id": "D",
+        "text": "Số lượng sản phẩm của đối thủ"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Động lực nhà quản trị",
+      "formula": "",
+      "solution": [
+        "Slide 45 nêu mức độ gắn kết mục tiêu là yếu tố thứ nhất, có thể chịu ảnh hưởng bởi lương thưởng và danh tiếng."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        45
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q088",
+    "chapter": 1,
+    "topic": "Lương thưởng quản lý",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao chế độ lương thưởng của nhà quản trị có thể giúp giảm xung đột đại diện?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì lương thưởng thay thế hội đồng quản trị"
+      },
+      {
+        "id": "B",
+        "text": "Vì có thể gắn lợi ích của nhà quản trị với kết quả và giá trị dành cho cổ đông"
+      },
+      {
+        "id": "C",
+        "text": "Vì lương thưởng làm cổ đông mất quyền biểu quyết"
+      },
+      {
+        "id": "D",
+        "text": "Vì lương thưởng loại bỏ hoàn toàn mọi rủi ro"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Lương thưởng quản lý",
+      "formula": "",
+      "solution": [
+        "Slide 45 đặt chế độ lương thưởng như một yếu tố gắn mục tiêu quản trị với lợi ích cổ đông."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        45
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q089",
+    "chapter": 1,
+    "topic": "Danh tiếng quản lý",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Ngoài lương thưởng, yếu tố cá nhân nào được slide nêu có thể tác động đến động cơ của nhà quản trị?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thành tựu và danh tiếng trong ngành"
+      },
+      {
+        "id": "B",
+        "text": "Số lượng nhà cung cấp"
+      },
+      {
+        "id": "C",
+        "text": "Số lượng tài khoản ngân hàng"
+      },
+      {
+        "id": "D",
+        "text": "Nơi cư trú của khách hàng"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Danh tiếng quản lý",
+      "formula": "",
+      "solution": [
+        "Slide 45 nhắc thành tựu và danh tiếng ngành như yếu tố ảnh hưởng động lực nhà quản trị."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        45
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q090",
+    "chapter": 1,
+    "topic": "Kiểm soát công ty",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Theo slide 46, quyền kiểm soát công ty cuối cùng nằm trong tay ai?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Khách hàng"
+      },
+      {
+        "id": "B",
+        "text": "Cổ đông"
+      },
+      {
+        "id": "C",
+        "text": "Ngân hàng cho vay ngắn hạn"
+      },
+      {
+        "id": "D",
+        "text": "Nhà cung cấp"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": {
+      "concept": "Kiểm soát công ty",
+      "formula": "",
+      "solution": [
+        "Slide 46 nói quyền kiểm soát công ty nằm trong tay cổ đông thông qua bầu HĐQT."
+      ],
+      "conclusion": "Đáp án đúng: B."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        46
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q091",
+    "chapter": 1,
+    "topic": "Kiểm soát công ty",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Cổ đông thực hiện quyền kiểm soát đối với ban quản lý thông qua cơ chế nào được nêu trong slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bầu hội đồng quản trị; HĐQT có thể thuê và sa thải nhà quản lý"
+      },
+      {
+        "id": "B",
+        "text": "Trực tiếp phê duyệt từng hóa đơn mua hàng"
+      },
+      {
+        "id": "C",
+        "text": "Bầu khách hàng làm CEO"
+      },
+      {
+        "id": "D",
+        "text": "Tự động thay thế cơ quan thuế"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Kiểm soát công ty",
+      "formula": "",
+      "solution": [
+        "Slide 46 mô tả cổ đông bầu HĐQT, và HĐQT thuê hoặc sa thải nhà quản lý."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        46
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q092",
+    "chapter": 1,
+    "topic": "Proxy fight",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Proxy fight được hiểu là gì theo slide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuộc đình công của người lao động"
+      },
+      {
+        "id": "B",
+        "text": "Hoạt động mua lại hàng tồn kho"
+      },
+      {
+        "id": "C",
+        "text": "Tranh chấp với nhà cung cấp về giá"
+      },
+      {
+        "id": "D",
+        "text": "Một nhóm kêu gọi sự ủy quyền biểu quyết để thay thế HĐQT hiện hữu"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Proxy fight",
+      "formula": "",
+      "solution": [
+        "Slide 46 định nghĩa proxy fight là việc vận động proxy để thay thế HĐQT hiện hữu và qua đó thay nhà quản trị."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        46
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q093",
+    "chapter": 1,
+    "topic": "Takeover",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Trong bối cảnh kiểm soát doanh nghiệp, takeover được nhắc đến như cơ chế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thâu tóm doanh nghiệp"
+      },
+      {
+        "id": "B",
+        "text": "Ghi nhận doanh thu"
+      },
+      {
+        "id": "C",
+        "text": "Phân loại tài sản cố định"
+      },
+      {
+        "id": "D",
+        "text": "Tăng vốn lưu động"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Takeover",
+      "formula": "",
+      "solution": [
+        "Slide 46 liệt kê takeover bên cạnh proxy fight như một cơ chế kiểm soát doanh nghiệp."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        46
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q094",
+    "chapter": 1,
+    "topic": "Người liên quan",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Stakeholders theo định nghĩa trong slide là nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chỉ ngân hàng và trái chủ"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ các cổ đông phổ thông"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ ban giám đốc"
+      },
+      {
+        "id": "D",
+        "text": "Những bên có quyền lợi liên quan đến dòng tiền doanh nghiệp nhưng không phải cổ đông hoặc chủ nợ"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Người liên quan",
+      "formula": "",
+      "solution": [
+        "Slide 47 định nghĩa stakeholders là những bên có thể đòi hỏi quyền lợi trên dòng tiền nhưng không phải cổ đông hoặc chủ nợ."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        47
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q095",
+    "chapter": 1,
+    "topic": "Người liên quan",
+    "difficulty": "EASY",
+    "type": "CONCEPT",
+    "question": "Nhóm nào sau đây được slide nêu là ví dụ về stakeholders?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nhân viên, khách hàng và nhà cung cấp"
+      },
+      {
+        "id": "B",
+        "text": "Chỉ cơ quan thuế"
+      },
+      {
+        "id": "C",
+        "text": "Chỉ cổ đông và chủ nợ"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ hội đồng quản trị"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": {
+      "concept": "Người liên quan",
+      "formula": "",
+      "solution": [
+        "Slide 47 liệt kê nhân viên, khách hàng và nhà cung cấp."
+      ],
+      "conclusion": "Đáp án đúng: A."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        47
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q096",
+    "chapter": 1,
+    "topic": "Tài trợ và bảng cân đối",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Vì sao doanh nghiệp phải huy động đủ tiền trước khi thực hiện đầu tư?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì cổ đông không được góp vốn sau đầu tư"
+      },
+      {
+        "id": "B",
+        "text": "Vì doanh thu chỉ được ghi nhận sau khi đầu tư"
+      },
+      {
+        "id": "C",
+        "text": "Vì tài sản/dự án cần được tài trợ bằng các nguồn vốn của doanh nghiệp"
+      },
+      {
+        "id": "D",
+        "text": "Vì tài sản không thể tạo ra dòng tiền"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Tài trợ và bảng cân đối",
+      "formula": "",
+      "solution": [
+        "Slide 6 nêu doanh nghiệp cần huy động đủ tiền để trang trải hoạt động đầu tư trước khi thực hiện."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q097",
+    "chapter": 1,
+    "topic": "Vốn cổ phần và chủ nợ",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Nếu tổng tài sản không đổi nhưng tổng nợ tăng, vốn cổ phần theo phương trình trên slide sẽ thay đổi thế nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luôn bằng tổng nợ"
+      },
+      {
+        "id": "B",
+        "text": "Không thay đổi"
+      },
+      {
+        "id": "C",
+        "text": "Tăng lên"
+      },
+      {
+        "id": "D",
+        "text": "Giảm xuống"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": {
+      "concept": "Vốn cổ phần và chủ nợ",
+      "formula": "",
+      "solution": [
+        "Vốn cổ phần = Tổng tài sản − Tổng nợ. Khi tài sản cố định và nợ tăng, phần chênh lệch dành cho vốn chủ giảm."
+      ],
+      "conclusion": "Đáp án đúng: D."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        6
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q098",
+    "chapter": 1,
+    "topic": "Nguyên lý đầu tư",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một dự án có tỷ suất sinh lời dự kiến thấp hơn hurdle rate phù hợp với rủi ro. Theo nguyên lý đầu tư, doanh nghiệp nên làm gì?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Giảm hurdle rate xuống bằng 0"
+      },
+      {
+        "id": "B",
+        "text": "Bắt buộc đầu tư vì có lợi nhuận kế toán dương"
+      },
+      {
+        "id": "C",
+        "text": "Không nên đầu tư vào dự án đó"
+      },
+      {
+        "id": "D",
+        "text": "Chỉ cần tăng số lượng nhân viên"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Nguyên lý đầu tư",
+      "formula": "",
+      "solution": [
+        "Nguyên lý đầu tư yêu cầu tỷ suất sinh lời dự án lớn hơn hurdle rate; thấp hơn ngưỡng thì không đạt yêu cầu."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        11
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q099",
+    "chapter": 1,
+    "topic": "Cấu trúc sở hữu",
+    "difficulty": "HARD",
+    "type": "CONCEPT",
+    "question": "Vì sao corporation có thể phù hợp hơn partnership khi cần huy động vốn lớn?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vì mọi cổ đông đều chịu trách nhiệm vô hạn"
+      },
+      {
+        "id": "B",
+        "text": "Vì corporation không cần điều lệ"
+      },
+      {
+        "id": "C",
+        "text": "Quyền sở hữu có thể chuyển nhượng dễ dàng và công ty tồn tại độc lập với chủ sở hữu"
+      },
+      {
+        "id": "D",
+        "text": "Vì corporation không phải nộp thuế"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Cấu trúc sở hữu",
+      "formula": "",
+      "solution": [
+        "Các lợi thế ở trang 34 gồm chuyển nhượng quyền sở hữu, đời sống vô hạn và trách nhiệm hữu hạn, hỗ trợ huy động vốn."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        34
+      ]
+    }
+  },
+  {
+    "id": "CH01_Q100",
+    "chapter": 1,
+    "topic": "Người liên quan và mục tiêu",
+    "difficulty": "MEDIUM",
+    "type": "CONCEPT",
+    "question": "Một nhà cung cấp có quyền lợi hợp đồng gắn với dòng tiền doanh nghiệp nhưng không sở hữu cổ phần và không phải chủ nợ. Theo định nghĩa slide, bên này thuộc nhóm nào?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Principal"
+      },
+      {
+        "id": "B",
+        "text": "Cổ đông kiểm soát"
+      },
+      {
+        "id": "C",
+        "text": "Stakeholder"
+      },
+      {
+        "id": "D",
+        "text": "Agent"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": {
+      "concept": "Người liên quan và mục tiêu",
+      "formula": "",
+      "solution": [
+        "Theo định nghĩa trang 47, stakeholder có thể là nhân viên, khách hàng, nhà cung cấp và không phải cổ đông/chủ nợ."
+      ],
+      "conclusion": "Đáp án đúng: C."
+    },
+    "source": {
+      "chapter": 1,
+      "pages": [
+        47
+      ]
+    }
+  }
+]
