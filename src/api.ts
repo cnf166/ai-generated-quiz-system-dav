@@ -335,22 +335,34 @@ export async function apiSaveChapterQuestions(
   chapterNum: number,
   title: string,
   subjectName: string,
-  questions: NormalizedRawQuestion[]
-): Promise<{ ok: boolean; file?: string; subjects?: SubjectMeta[]; error?: string }> {
+  questions: NormalizedRawQuestion[],
+  mode: 'replace' | 'append' = 'replace'
+): Promise<{
+  ok: boolean;
+  file?: string;
+  count?: number;
+  added?: number;
+  subjects?: SubjectMeta[];
+  error?: string;
+}> {
   const res = await fetch(`/api/subjects/${encodeURIComponent(slug)}/chapters/${chapterNum}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ title, subjectName, questions }),
+    body: JSON.stringify({ title, subjectName, questions, mode }),
   });
   const payload = (await res.json()) as {
     ok?: boolean;
     file?: string;
+    count?: number;
+    added?: number;
     subjects?: SubjectMeta[];
     error?: string;
   };
   return {
     ok: Boolean(res.ok && payload.ok),
     file: payload.file,
+    count: payload.count,
+    added: payload.added,
     subjects: payload.subjects,
     error: payload.error,
   };

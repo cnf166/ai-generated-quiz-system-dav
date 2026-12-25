@@ -41,7 +41,7 @@ Bạn không cần mở Notepad hay sửa tay file JSON. Mở web bằng `start.
 2. **Lấy prompt gửi cho AI:** chọn môn vừa tạo, nhập số chương, tên chương và số câu (nên tạo 50 đến 75 câu mỗi lần), rồi bấm **Sao chép prompt**. Tải slide hoặc PDF chương đó lên ChatGPT, Gemini hoặc Claude và dán prompt vào. Muốn tạo thêm bảng công thức/khái niệm cho môn đó, chọn mục **Bảng công thức** ở Bước 1.
 3. **Kiểm tra và lưu thẳng vào máy:** dán đoạn JSON AI trả về vào ô Bước 2 rồi bấm **Kiểm tra JSON**. Web tự phân biệt là câu hỏi trắc nghiệm hay bảng công thức, rồi lưu thẳng vào `data/<ma-mon>/questions_chapter_X.json` hoặc ghép tự động vào `data/<ma-mon>/subject.json` (không cần mở file tự sửa).
 
-Nếu một chương dài và phải tạo 2 hoặc 3 đợt, bạn chọn chế độ **Tạo đợt tiếp** ở Bước 1 để AI viết nối tiếp mà không bị lặp câu.
+Nếu một chương dài và phải tạo 2 hoặc 3 đợt, bạn chọn chế độ **Tạo đợt tiếp** ở Bước 1, rồi ở Bước 2 bấm **Nối thêm vào Chương X hiện có** để web tự nối thêm câu hỏi mới vào cuối chương mà không ghi đè đợt trước.
 
 ## Chuyển môn và quản lý tiến độ
 

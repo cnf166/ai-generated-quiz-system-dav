@@ -251,9 +251,37 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                 if not isinstance(questions_list, list) or not questions_list:
                     raise ValueError("Danh sách câu hỏi phải là mảng không rỗng.")
 
+                mode = str(data.get("mode", "replace")).strip().lower()
                 ch_title = str(data.get("title", "")).strip()
                 q_path = os.path.join(sdir, f"questions_chapter_{ch_num}.json")
-                write_json(q_path, questions_list)
+
+                if mode == "append" and os.path.exists(q_path):
+                    existing_qs = read_json(q_path, [])
+                    if not isinstance(existing_qs, list):
+                        existing_qs = []
+                    used_ids = {str(q.get("id", "")) for q in existing_qs if isinstance(q, dict)}
+                    next_num = len(existing_qs) + 1
+                    appended_qs = []
+                    for item in questions_list:
+                        if not isinstance(item, dict):
+                            continue
+                        copied = dict(item)
+                        qid = str(copied.get("id", "")).strip()
+                        if not qid or qid in used_ids:
+                            while f"CH{ch_num:02d}_Q{next_num:03d}" in used_ids:
+                                next_num += 1
+                            qid = f"CH{ch_num:02d}_Q{next_num:03d}"
+                            copied["id"] = qid
+                            next_num += 1
+                        used_ids.add(qid)
+                        appended_qs.append(copied)
+                    final_questions = existing_qs + appended_qs
+                    added_count = len(appended_qs)
+                else:
+                    final_questions = questions_list
+                    added_count = len(questions_list)
+
+                write_json(q_path, final_questions)
 
                 # Ensure subject.json exists
                 meta_path = os.path.join(sdir, "subject.json")
@@ -276,9 +304,9 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                 updated = False
                 for entry in chapters:
                     if Number_eq(entry.get("id"), ch_num):
-                        if ch_title:
+                        if ch_title and ch_title != f"Chương {ch_num}":
                             entry["title"] = ch_title
-                        entry["count"] = len(questions_list)
+                        entry["count"] = len(final_questions)
                         updated = True
                         break
                 if not updated:
@@ -288,7 +316,7 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                             "title": ch_title or f"Chương {ch_num}",
                             "desc": "",
                             "topics": [],
-                            "count": len(questions_list),
+                            "count": len(final_questions),
                         }
                     )
                 chapters.sort(key=lambda c: int(c.get("id", 0)))
@@ -300,7 +328,9 @@ class QuizRequestHandler(http.server.SimpleHTTPRequestHandler):
                     {
                         "ok": True,
                         "file": f"data/{slug}/questions_chapter_{ch_num}.json",
-                        "count": len(questions_list),
+                        "count": len(final_questions),
+                        "added": added_count,
+                        "mode": mode,
                         "chapters": chapters,
                         "subjects": subjects,
                     },

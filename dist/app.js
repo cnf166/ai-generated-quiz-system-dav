@@ -617,16 +617,18 @@
     const payload = await res.json();
     return { ok: Boolean(res.ok && payload.ok), subjects: payload.subjects, error: payload.error };
   }
-  async function apiSaveChapterQuestions(slug, chapterNum, title, subjectName, questions) {
+  async function apiSaveChapterQuestions(slug, chapterNum, title, subjectName, questions, mode = "replace") {
     const res = await fetch(`/api/subjects/${encodeURIComponent(slug)}/chapters/${chapterNum}`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ title, subjectName, questions })
+      body: JSON.stringify({ title, subjectName, questions, mode })
     });
     const payload = await res.json();
     return {
       ok: Boolean(res.ok && payload.ok),
       file: payload.file,
+      count: payload.count,
+      added: payload.added,
       subjects: payload.subjects,
       error: payload.error
     };
@@ -1917,7 +1919,7 @@ M\u1EABu m\u1ED7i c\xE2u:
   function runImportValidation() {
     const statusEl = $("#migCheckStatus");
     const importBtn = $("#migImportChapterBtn");
-    const appendBtn = $("#migAppendFormulasBtn");
+    const appendBtn = $("#migAppendBtn");
     const dlBtn = $("#migDownloadChapterBtn");
     const inputEl = $("#migJsonInput");
     if (!statusEl || !importBtn || !appendBtn || !dlBtn || !inputEl) return;
@@ -1927,6 +1929,7 @@ M\u1EABu m\u1ED7i c\xE2u:
     if (!res.ok) {
       app.validatedImport = null;
       importBtn.disabled = true;
+      importBtn.className = "btn btn-primary btn-sm";
       appendBtn.disabled = true;
       appendBtn.classList.add("hidden");
       dlBtn.disabled = true;
@@ -1937,23 +1940,149 @@ M\u1EABu m\u1ED7i c\xE2u:
     app.validatedImport = res;
     importBtn.disabled = false;
     dlBtn.disabled = false;
+    const isTargetActive = targetMeta.id === app.activeSubjectId;
     if (res.kind === "formulas") {
       const s2 = res.stats;
-      appendBtn.classList.remove("hidden");
-      appendBtn.disabled = false;
-      importBtn.textContent = app.serverWritable ? `L\u01B0u b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o data/${targetMeta.id}/subject.json` : `L\u01B0u b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o tr\xECnh duy\u1EC7t (${s2.total} m\u1EE5c)`;
+      const existingCount2 = isTargetActive ? app.formulas.length : -1;
+      const showAppend2 = existingCount2 !== 0;
+      if (showAppend2) {
+        appendBtn.classList.remove("hidden");
+        appendBtn.disabled = false;
+        appendBtn.className = "btn btn-primary btn-sm";
+        appendBtn.textContent = existingCount2 > 0 ? `N\u1ED1i th\xEAm v\xE0o c\xF4ng th\u1EE9c (hi\u1EC7n c\xF3 ${existingCount2} m\u1EE5c)` : "N\u1ED1i th\xEAm v\xE0o b\u1EA3ng c\xF4ng th\u1EE9c hi\u1EC7n c\xF3";
+        importBtn.className = "btn btn-danger-outline btn-sm";
+        importBtn.textContent = app.serverWritable ? `Ghi \u0111\xE8 to\xE0n b\u1ED9 data/${targetMeta.id}/subject.json` : `Ghi \u0111\xE8 b\u1EA3ng c\xF4ng th\u1EE9c (${s2.total} m\u1EE5c)`;
+      } else {
+        appendBtn.classList.add("hidden");
+        appendBtn.disabled = true;
+        importBtn.className = "btn btn-primary btn-sm";
+        importBtn.textContent = app.serverWritable ? `L\u01B0u b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o data/${targetMeta.id}/subject.json` : `L\u01B0u b\u1EA3ng c\xF4ng th\u1EE9c v\xE0o tr\xECnh duy\u1EC7t (${s2.total} m\u1EE5c)`;
+      }
       dlBtn.textContent = "T\u1EA3i file subject.json";
       statusEl.className = "cfg-pool-hint mt-12";
-      statusEl.textContent = `H\u1EE3p l\u1EC7 (B\u1EA3ng c\xF4ng th\u1EE9c): ${s2.total} m\u1EE5c (Ch\u01B0\u01A1ng ${s2.chapters.join(", ")}) cho m\xF4n ${targetMeta.name}. B\u1EA5m l\u01B0u \u0111\u1EC3 t\u1EF1 \u0111\u1ED9ng gh\xE9p v\xE0o subject.json.`;
+      statusEl.textContent = `H\u1EE3p l\u1EC7 (B\u1EA3ng c\xF4ng th\u1EE9c): ${s2.total} m\u1EE5c (Ch\u01B0\u01A1ng ${s2.chapters.join(", ")}) cho m\xF4n ${targetMeta.name}.${showAppend2 ? ' Ch\u1ECDn "N\u1ED1i th\xEAm" \u0111\u1EC3 gi\u1EEF c\xF4ng th\u1EE9c c\u0169 ho\u1EB7c "Ghi \u0111\xE8" \u0111\u1EC3 thay to\xE0n b\u1ED9.' : ""}`;
       return;
     }
     const s = res.stats;
-    appendBtn.classList.add("hidden");
-    appendBtn.disabled = true;
-    importBtn.textContent = app.serverWritable ? `L\u01B0u v\xE0o data/${targetMeta.id}/questions_chapter_${s.targetCh}.json` : `N\u1EA1p Ch\u01B0\u01A1ng ${s.targetCh} v\xE0o tr\xECnh duy\u1EC7t (${s.total} c\xE2u)`;
+    const existingCount = isTargetActive ? app.questions.filter((q) => q.ch === s.targetCh).length : -1;
+    const showAppend = existingCount !== 0;
+    if (showAppend) {
+      appendBtn.classList.remove("hidden");
+      appendBtn.disabled = false;
+      appendBtn.className = "btn btn-primary btn-sm";
+      appendBtn.textContent = existingCount > 0 ? `N\u1ED1i th\xEAm v\xE0o Ch\u01B0\u01A1ng ${s.targetCh} (hi\u1EC7n c\xF3 ${existingCount} c\xE2u)` : `N\u1ED1i th\xEAm v\xE0o Ch\u01B0\u01A1ng ${s.targetCh} hi\u1EC7n c\xF3`;
+      importBtn.className = "btn btn-danger-outline btn-sm";
+      importBtn.textContent = app.serverWritable ? `Ghi \u0111\xE8 to\xE0n b\u1ED9 questions_chapter_${s.targetCh}.json` : `Ghi \u0111\xE8 Ch\u01B0\u01A1ng ${s.targetCh} (${s.total} c\xE2u)`;
+    } else {
+      appendBtn.classList.add("hidden");
+      appendBtn.disabled = true;
+      importBtn.className = "btn btn-primary btn-sm";
+      importBtn.textContent = app.serverWritable ? `L\u01B0u v\xE0o data/${targetMeta.id}/questions_chapter_${s.targetCh}.json` : `N\u1EA1p Ch\u01B0\u01A1ng ${s.targetCh} v\xE0o tr\xECnh duy\u1EC7t (${s.total} c\xE2u)`;
+    }
     dlBtn.textContent = `T\u1EA3i file questions_chapter_${s.targetCh}.json`;
     statusEl.className = "cfg-pool-hint mt-12";
     statusEl.textContent = `H\u1EE3p l\u1EC7 (C\xE2u h\u1ECFi tr\u1EAFc nghi\u1EC7m): ${s.total} c\xE2u (Ch\u01B0\u01A1ng ${s.chapters.join(", ")}) \xB7 ${s.easy} D\u1EC5 / ${s.medium} Trung b\xECnh / ${s.hard} Kh\xF3 \xB7 ${s.concept} CONCEPT / ${s.calc} CALCULATION.`;
+  }
+  async function saveValidatedQuestions(mode, deps) {
+    if (!app.validatedImport || app.validatedImport.kind !== "questions") return;
+    const targetMeta = getSelectedTargetSubject();
+    const slug = targetMeta.id;
+    const targetCh = app.validatedImport.stats.targetCh;
+    const chTitle = ($("#migChapterTitle")?.value || "").trim() || `Ch\u01B0\u01A1ng ${targetCh}`;
+    const incoming = app.validatedImport.items.map((q) => ({
+      ...q,
+      chapter: targetCh
+    }));
+    if (app.serverWritable) {
+      try {
+        const res = await apiSaveChapterQuestions(
+          slug,
+          targetCh,
+          chTitle,
+          targetMeta.name,
+          incoming,
+          mode
+        );
+        if (!res.ok) {
+          toast(res.error || "Kh\xF4ng ghi \u0111\u01B0\u1EE3c file JSON.");
+          return;
+        }
+        if (Array.isArray(res.subjects)) app.subjects = res.subjects;
+        await deps.switchSubject(slug);
+        const fileLabel = res.file || `data/${slug}/questions_chapter_${targetCh}.json`;
+        toast(
+          mode === "append" ? `\u0110\xE3 n\u1ED1i th\xEAm ${res.added ?? incoming.length} c\xE2u v\xE0o ${fileLabel} (t\u1ED5ng ${res.count ?? incoming.length} c\xE2u).` : `\u0110\xE3 l\u01B0u ${incoming.length} c\xE2u v\xE0o ${fileLabel}.`
+        );
+      } catch {
+        toast("L\u1ED7i k\u1EBFt n\u1ED1i t\u1EDBi serve.py khi l\u01B0u file ch\u01B0\u01A1ng.");
+      }
+    } else {
+      const map = loadBrowserSubjects();
+      if (!map[slug]) {
+        map[slug] = {
+          id: slug,
+          name: targetMeta.name,
+          shortName: targetMeta.shortName || targetMeta.name,
+          desc: targetMeta.desc || "",
+          formulas: slug === app.activeSubjectId ? [...app.formulas] : [],
+          chapters: slug === app.activeSubjectId ? [...app.chapters] : [],
+          chaptersData: {}
+        };
+      }
+      let finalItems = incoming;
+      if (mode === "append") {
+        const prevSaved = map[slug].chaptersData[String(targetCh)];
+        const existingList = Array.isArray(prevSaved) ? prevSaved : slug === app.activeSubjectId ? app.questions.filter((q) => q.ch === targetCh).map((q) => ({
+          id: q.code,
+          chapter: q.ch,
+          topic: q.topic,
+          difficulty: q.d === "D\u1EC5" ? "EASY" : q.d === "Kh\xF3" ? "HARD" : "MEDIUM",
+          type: q.type === "calculation" ? "CALCULATION" : "CONCEPT",
+          question: q.q,
+          options: q.o.map((text, idx2) => ({ id: "ABCD"[idx2] || String(idx2), text })),
+          correctAnswer: ["A", "B", "C", "D"][q.a] || "A",
+          explanation: {
+            concept: q.topic,
+            formula: q.formula,
+            solution: q.why ? [q.why] : [],
+            conclusion: `\u0110\xE1p \xE1n \u0111\xFAng: ${"ABCD"[q.a] || "A"}.`
+          },
+          source: q.source || { chapter: q.ch, pages: [] }
+        })) : [];
+        const usedIds = new Set(existingList.map((q) => q.id));
+        let nextNum = existingList.length + 1;
+        const dedupedIncoming = incoming.map((item) => {
+          let qid = item.id;
+          if (!qid || usedIds.has(qid)) {
+            while (usedIds.has(`CH${padNum(targetCh, 2)}_Q${padNum(nextNum, 3)}`)) nextNum++;
+            qid = `CH${padNum(targetCh, 2)}_Q${padNum(nextNum, 3)}`;
+            nextNum++;
+          }
+          usedIds.add(qid);
+          return { ...item, id: qid };
+        });
+        finalItems = [...existingList, ...dedupedIncoming];
+      }
+      map[slug].chaptersData[String(targetCh)] = finalItems;
+      const chList = Array.isArray(map[slug].chapters) ? [...map[slug].chapters] : [];
+      const idx = chList.findIndex((c) => Number(c.id) === targetCh);
+      if (idx >= 0) {
+        chList[idx] = {
+          ...chList[idx],
+          title: chTitle !== `Ch\u01B0\u01A1ng ${targetCh}` ? chTitle : chList[idx].title,
+          count: finalItems.length
+        };
+      } else {
+        chList.push({ id: targetCh, title: chTitle, desc: "", topics: [], count: finalItems.length });
+        chList.sort((a, b) => Number(a.id) - Number(b.id));
+      }
+      map[slug].chapters = chList;
+      if (!persistBrowserSubjects(map)) return;
+      await deps.switchSubject(slug);
+      toast(
+        mode === "append" ? `\u0110\xE3 n\u1ED1i th\xEAm ${incoming.length} c\xE2u v\xE0o Ch\u01B0\u01A1ng ${targetCh} (t\u1ED5ng ${finalItems.length} c\xE2u) tr\xEAn tr\xECnh duy\u1EC7t.` : `\u0110\xE3 n\u1EA1p ${incoming.length} c\xE2u v\xE0o Ch\u01B0\u01A1ng ${targetCh} (${targetMeta.name}) tr\xEAn tr\xECnh duy\u1EC7t.`
+      );
+    }
   }
   async function saveValidatedFormulas(mode, deps) {
     if (!app.validatedImport || app.validatedImport.kind !== "formulas") return;
@@ -2159,7 +2288,7 @@ M\u1EABu m\u1ED7i c\xE2u:
     $("#migJsonInput")?.addEventListener("input", () => {
       app.validatedImport = null;
       const importBtn = $("#migImportChapterBtn");
-      const appendBtn = $("#migAppendFormulasBtn");
+      const appendBtn = $("#migAppendBtn");
       const dlBtn = $("#migDownloadChapterBtn");
       if (importBtn) importBtn.disabled = true;
       if (appendBtn) {
@@ -2169,63 +2298,34 @@ M\u1EABu m\u1ED7i c\xE2u:
       if (dlBtn) dlBtn.disabled = true;
     });
     $("#migValidateBtn")?.addEventListener("click", runImportValidation);
-    $("#migAppendFormulasBtn")?.addEventListener("click", async () => {
-      await saveValidatedFormulas("append", deps);
+    $("#migAppendBtn")?.addEventListener("click", async () => {
+      if (!app.validatedImport?.ok) return;
+      if (app.validatedImport.kind === "formulas") {
+        await saveValidatedFormulas("append", deps);
+      } else {
+        await saveValidatedQuestions("append", deps);
+      }
     });
     $("#migImportChapterBtn")?.addEventListener("click", async () => {
       if (!app.validatedImport?.ok) return;
+      const targetMeta = getSelectedTargetSubject();
+      const isTargetActive = targetMeta.id === app.activeSubjectId;
       if (app.validatedImport.kind === "formulas") {
+        const existing2 = isTargetActive ? app.formulas.length : -1;
+        if (existing2 !== 0) {
+          const msg = existing2 > 0 ? `M\xF4n ${targetMeta.name} hi\u1EC7n c\xF3 ${existing2} c\xF4ng th\u1EE9c. Ghi \u0111\xE8 s\u1EBD x\xF3a to\xE0n b\u1ED9 v\xE0 thay b\u1EB1ng ${app.validatedImport.formulas.length} c\xF4ng th\u1EE9c m\u1EDBi (b\u1EA5m H\u1EE7y n\u1EBFu b\u1EA1n mu\u1ED1n d\xF9ng n\xFAt N\u1ED1i th\xEAm). Ti\u1EBFp t\u1EE5c ghi \u0111\xE8?` : `Ghi \u0111\xE8 to\xE0n b\u1ED9 b\u1EA3ng c\xF4ng th\u1EE9c c\u1EE7a m\xF4n ${targetMeta.name} b\u1EB1ng ${app.validatedImport.formulas.length} c\xF4ng th\u1EE9c m\u1EDBi?`;
+          if (!confirm(msg)) return;
+        }
         await saveValidatedFormulas("replace", deps);
         return;
       }
-      const targetMeta = getSelectedTargetSubject();
-      const slug = targetMeta.id;
-      const targetCh = app.validatedImport.stats.targetCh;
-      const chTitle = ($("#migChapterTitle")?.value || "").trim() || `Ch\u01B0\u01A1ng ${targetCh}`;
-      const incoming = app.validatedImport.items.map((q) => ({
-        ...q,
-        chapter: targetCh
-      }));
-      if (app.serverWritable) {
-        try {
-          const res = await apiSaveChapterQuestions(slug, targetCh, chTitle, targetMeta.name, incoming);
-          if (!res.ok) {
-            toast(res.error || "Kh\xF4ng ghi \u0111\u01B0\u1EE3c file JSON.");
-            return;
-          }
-          if (Array.isArray(res.subjects)) app.subjects = res.subjects;
-          await deps.switchSubject(slug);
-          toast(`\u0110\xE3 l\u01B0u ${incoming.length} c\xE2u v\xE0o ${res.file || `data/${slug}/questions_chapter_${targetCh}.json`}`);
-        } catch {
-          toast("L\u1ED7i k\u1EBFt n\u1ED1i t\u1EDBi serve.py khi l\u01B0u file ch\u01B0\u01A1ng.");
-        }
-      } else {
-        const map = loadBrowserSubjects();
-        if (!map[slug]) {
-          map[slug] = {
-            id: slug,
-            name: targetMeta.name,
-            shortName: targetMeta.shortName || targetMeta.name,
-            desc: targetMeta.desc || "",
-            formulas: slug === app.activeSubjectId ? [...app.formulas] : [],
-            chapters: slug === app.activeSubjectId ? [...app.chapters] : [],
-            chaptersData: {}
-          };
-        }
-        map[slug].chaptersData[String(targetCh)] = incoming;
-        const chList = Array.isArray(map[slug].chapters) ? [...map[slug].chapters] : [];
-        const idx = chList.findIndex((c) => Number(c.id) === targetCh);
-        if (idx >= 0) {
-          chList[idx] = { ...chList[idx], title: chTitle, count: incoming.length };
-        } else {
-          chList.push({ id: targetCh, title: chTitle, desc: "", topics: [], count: incoming.length });
-          chList.sort((a, b) => Number(a.id) - Number(b.id));
-        }
-        map[slug].chapters = chList;
-        if (!persistBrowserSubjects(map)) return;
-        await deps.switchSubject(slug);
-        toast(`\u0110\xE3 n\u1EA1p ${incoming.length} c\xE2u v\xE0o Ch\u01B0\u01A1ng ${targetCh} (${targetMeta.name}) tr\xEAn tr\xECnh duy\u1EC7t.`);
+      const ch = app.validatedImport.stats.targetCh;
+      const existing = isTargetActive ? app.questions.filter((q) => q.ch === ch).length : -1;
+      if (existing !== 0) {
+        const msg = existing > 0 ? `Ch\u01B0\u01A1ng ${ch} hi\u1EC7n c\xF3 ${existing} c\xE2u h\u1ECFi. Ghi \u0111\xE8 s\u1EBD thay to\xE0n b\u1ED9 b\u1EB1ng ${app.validatedImport.items.length} c\xE2u m\u1EDBi (b\u1EA5m H\u1EE7y n\u1EBFu b\u1EA1n mu\u1ED1n d\xF9ng n\xFAt N\u1ED1i th\xEAm). Ti\u1EBFp t\u1EE5c ghi \u0111\xE8?` : `Ghi \u0111\xE8 to\xE0n b\u1ED9 Ch\u01B0\u01A1ng ${ch} c\u1EE7a m\xF4n ${targetMeta.name} b\u1EB1ng ${app.validatedImport.items.length} c\xE2u m\u1EDBi?`;
+        if (!confirm(msg)) return;
       }
+      await saveValidatedQuestions("replace", deps);
     });
     $("#migDownloadChapterBtn")?.addEventListener("click", () => {
       if (!app.validatedImport?.ok) return;

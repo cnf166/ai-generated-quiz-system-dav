@@ -467,7 +467,7 @@ function validateImportedJson(rawText: string): ImportValidationResult {
 function runImportValidation(): void {
   const statusEl = $('#migCheckStatus');
   const importBtn = $<HTMLButtonElement>('#migImportChapterBtn');
-  const appendBtn = $<HTMLButtonElement>('#migAppendFormulasBtn');
+  const appendBtn = $<HTMLButtonElement>('#migAppendBtn');
   const dlBtn = $<HTMLButtonElement>('#migDownloadChapterBtn');
   const inputEl = $<HTMLTextAreaElement>('#migJsonInput');
   if (!statusEl || !importBtn || !appendBtn || !dlBtn || !inputEl) return;
@@ -479,6 +479,7 @@ function runImportValidation(): void {
   if (!res.ok) {
     app.validatedImport = null;
     importBtn.disabled = true;
+    importBtn.className = 'btn btn-primary btn-sm';
     appendBtn.disabled = true;
     appendBtn.classList.add('hidden');
     dlBtn.disabled = true;
@@ -491,29 +492,193 @@ function runImportValidation(): void {
   importBtn.disabled = false;
   dlBtn.disabled = false;
 
+  const isTargetActive = targetMeta.id === app.activeSubjectId;
+
   if (res.kind === 'formulas') {
     const s = res.stats;
-    appendBtn.classList.remove('hidden');
-    appendBtn.disabled = false;
-    importBtn.textContent = app.serverWritable
-      ? `Lưu bảng công thức vào data/${targetMeta.id}/subject.json`
-      : `Lưu bảng công thức vào trình duyệt (${s.total} mục)`;
+    const existingCount = isTargetActive ? app.formulas.length : -1;
+    const showAppend = existingCount !== 0;
+
+    if (showAppend) {
+      appendBtn.classList.remove('hidden');
+      appendBtn.disabled = false;
+      appendBtn.className = 'btn btn-primary btn-sm';
+      appendBtn.textContent =
+        existingCount > 0
+          ? `Nối thêm vào công thức (hiện có ${existingCount} mục)`
+          : 'Nối thêm vào bảng công thức hiện có';
+
+      importBtn.className = 'btn btn-danger-outline btn-sm';
+      importBtn.textContent = app.serverWritable
+        ? `Ghi đè toàn bộ data/${targetMeta.id}/subject.json`
+        : `Ghi đè bảng công thức (${s.total} mục)`;
+    } else {
+      appendBtn.classList.add('hidden');
+      appendBtn.disabled = true;
+      importBtn.className = 'btn btn-primary btn-sm';
+      importBtn.textContent = app.serverWritable
+        ? `Lưu bảng công thức vào data/${targetMeta.id}/subject.json`
+        : `Lưu bảng công thức vào trình duyệt (${s.total} mục)`;
+    }
+
     dlBtn.textContent = 'Tải file subject.json';
     statusEl.className = 'cfg-pool-hint mt-12';
-    statusEl.textContent = `Hợp lệ (Bảng công thức): ${s.total} mục (Chương ${s.chapters.join(', ')}) cho môn ${targetMeta.name}. Bấm lưu để tự động ghép vào subject.json.`;
+    statusEl.textContent = `Hợp lệ (Bảng công thức): ${s.total} mục (Chương ${s.chapters.join(', ')}) cho môn ${targetMeta.name}.${showAppend ? ' Chọn "Nối thêm" để giữ công thức cũ hoặc "Ghi đè" để thay toàn bộ.' : ''}`;
     return;
   }
 
   const s = res.stats;
-  appendBtn.classList.add('hidden');
-  appendBtn.disabled = true;
-  importBtn.textContent = app.serverWritable
-    ? `Lưu vào data/${targetMeta.id}/questions_chapter_${s.targetCh}.json`
-    : `Nạp Chương ${s.targetCh} vào trình duyệt (${s.total} câu)`;
+  const existingCount = isTargetActive
+    ? app.questions.filter((q) => q.ch === s.targetCh).length
+    : -1;
+  const showAppend = existingCount !== 0;
+
+  if (showAppend) {
+    appendBtn.classList.remove('hidden');
+    appendBtn.disabled = false;
+    appendBtn.className = 'btn btn-primary btn-sm';
+    appendBtn.textContent =
+      existingCount > 0
+        ? `Nối thêm vào Chương ${s.targetCh} (hiện có ${existingCount} câu)`
+        : `Nối thêm vào Chương ${s.targetCh} hiện có`;
+
+    importBtn.className = 'btn btn-danger-outline btn-sm';
+    importBtn.textContent = app.serverWritable
+      ? `Ghi đè toàn bộ questions_chapter_${s.targetCh}.json`
+      : `Ghi đè Chương ${s.targetCh} (${s.total} câu)`;
+  } else {
+    appendBtn.classList.add('hidden');
+    appendBtn.disabled = true;
+    importBtn.className = 'btn btn-primary btn-sm';
+    importBtn.textContent = app.serverWritable
+      ? `Lưu vào data/${targetMeta.id}/questions_chapter_${s.targetCh}.json`
+      : `Nạp Chương ${s.targetCh} vào trình duyệt (${s.total} câu)`;
+  }
+
   dlBtn.textContent = `Tải file questions_chapter_${s.targetCh}.json`;
 
   statusEl.className = 'cfg-pool-hint mt-12';
   statusEl.textContent = `Hợp lệ (Câu hỏi trắc nghiệm): ${s.total} câu (Chương ${s.chapters.join(', ')}) · ${s.easy} Dễ / ${s.medium} Trung bình / ${s.hard} Khó · ${s.concept} CONCEPT / ${s.calc} CALCULATION.`;
+}
+
+async function saveValidatedQuestions(
+  mode: 'replace' | 'append',
+  deps: MigrateDeps
+): Promise<void> {
+  if (!app.validatedImport || app.validatedImport.kind !== 'questions') return;
+  const targetMeta = getSelectedTargetSubject();
+  const slug = targetMeta.id;
+  const targetCh = app.validatedImport.stats.targetCh;
+  const chTitle = ($<HTMLInputElement>('#migChapterTitle')?.value || '').trim() || `Chương ${targetCh}`;
+  const incoming: NormalizedRawQuestion[] = app.validatedImport.items.map((q) => ({
+    ...q,
+    chapter: targetCh,
+  }));
+
+  if (app.serverWritable) {
+    try {
+      const res = await apiSaveChapterQuestions(
+        slug,
+        targetCh,
+        chTitle,
+        targetMeta.name,
+        incoming,
+        mode
+      );
+      if (!res.ok) {
+        toast(res.error || 'Không ghi được file JSON.');
+        return;
+      }
+      if (Array.isArray(res.subjects)) app.subjects = res.subjects;
+      await deps.switchSubject(slug);
+      const fileLabel = res.file || `data/${slug}/questions_chapter_${targetCh}.json`;
+      toast(
+        mode === 'append'
+          ? `Đã nối thêm ${res.added ?? incoming.length} câu vào ${fileLabel} (tổng ${res.count ?? incoming.length} câu).`
+          : `Đã lưu ${incoming.length} câu vào ${fileLabel}.`
+      );
+    } catch {
+      toast('Lỗi kết nối tới serve.py khi lưu file chương.');
+    }
+  } else {
+    const map = loadBrowserSubjects();
+    if (!map[slug]) {
+      map[slug] = {
+        id: slug,
+        name: targetMeta.name,
+        shortName: targetMeta.shortName || targetMeta.name,
+        desc: targetMeta.desc || '',
+        formulas: slug === app.activeSubjectId ? [...app.formulas] : [],
+        chapters: slug === app.activeSubjectId ? [...app.chapters] : [],
+        chaptersData: {},
+      };
+    }
+
+    let finalItems = incoming;
+    if (mode === 'append') {
+      const prevSaved = map[slug].chaptersData[String(targetCh)];
+      const existingList: NormalizedRawQuestion[] = Array.isArray(prevSaved)
+        ? prevSaved
+        : slug === app.activeSubjectId
+          ? app.questions
+              .filter((q) => q.ch === targetCh)
+              .map((q) => ({
+                id: q.code,
+                chapter: q.ch,
+                topic: q.topic,
+                difficulty: q.d === 'Dễ' ? 'EASY' : q.d === 'Khó' ? 'HARD' : 'MEDIUM',
+                type: q.type === 'calculation' ? 'CALCULATION' : 'CONCEPT',
+                question: q.q,
+                options: q.o.map((text, idx) => ({ id: 'ABCD'[idx] || String(idx), text })),
+                correctAnswer: (['A', 'B', 'C', 'D'] as const)[q.a] || 'A',
+                explanation: {
+                  concept: q.topic,
+                  formula: q.formula,
+                  solution: q.why ? [q.why] : [],
+                  conclusion: `Đáp án đúng: ${'ABCD'[q.a] || 'A'}.`,
+                },
+                source: q.source || { chapter: q.ch, pages: [] },
+              }))
+          : [];
+
+      const usedIds = new Set(existingList.map((q) => q.id));
+      let nextNum = existingList.length + 1;
+      const dedupedIncoming = incoming.map((item) => {
+        let qid = item.id;
+        if (!qid || usedIds.has(qid)) {
+          while (usedIds.has(`CH${padNum(targetCh, 2)}_Q${padNum(nextNum, 3)}`)) nextNum++;
+          qid = `CH${padNum(targetCh, 2)}_Q${padNum(nextNum, 3)}`;
+          nextNum++;
+        }
+        usedIds.add(qid);
+        return { ...item, id: qid };
+      });
+      finalItems = [...existingList, ...dedupedIncoming];
+    }
+
+    map[slug].chaptersData[String(targetCh)] = finalItems;
+    const chList = Array.isArray(map[slug].chapters) ? [...map[slug].chapters] : [];
+    const idx = chList.findIndex((c) => Number(c.id) === targetCh);
+    if (idx >= 0) {
+      chList[idx] = {
+        ...chList[idx],
+        title: chTitle !== `Chương ${targetCh}` ? chTitle : chList[idx].title,
+        count: finalItems.length,
+      };
+    } else {
+      chList.push({ id: targetCh, title: chTitle, desc: '', topics: [], count: finalItems.length });
+      chList.sort((a, b) => Number(a.id) - Number(b.id));
+    }
+    map[slug].chapters = chList;
+    if (!persistBrowserSubjects(map)) return;
+
+    await deps.switchSubject(slug);
+    toast(
+      mode === 'append'
+        ? `Đã nối thêm ${incoming.length} câu vào Chương ${targetCh} (tổng ${finalItems.length} câu) trên trình duyệt.`
+        : `Đã nạp ${incoming.length} câu vào Chương ${targetCh} (${targetMeta.name}) trên trình duyệt.`
+    );
+  }
 }
 
 async function saveValidatedFormulas(
@@ -747,7 +912,7 @@ export function bindMigrateEvents(deps: MigrateDeps): void {
   $('#migJsonInput')?.addEventListener('input', () => {
     app.validatedImport = null;
     const importBtn = $<HTMLButtonElement>('#migImportChapterBtn');
-    const appendBtn = $<HTMLButtonElement>('#migAppendFormulasBtn');
+    const appendBtn = $<HTMLButtonElement>('#migAppendBtn');
     const dlBtn = $<HTMLButtonElement>('#migDownloadChapterBtn');
     if (importBtn) importBtn.disabled = true;
     if (appendBtn) {
@@ -759,68 +924,43 @@ export function bindMigrateEvents(deps: MigrateDeps): void {
 
   $('#migValidateBtn')?.addEventListener('click', runImportValidation);
 
-  $('#migAppendFormulasBtn')?.addEventListener('click', async () => {
-    await saveValidatedFormulas('append', deps);
+  $('#migAppendBtn')?.addEventListener('click', async () => {
+    if (!app.validatedImport?.ok) return;
+    if (app.validatedImport.kind === 'formulas') {
+      await saveValidatedFormulas('append', deps);
+    } else {
+      await saveValidatedQuestions('append', deps);
+    }
   });
 
   $('#migImportChapterBtn')?.addEventListener('click', async () => {
     if (!app.validatedImport?.ok) return;
+    const targetMeta = getSelectedTargetSubject();
+    const isTargetActive = targetMeta.id === app.activeSubjectId;
 
     if (app.validatedImport.kind === 'formulas') {
+      const existing = isTargetActive ? app.formulas.length : -1;
+      if (existing !== 0) {
+        const msg =
+          existing > 0
+            ? `Môn ${targetMeta.name} hiện có ${existing} công thức. Ghi đè sẽ xóa toàn bộ và thay bằng ${app.validatedImport.formulas.length} công thức mới (bấm Hủy nếu bạn muốn dùng nút Nối thêm). Tiếp tục ghi đè?`
+            : `Ghi đè toàn bộ bảng công thức của môn ${targetMeta.name} bằng ${app.validatedImport.formulas.length} công thức mới?`;
+        if (!confirm(msg)) return;
+      }
       await saveValidatedFormulas('replace', deps);
       return;
     }
 
-    const targetMeta = getSelectedTargetSubject();
-    const slug = targetMeta.id;
-    const targetCh = app.validatedImport.stats.targetCh;
-    const chTitle = ($<HTMLInputElement>('#migChapterTitle')?.value || '').trim() || `Chương ${targetCh}`;
-    const incoming: NormalizedRawQuestion[] = app.validatedImport.items.map((q) => ({
-      ...q,
-      chapter: targetCh,
-    }));
-
-    if (app.serverWritable) {
-      try {
-        const res = await apiSaveChapterQuestions(slug, targetCh, chTitle, targetMeta.name, incoming);
-        if (!res.ok) {
-          toast(res.error || 'Không ghi được file JSON.');
-          return;
-        }
-        if (Array.isArray(res.subjects)) app.subjects = res.subjects;
-        await deps.switchSubject(slug);
-        toast(`Đã lưu ${incoming.length} câu vào ${res.file || `data/${slug}/questions_chapter_${targetCh}.json`}`);
-      } catch {
-        toast('Lỗi kết nối tới serve.py khi lưu file chương.');
-      }
-    } else {
-      const map = loadBrowserSubjects();
-      if (!map[slug]) {
-        map[slug] = {
-          id: slug,
-          name: targetMeta.name,
-          shortName: targetMeta.shortName || targetMeta.name,
-          desc: targetMeta.desc || '',
-          formulas: slug === app.activeSubjectId ? [...app.formulas] : [],
-          chapters: slug === app.activeSubjectId ? [...app.chapters] : [],
-          chaptersData: {},
-        };
-      }
-      map[slug].chaptersData[String(targetCh)] = incoming;
-      const chList = Array.isArray(map[slug].chapters) ? [...map[slug].chapters] : [];
-      const idx = chList.findIndex((c) => Number(c.id) === targetCh);
-      if (idx >= 0) {
-        chList[idx] = { ...chList[idx], title: chTitle, count: incoming.length };
-      } else {
-        chList.push({ id: targetCh, title: chTitle, desc: '', topics: [], count: incoming.length });
-        chList.sort((a, b) => Number(a.id) - Number(b.id));
-      }
-      map[slug].chapters = chList;
-      if (!persistBrowserSubjects(map)) return;
-
-      await deps.switchSubject(slug);
-      toast(`Đã nạp ${incoming.length} câu vào Chương ${targetCh} (${targetMeta.name}) trên trình duyệt.`);
+    const ch = app.validatedImport.stats.targetCh;
+    const existing = isTargetActive ? app.questions.filter((q) => q.ch === ch).length : -1;
+    if (existing !== 0) {
+      const msg =
+        existing > 0
+          ? `Chương ${ch} hiện có ${existing} câu hỏi. Ghi đè sẽ thay toàn bộ bằng ${app.validatedImport.items.length} câu mới (bấm Hủy nếu bạn muốn dùng nút Nối thêm). Tiếp tục ghi đè?`
+          : `Ghi đè toàn bộ Chương ${ch} của môn ${targetMeta.name} bằng ${app.validatedImport.items.length} câu mới?`;
+      if (!confirm(msg)) return;
     }
+    await saveValidatedQuestions('replace', deps);
   });
 
   $('#migDownloadChapterBtn')?.addEventListener('click', () => {
