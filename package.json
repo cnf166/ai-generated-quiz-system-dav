@@ -1,0 +1,15 @@
+{
+  "name": "dav-quiz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DAV Quiz — Self-hosted multi-subject exam preparation and mock exam platform",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --format=iife --target=es2022 --outfile=dist/app.js",
+    "watch": "esbuild src/main.ts --bundle --format=iife --target=es2022 --outfile=dist/app.js --watch"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2"
+  }
+}
