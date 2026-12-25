@@ -1,4 +1,4 @@
-const chapters=[
+let chapters=[
  {id:1,title:'Tổng quan quản trị tài chính doanh nghiệp',desc:'Vai trò, nguyên lý và mục tiêu của quản trị tài chính.',topics:['Tài chính doanh nghiệp và quản trị tài chính doanh nghiệp','Ba quyết định tài chính: đầu tư, tài trợ và quản lý vốn lưu động','Các loại hình doanh nghiệp','Tầm quan trọng của dòng tiền','Mục tiêu quản trị tài chính và vấn đề đại diện']},
  {id:2,title:'Báo cáo tài chính',desc:'Đọc, hiểu và phân tích các báo cáo tài chính cơ bản.',topics:['Bảng cân đối kế toán: tài sản, nợ phải trả và vốn chủ sở hữu','Báo cáo thu nhập và các chỉ tiêu lợi nhuận','Thuế: thuế suất biên và thuế suất trung bình','Vốn luân chuyển ròng (NWC)','Dòng tiền dưới góc độ tài chính: OCF, NCS, change in NWC, CFFA']},
  {id:3,title:'Phân tích báo cáo tài chính',desc:'Chuẩn hóa báo cáo, phân tích tỷ số và mô hình tăng trưởng.',topics:['Báo cáo tài chính theo tỷ trọng (common-size statements)','Nhóm tỷ số thanh khoản, hoạt động, đòn bẩy và sinh lợi','Đồng nhất thức Dupont','Các mô hình tài chính và EFN','Tài trợ từ bên ngoài, IGR và SGR']},
@@ -184,34 +184,101 @@ function loadFallbackScript(src){
   });
 }
 
+function syncChapterFilters(){
+  const sel=$('#chapterFilter');
+  if(!sel)return;
+  const cur=sel.value;
+  sel.innerHTML=`<option value="all">Tất cả chương</option>${chapters.map(c=>`<option value="${c.id}">Chương ${c.id}</option>`).join('')}`;
+  if([...sel.options].some(o=>o.value===cur))sel.value=cur;
+}
+
+function normalizeBank(bank){
+  return bank.map((q, idx) => ({
+    id: idx + 1,
+    code: q.id || `Q${idx + 1}`,
+    ch: Number(q.ch ?? q.chapter ?? q.source?.chapter ?? 1),
+    d: q.difficulty==='EASY'?'Dễ':q.difficulty==='HARD'?'Khó':'Trung bình',
+    type: String(q.type||'').toLowerCase()==='calculation'?'calculation':'core',
+    q: q.question || q.q || '',
+    o: Array.isArray(q.options)?q.options.map(x=>typeof x==='string'?x:x.text):(q.o||[]),
+    a: typeof q.correctAnswer==='string'?'ABCD'.indexOf(q.correctAnswer.trim().toUpperCase()):Number(q.a),
+    formula: q.explanation?.formula || '',
+    why: Array.isArray(q.explanation?.solution)?q.explanation.solution.join(' '):(q.why||''),
+    topic: q.topic || '', source: q.source || null
+  }));
+}
+
+async function fetchChapterBank(){
+  let chIds = chapters.map(c=>c.id);
+  try {
+    const chRes = await fetch('./data/chapters.json', {cache:'no-store'});
+    if(chRes.ok){
+      const chMeta = await chRes.json();
+      if(Array.isArray(chMeta) && chMeta.length){
+        const prevMap = new Map(chapters.map(c=>[c.id, c]));
+        chapters = chMeta.map(c=>{
+          const id = Number(c.id);
+          const prev = prevMap.get(id);
+          return {
+            id,
+            title: c.title || prev?.title || `Chương ${id}`,
+            desc: c.desc ?? prev?.desc ?? '',
+            topics: Array.isArray(c.topics) ? c.topics : (prev?.topics || [])
+          };
+        });
+        chIds = chapters.map(c=>c.id);
+        examConfig.chapters = examConfig.chapters.filter(id=>chIds.includes(id));
+        if(examConfig.scope==='custom' && !examConfig.chapters.length && chIds.length) examConfig.chapters=[chIds[0]];
+        syncChapterFilters();
+      }
+    }
+  } catch {}
+
+  const results = await Promise.all(chIds.map(async id => {
+    const path = `./data/questions_chapter_${id}.json`;
+    const res = await fetch(path, {cache:'no-store'});
+    if(!res.ok) return {id, missing:true, items:[]};
+    try {
+      const items = await res.json();
+      if(!Array.isArray(items)) return {id, error:`File data/questions_chapter_${id}.json không đúng dạng danh sách [ ... ].`, items:[]};
+      return {id, items: items.map(q=>({...q, chapter: q.chapter ?? q.ch ?? id}))};
+    } catch {
+      return {id, error:`Lỗi cú pháp JSON ở file data/questions_chapter_${id}.json.`, items:[]};
+    }
+  }));
+
+  const parseErr = results.find(r=>r.error);
+  const loaded = results.flatMap(r=>r.items);
+  if(parseErr) toast(parseErr.error);
+  if(loaded.length) return loaded;
+  if(parseErr) throw new Error(parseErr.error);
+  return null;
+}
+
 async function loadQuestionBank(){
   renderDashboard();renderChapters();renderFormulas();renderEssays();renderQuizStats();renderExamConfig();
   try {
-    let bank;
+    let bank = null;
     if(location.protocol==='file:'){
       bank = await loadFallbackScript('./data/questions.js');
     } else {
       try {
-        const response = await fetch('./data/questions.json');
-        if(!response.ok) throw new Error('Không đọc được data/questions.json');
-        bank = await response.json();
-      } catch(fetchErr) {
-        bank = await loadFallbackScript('./data/questions.js');
+        bank = await fetchChapterBank();
+      } catch(chErr) {
+        console.error(chErr);
+      }
+      if(!bank){
+        try {
+          const response = await fetch('./data/questions.json', {cache:'no-store'});
+          if(!response.ok) throw new Error('Không đọc được data/questions.json');
+          bank = await response.json();
+        } catch {
+          bank = await loadFallbackScript('./data/questions.js');
+        }
       }
     }
-    questions = bank.map((q, idx) => ({
-      id: idx + 1,
-      code: q.id || `Q${idx + 1}`,
-      ch: Number(q.ch ?? q.chapter ?? q.source?.chapter ?? 1),
-      d: q.difficulty==='EASY'?'Dễ':q.difficulty==='HARD'?'Khó':'Trung bình',
-      type: String(q.type||'').toLowerCase()==='calculation'?'calculation':'core',
-      q: q.question || q.q || '',
-      o: Array.isArray(q.options)?q.options.map(x=>typeof x==='string'?x:x.text):(q.o||[]),
-      a: typeof q.correctAnswer==='string'?'ABCD'.indexOf(q.correctAnswer.trim().toUpperCase()):Number(q.a),
-      formula: q.explanation?.formula || '',
-      why: Array.isArray(q.explanation?.solution)?q.explanation.solution.join(' '):(q.why||''),
-      topic: q.topic || '', source: q.source || null
-    }));
+    questions = normalizeBank(bank);
+    syncChapterFilters();
     renderDashboard();renderChapters();renderFormulas();renderQuestions();renderEssays();renderQuizStats();renderExamConfig();
   } catch(err) {
     console.error(err);
