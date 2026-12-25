@@ -1,56 +1,55 @@
-# DAV Quiz — Web ôn tập và thi thử trắc nghiệm tự host
+# DAV Quiz (bản cộng đồng tự host)
 
-Web chạy trực tiếp trên máy tính, không cần mạng hay tài khoản. Trong máy có sẵn 500 câu môn Quản trị tài chính doanh nghiệp (`data/qttcdn/`). Bạn có thể tạo thêm nhiều môn học khác; mỗi môn nằm trong một thư mục riêng và có tiến độ, lịch sử học độc lập.
+> **Lưu ý:** Dự án này do sinh viên làm để chia sẻ cho nhau ôn thi, không thuộc và không đại diện cho Học viện Ngoại giao (DAV). Câu hỏi tạo bằng AI chỉ dùng để tự luyện, bạn nên đối chiếu lại với slide và giáo trình trên lớp.
+
+Web chạy thẳng trên máy tính của bạn, không cần mạng và không cần tạo tài khoản. Hiện trong máy có sẵn dữ liệu mẫu để dùng thử. Bạn có thể tạo thêm nhiều môn khác; mỗi môn nằm trong một thư mục riêng và giữ lịch sử học độc lập.
+
+## Bảo mật và an toàn dữ liệu
+
+Nhiều bạn ngại mở file `.bat` hoặc `.sh` vì sợ dính mã độc hay lộ dữ liệu. Web này hoạt động rất đơn giản:
+
+- Chạy ngay trên máy bạn. Không gửi bài làm, điểm số hay slide ra máy chủ ngoài.
+- Tiến độ ôn tập lưu trong trình duyệt. Không cần tài khoản, không theo dõi người dùng.
+- File `serve.py` chỉ nhận lệnh ghi từ chính máy bạn (`localhost`) và chỉ đụng tới file JSON trong thư mục `data/`. Người khác cùng mạng Wi-Fi không tự ý sửa hay xóa dữ liệu của bạn được.
+- Mã nguồn mở hết trong thư mục tải về. Chưa yên tâm thì bạn cứ gửi `serve.py`, `start.bat`, `start.sh` cho ChatGPT hoặc Gemini kiểm tra trước khi chạy.
+- Riêng bước gửi slide lên ChatGPT, Gemini hoặc Claude để tạo câu hỏi thì dữ liệu đi theo chính sách của bên AI bạn chọn, không đi qua web này.
 
 ## Cài Python (chỉ cần làm một lần)
 
-Web cần Python để chạy `start.bat` hoặc `start.sh`. Nếu máy bạn đã có sẵn Python thì bỏ qua bước này.
+Web cần Python để chạy `start.bat` hoặc `start.sh`. Máy đã có sẵn Python thì bỏ qua bước này.
 
 - Windows: tải bản mới nhất tại https://www.python.org/downloads/. Khi mở bộ cài, tích ô **Add python.exe to PATH** ở góc dưới rồi bấm **Install Now** và chọn **Yes**.
   - [Video hướng dẫn cài trên Windows](https://www.youtube.com/watch?v=H_4wrR3wWM8)
-- macOS: tải file cài `.pkg` tại cùng trang đó, bấm mở và cài như ứng dụng bình thường.
+- macOS: tải file cài `.pkg` tại trang trên, mở lên và cài như ứng dụng bình thường.
   - [Video hướng dẫn cài trên macOS](https://www.youtube.com/watch?v=UN38d21cbBg)
-- Linux (Ubuntu/Debian): thường đã có sẵn Python 3. Nếu chưa có, mở Terminal và chạy `sudo apt update && sudo apt install -y python3`.
+- Linux (Ubuntu/Debian): đa số máy đã có sẵn Python 3. Nếu chưa, mở Terminal và chạy `sudo apt update && sudo apt install -y python3`.
 
 ## Cách mở
 
-- Windows: bấm đúp `start.bat`, trình duyệt sẽ tự mở.
-- macOS hoặc Linux: mở Terminal tại thư mục này rồi gõ `./start.sh`.
+- Windows: bấm đúp file `start.bat`. Trình duyệt sẽ tự mở trang web.
+- macOS hoặc Linux: mở Terminal tại thư mục dự án rồi gõ `./start.sh`.
 
-Nên mở bằng `start.bat` hoặc `start.sh` để web đọc và ghi trực tiếp vào thư mục `data/`.
+Nhớ mở bằng `start.bat` hoặc `start.sh` để web lưu được môn mới và câu hỏi trực tiếp vào thư mục `data/`.
 
-## Cấu trúc thư mục dữ liệu
+## Cách thêm môn học mới trên web
 
-Mỗi môn học nằm trong một thư mục con bên trong `data/`:
+Bạn không cần sửa tay file code hay mở Notepad ghép JSON. Vào mục **Quản lý môn** trên thanh menu rồi làm 3 bước:
 
-```text
-data/
-├── subjects.json                  # Danh sách các môn học
-└── qttcdn/
-    ├── subject.json               # Tên môn và bảng công thức / khái niệm
-    ├── chapters.json              # Danh sách chương
-    ├── questions_chapter_1.json   # Câu hỏi từng chương
-    └── ...
-```
+1. **Tạo môn mới:** nhập tên môn ở cột bên phải (ví dụ *Luật quốc tế*) và bấm **+ Tạo môn mới**. Web tự tạo thư mục riêng trong `data/`.
+2. **Lấy prompt gửi AI:** chọn môn vừa tạo, điền số chương, tên chương và số câu (nên tạo 50 đến 75 câu mỗi lần), rồi bấm **Sao chép prompt**. Tải slide hoặc PDF chương đó lên ChatGPT, Gemini hoặc Claude rồi dán prompt vào. Muốn tạo thêm bảng công thức hay khái niệm tra nhanh, bạn bấm sang mục **Bảng công thức** ở Bước 1.
+3. **Kiểm tra và lưu:** dán đoạn JSON AI trả về vào ô Bước 2 rồi bấm **Kiểm tra JSON**. Web tự nhận ra đó là câu hỏi trắc nghiệm hay bảng công thức để lưu đúng chỗ vào thư mục môn.
 
-## Cách thêm môn học mới (làm ngay trên web)
+Khi một chương dài và phải tạo thành 2 hoặc 3 đợt, bạn dùng chế độ **Tạo đợt tiếp** ở Bước 1. Lúc lưu đợt sau, bấm nút màu xanh **Nối thêm** để cộng dồn vào cuối chương thay vì ghi đè đợt đầu. Cách nối thêm này dùng được cho cả câu hỏi lẫn bảng công thức.
 
-Bạn không cần mở Notepad hay sửa tay file JSON. Mở web bằng `start.bat` hoặc `start.sh`, bấm vào mục **Quản lý môn** trên thanh menu rồi làm 3 bước:
+## Cách dùng hằng ngày
 
-1. **Tạo môn mới:** ở cột bên phải, nhập tên môn (ví dụ *Luật quốc tế*) rồi bấm **+ Tạo môn mới**. Web sẽ tự tạo thư mục `data/luat-quoc-te/`.
-2. **Lấy prompt gửi cho AI:** chọn môn vừa tạo, nhập số chương, tên chương và số câu (nên tạo 50 đến 75 câu mỗi lần), rồi bấm **Sao chép prompt**. Tải slide hoặc PDF chương đó lên ChatGPT, Gemini hoặc Claude và dán prompt vào. Muốn tạo thêm bảng công thức/khái niệm cho môn đó, chọn mục **Bảng công thức** ở Bước 1.
-3. **Kiểm tra và lưu thẳng vào máy:** dán đoạn JSON AI trả về vào ô Bước 2 rồi bấm **Kiểm tra JSON**. Web tự phân biệt là câu hỏi trắc nghiệm hay bảng công thức, rồi lưu thẳng vào `data/<ma-mon>/questions_chapter_X.json` hoặc ghép tự động vào `data/<ma-mon>/subject.json` (không cần mở file tự sửa).
-
-Nếu một chương dài và phải tạo 2 hoặc 3 đợt, bạn chọn chế độ **Tạo đợt tiếp** ở Bước 1, rồi ở Bước 2 bấm **Nối thêm vào Chương X hiện có** để web tự nối thêm câu hỏi mới vào cuối chương mà không ghi đè đợt trước.
-
-## Chuyển môn và quản lý tiến độ
-
-- Đổi môn học bất cứ lúc nào bằng ô chọn môn ở góc trái thanh menu.
-- Lịch sử làm bài, câu đúng sai và câu đánh dấu của từng môn được lưu riêng, không bị lẫn nhau.
-- Trong mục **Ngân hàng**, bạn lọc được theo chương, chủ đề, độ khó, dạng câu hỏi và có nút xóa đáp án cũ khi muốn ôn lại từ đầu.
-- Trong mục **Thi thử**, bạn tự chỉnh được số câu, số phút, độ khó và chọn thi gộp hay theo từng chương.
+- Đổi môn bằng ô chọn ở góc trái thanh menu. Tiến độ từng môn tách riêng.
+- Mục **Luyện tập** hiện từng câu và mở giải thích ngay sau khi kiểm tra đáp án.
+- Mục **Ngân hàng** lọc theo chương, chủ đề, độ khó, dạng câu hỏi, kèm nút xóa đáp án cũ để ôn lại từ đầu.
+- Mục **Thi thử** cho tự chỉnh số câu, số phút, độ khó và phạm vi chương.
 
 ## Vài lưu ý nhỏ
 
-- Câu tính toán nên bấm máy soát lại. AI hay nhầm ở bước cuối.
-- Nếu web báo lỗi cú pháp JSON khi kiểm tra, copy lại đoạn đó gửi AI nhờ sửa dấu ngoặc hoặc dấu phẩy rồi dán lại.
+- Câu có tính toán nên bấm máy kiểm lại. AI hay cộng trừ nhầm ở bước cuối.
+- Nếu web báo lỗi cú pháp JSON khi dán vào, copy lại đoạn đó gửi AI nhờ sửa dấu ngoặc hoặc dấu phẩy rồi dán lại.
+- Muốn chia sẻ bộ môn đã soạn cho bạn cùng lớp, chỉ cần nén thư mục con của môn đó trong `data/` (hoặc cả thư mục dự án) gửi đi là dùng được ngay.
